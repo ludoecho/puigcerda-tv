@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PUIGCERDA.TV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Old+Standard+TT:wght@700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #111111; --panel: #1b1b1b; --ink: #f4efe6; --muted: #b9b2a6;
+  --accent: #f2c14e; --rule: #3a3a3a; --hot: #e5533d;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; background: var(--bg); color: var(--ink); overflow: hidden; cursor: none; }
+body { font-family: "Source Serif 4", Georgia, serif; }
+.label { font-family: Oswald, "Arial Narrow", Arial, sans-serif; text-transform: uppercase; letter-spacing: .12em; }
+.title { font-family: "Old Standard TT", Georgia, serif; font-weight: 700; line-height: 1.08; }
+
+#top { position: fixed; top: 0; left: 0; right: 0; height: 9vh; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 3.5vw; border-bottom: .35vh solid var(--ink); background: var(--bg); z-index: 3; }
+#brand, #meta, #clock { font-family: Oswald, Arial, sans-serif; font-size: 3.8vh; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+#brand span { color: var(--accent); }
+#brand #lang { margin-left: .9em; color: var(--ink); font: inherit; letter-spacing: inherit; white-space: nowrap; }
+#lang svg { height: .82em; width: auto; display: inline-block; vertical-align: baseline; margin-right: .35em; }  /* hauteur = capitales d'Oswald, posé sur la ligne de base */
+#meta { font-family: Oswald, Arial, sans-serif; font-size: 3.8vh; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); text-align: center; }
+#clock { font-variant-numeric: tabular-nums; text-align: right; }
+#meta { flex: 1; white-space: nowrap; overflow: hidden; padding: 0 2vw; }
+
+#stage { position: fixed; top: 9vh; bottom: 7vh; left: 0; right: 0; }
+.slide { position: absolute; inset: 0; padding: 5vh 5vw 3vh; display: flex; flex-direction: column; justify-content: center;
+  opacity: 0; transition: opacity .6s ease; }
+.slide.on { opacity: 1; }
+.kicker { color: var(--accent); font-size: 3vh; margin-bottom: 2.2vh; }
+.big { font-size: 8.2vh; max-width: 88vw; }
+.mid { font-size: 6.4vh; max-width: 86vw; }
+.lead { font-size: 3.6vh; line-height: 1.38; color: var(--ink); margin-top: 3.2vh; max-width: 80vw; }
+.src { font-style: italic; color: var(--muted); font-size: 2.6vh; margin-top: 2.6vh; }
+.src::before { content: "— "; }
+
+.grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 2vh; border: .3vh solid var(--rule); padding: 4vh 0; box-sizing: border-box; width: 100%; }
+.grid4 .k { padding: 0 2.2vw; border-left: .3vh solid var(--rule); }
+.grid4 .k:first-child { border-left: none; }
+.grid4 .k { min-width: 0; overflow: hidden; }
+.grid4 .n { font-family: "Old Standard TT", Georgia, serif; font-weight: 700; font-size: min(11vh, 5.4vw); line-height: 1; color: var(--accent); white-space: nowrap; }
+.grid4 .t { font-size: 3vh; line-height: 1.3; margin-top: 2vh; }
+
+.wx { display: grid; grid-template-columns: 1.3fr 2fr; gap: 4vw; align-items: center; }
+.wx .now { font-family: "Old Standard TT", Georgia, serif; font-weight: 700; font-size: 16vh; line-height: 1; }
+.wx .now small { font-size: 8vh; color: var(--muted); }
+.wx .ico { font-size: 12vh; line-height: 1; }
+.wx .info { font-size: 3vh; margin-top: 2vh; color: var(--ink); }
+.wx .sun { font-family: Oswald, Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; font-size: 2.6vh; color: var(--accent); margin-top: 2vh; }
+.days { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5vw; }
+.day { background: var(--panel); padding: 2.5vh 1.2vw; text-align: center; border-top: .5vh solid var(--accent); }
+.day .d { font-family: Oswald, Arial, sans-serif; font-size: 3.4vh; letter-spacing: .1em; }
+.day .i { font-size: 7vh; margin: 1.2vh 0; }
+.day .c { font-size: 2.4vh; color: var(--muted); }
+.day .tt { font-family: Oswald, Arial, sans-serif; font-size: 3.4vh; margin-top: 1vh; }
+.day .p { font-size: 2.3vh; color: var(--accent); margin-top: .6vh; }
+
+.list { margin-top: 1vh; }
+.row { display: grid; grid-template-columns: 22vw 1fr auto; gap: 2vw; align-items: baseline; padding: 1.8vh 0; border-top: .25vh solid var(--rule); }
+.row:first-child { border-top: none; }
+.row .h { font-family: Oswald, Arial, sans-serif; font-size: 3.4vh; color: var(--accent); letter-spacing: .04em; }
+.row .w { font-size: 3.5vh; line-height: 1.2; }
+.row .w small { display: block; color: var(--muted); font-size: 2.4vh; margin-top: .6vh; }
+.row .ty { font-family: Oswald, Arial, sans-serif; font-size: 2.2vh; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+.items { display: grid; gap: 3vh; margin-top: 1vh; }
+.item h3 { font-family: "Old Standard TT", Georgia, serif; font-size: 4.6vh; line-height: 1.1; }
+.item p { font-size: 3vh; line-height: 1.35; color: var(--ink); margin-top: 1vh; max-width: 84vw; }
+.item .tag { font-family: Oswald, Arial, sans-serif; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); font-size: 2.6vh; }
+
+.efem .y { font-family: "Old Standard TT", Georgia, serif; font-weight: 700; font-size: 20vh; line-height: 1; color: var(--accent); }
+.efem p { font-size: 4.2vh; line-height: 1.35; margin-top: 3vh; max-width: 82vw; }
+
+.lic { width: 100%; border-collapse: collapse; margin-top: 1vh; }
+.lic td { padding: 2.4vh 1.2vw 2.4vh 0; border-top: .25vh solid var(--rule); vertical-align: top; font-size: 3.2vh; line-height: 1.25; }
+.lic tr:first-child td { border-top: none; }
+.lic .o { font-family: Oswald, Arial, sans-serif; font-size: 2.4vh; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); width: 22vw; }
+.lic .m { font-family: Oswald, Arial, sans-serif; color: var(--accent); white-space: nowrap; text-align: right; }
+.lic .x { font-family: Oswald, Arial, sans-serif; white-space: nowrap; }
+.badge { display: inline-block; background: var(--accent); color: #111; font-family: Oswald, Arial, sans-serif; font-size: 2vh; letter-spacing: .1em; padding: .3vh .8vw; margin-left: .8vw; vertical-align: middle; }
+
+#bottom { position: fixed; bottom: 0; left: 0; right: 0; height: 7vh; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 3.5vw; border-top: .25vh solid var(--rule); font-family: Oswald, Arial, sans-serif; font-size: 2.2vh; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--muted); background: var(--bg); z-index: 3; }
+#bar { position: fixed; bottom: 7vh; left: 0; height: .6vh; background: var(--accent); width: 0; z-index: 4; }
+#stale { color: var(--hot); white-space: nowrap; padding-right: 2vw; }
+#stale:empty { display: none; }
+#bottom { padding: 0 0 0 3.5vw; }
+#ticker { flex: 1; overflow: hidden; white-space: nowrap; height: 100%; display: flex; align-items: center; }
+#ticker-in { display: inline-block; white-space: nowrap; will-change: transform; animation: defila var(--tdur, 30s) linear infinite; }
+#ticker-in span { padding-right: 12vw; }
+#ticker .ig { color: var(--accent); font-weight: inherit; }
+#ticker .tf { font-style: normal; color: var(--ink); margin-right: .7em; }
+#ticker .tf svg { height: .82em; width: auto; display: inline-block; vertical-align: baseline; margin-right: .35em; }  /* même picto que l'en-tête */  /* même jaune que le point de PUIGCERDA.TV */
+@keyframes defila { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+#empty { font-size: 4vh; color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="top">
+  <div id="brand">PUIGCERDA<span>.</span>TV<span id="lang"></span></div>
+  <div id="meta"></div>
+  <div id="clock">--:--</div>
+</div>
+<div id="stage"></div>
+<div id="bar"></div>
+<div id="bottom">
+  <span id="stale"></span>
+  <div id="ticker"><div id="ticker-in"></div></div>
+</div>
+
+<script src="dades.js"></script>
+<script src="dades-fra.js"></script>
+<script src="dades-cas.js"></script>
+<script>
+(function () {
+  var Q = new URLSearchParams(location.search);
+  var DUR = Number(Q.get("dur")) || 10000;  // 10 segons per diapositiva (?dur= per a proves)
+  var RELOAD_MIN = 10;                // recàrrega de la pàgina (noves dades) cada 10 minuts
+  var stage = document.getElementById("stage");
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
+  var ICO = { "sol": "☀️", "sol-nuvol": "⛅", "nuvol": "☁️", "pluja": "🌧️", "neu": "❄️", "tempesta": "⛈️", "boira": "🌫️" };
+  function ico(k) { return ICO[(k || "").toLowerCase()] || "☁️"; }
+  function chunk(a, n) { var r = []; for (var i = 0; i < (a || []).length; i += n) r.push(a.slice(i, i + n)); return r; }
+  function src(f) { return f ? '<div class="src">' + esc(f) + '</div>' : ""; }
+
+  // Drapeaux. Senyera catalane : 9 bandes horizontales égales, jaune en haut et en bas, 4 bandes rouges.
+  var FLAG = {
+    CAT: '<svg shape-rendering="crispEdges" viewBox="0 0 27 18"><rect width="27" height="18" fill="#FCDD09"/><g fill="#DA121A"><rect y="2" width="27" height="2"/><rect y="6" width="27" height="2"/><rect y="10" width="27" height="2"/><rect y="14" width="27" height="2"/></g></svg>',
+    FRA: '<svg shape-rendering="crispEdges" viewBox="0 0 3 2"><rect width="1" height="2" fill="#002654"/><rect x="1" width="1" height="2" fill="#FFFFFF"/><rect x="2" width="1" height="2" fill="#CE1126"/></svg>',
+    CAS: '<svg shape-rendering="crispEdges" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></svg>'
+  };
+
+  var L = {
+    CAT: { D: window.VISCA_TV, num: "Núm.", noticia: "La notícia del dia", xifres: "Les xifres del dia", temps: "El temps a Puigcerdà", surt: "Surt el sol", pon: "Es pon",
+           pluja: "Pluja", vent: "Vent", portada: "En portada", cal: "Cal saber avui", avui: "Agenda d'avui", propers: "Agenda · propers dies",
+           efem: "Efemèride · un dia com avui", breus: "Breus · comarca", altra: "L'altra banda · Cerdagne", esports: "Esports · Cerdanya", neu: "Neu i muntanya",
+           lic: "Business · licitacions obertes", tanca: "Tanca", oberta: "Oberta", nolic: "Cap licitació oberta avui a l'Ajuntament ni al Consell Comarcal.",
+           buit: "Les dades del dia encara no estan disponibles.", auto: "La pantalla s'actualitzarà automàticament.", edicio: "Edició del",
+           mes: ["de gener","de febrer","de març","d'abril","de maig","de juny","de juliol","d'agost","de setembre","d'octubre","de novembre","de desembre"] },
+    FRA: { D: window.VISCA_TV_FRA, num: "N°", noticia: "L'info du jour", xifres: "Les chiffres du jour", temps: "La météo à Puigcerdà", surt: "Lever du soleil", pon: "Coucher",
+           pluja: "Pluie", vent: "Vent", portada: "À la une", cal: "À savoir aujourd'hui", avui: "Agenda du jour", propers: "Agenda · prochains jours",
+           efem: "Éphéméride · un jour comme aujourd'hui", breus: "Brèves · Cerdagne", altra: "De l'autre côté · Cerdagne française", esports: "Sports · Cerdagne", neu: "Neige et montagne",
+           lic: "Business · appels d'offres ouverts", tanca: "Clôture", oberta: "Ouvert", nolic: "Aucun appel d'offres ouvert aujourd'hui à la mairie ni au Consell Comarcal.",
+           edicio: "Édition du", mes: ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"] },
+    CAS: { D: window.VISCA_TV_CAS, num: "Núm.", noticia: "La noticia del día", xifres: "Las cifras del día", temps: "El tiempo en Puigcerdà", surt: "Sale el sol", pon: "Se pone",
+           pluja: "Lluvia", vent: "Viento", portada: "En portada", cal: "Hay que saber hoy", avui: "Agenda de hoy", propers: "Agenda · próximos días",
+           efem: "Efeméride · un día como hoy", breus: "Breves · comarca", altra: "Al otro lado · Cerdanya francesa", esports: "Deportes · Cerdanya", neu: "Nieve y montaña",
+           lic: "Business · licitaciones abiertas", tanca: "Cierra", oberta: "Abierta", nolic: "Ninguna licitación abierta hoy en el Ayuntamiento ni en el Consell Comarcal.",
+           edicio: "Edición del", mes: ["de enero","de febrero","de marzo","de abril","de mayo","de junio","de julio","de agosto","de septiembre","de octubre","de noviembre","de diciembre"] }
+  };
+  var ORDRE = ["CAT", "FRA", "CAS"];
+
+  var slides = [];
+  function build(code) {
+    var t = L[code], D = t.D;
+    function add(html) { slides.push({ lang: code, html: html }); }
+    var P = D.portada || {};
+    add('<div class="kicker label">' + esc(P.avantitol || t.noticia) + '</div><div class="title big">' + esc(P.titol) + '</div>' +
+        (P.subtitol ? '<div class="lead">' + esc(P.subtitol) + '</div>' : "") + src(P.font));
+
+    if ((D.xifres || []).length) {
+      add('<div class="kicker label">' + t.xifres + '</div><div class="grid4">' + D.xifres.slice(0, 4).map(function (x) {
+        return '<div class="k"><div class="n">' + esc(x.n) + '</div><div class="t">' + esc(x.t) + '</div></div>'; }).join("") + '</div>');
+    }
+
+    var T = D.temps;
+    if (T) {
+      var sol = D.sol ? '<div class="sun">' + t.surt + ' ' + esc(D.sol.surt) + ' · ' + t.pon + ' ' + esc(D.sol.pon) + '</div>' : "";
+      var meta = []; if (T.pluja !== undefined && T.pluja !== "") meta.push(t.pluja + " " + esc(T.pluja) + "%"); if (T.vent) meta.push(t.vent + " " + esc(T.vent));
+      add('<div class="kicker label">' + t.temps + '</div><div class="wx"><div><div class="ico">' + ico(T.icona) + '</div>' +
+          '<div class="now">' + esc(T.max) + '°<small> / ' + esc(T.min) + '°</small></div>' +
+          '<div class="info">' + meta.join(" · ") + '</div>' + sol + '</div>' +
+          '<div><div class="lead" style="margin-top:0;margin-bottom:3vh">' + esc(T.text) + '</div><div class="days">' +
+          (T.dies || []).slice(0, 4).map(function (d) {
+            return '<div class="day"><div class="d">' + esc(d.dia) + '</div><div class="i">' + ico(d.icona) + '</div><div class="c">' + esc(d.cel) + '</div>' +
+                   '<div class="tt">' + esc(d.max) + '° / ' + esc(d.min) + '°</div><div class="p">' + (d.pluja !== undefined && d.pluja !== "" ? esc(d.pluja) + "% · " : "") + esc(d.vent || "") + '</div></div>';
+          }).join("") + '</div></div></div>' + src(T.font));
+    }
+
+    (D.noticies || []).forEach(function (n) {
+      add('<div class="kicker label">' + esc(n.seccio || t.portada) + '</div><div class="title mid">' + esc(n.titol) + '</div><div class="lead">' + esc(n.text) + '</div>' + src(n.font));
+    });
+
+    if ((D.cal_saber || []).length) {
+      add('<div class="kicker label">' + t.cal + '</div><div class="items">' + D.cal_saber.map(function (c) {
+        return '<div class="item"><div class="tag">' + esc(c.etiqueta) + '</div><p>' + esc(c.text) + '</p></div>'; }).join("") + '</div>');
+    }
+
+    function agenda(title, arr) {
+      chunk(arr, 5).forEach(function (part, i, all) {
+        add('<div class="kicker label">' + esc(title) + (all.length > 1 ? ' · ' + (i + 1) + '/' + all.length : '') + '</div><div class="list">' + part.map(function (a) {
+          return '<div class="row"><div class="h">' + esc(a.hora) + '</div><div class="w">' + esc(a.que) + (a.lloc ? '<small>' + esc(a.lloc) + '</small>' : '') +
+                 '</div><div class="ty">' + esc(a.tipus || "") + '</div></div>'; }).join("") + '</div>');
+      });
+    }
+    agenda(t.avui, D.agenda_avui);
+    agenda(t.propers, D.agenda_propers);
+
+    if (D.efemeride && D.efemeride.text) {
+      add('<div class="efem"><div class="kicker label">' + t.efem + '</div><div class="y">' + esc(D.efemeride.any) + '</div><p>' + esc(D.efemeride.text) + '</p></div>');
+    }
+
+    (D.breus || []).forEach(function (b) {
+      add('<div class="kicker label">' + t.breus + '</div><div class="title mid">' + esc(b.titol) + '</div><div class="lead">' + esc(b.text) + '</div>' + src(b.font));
+    });
+
+    if ((D.altra_banda || []).length) {
+      add('<div class="kicker label">' + t.altra + '</div><div class="items">' + D.altra_banda.map(function (b) {
+        return '<div class="item"><h3>' + esc(b.titol) + '</h3><p>' + esc(b.text) + '</p></div>'; }).join("") + '</div>');
+    }
+
+    (D.esports || []).forEach(function (b) {
+      add('<div class="kicker label">' + t.esports + '</div><div class="title mid">' + esc(b.titol) + '</div><div class="lead">' + esc(b.text) + '</div>' + src(b.font));
+    });
+
+    if ((D.neu || []).length) {
+      add('<div class="kicker label">' + t.neu + '</div><div class="items">' + D.neu.map(function (b) {
+        return '<div class="item"><div class="tag">' + esc(b.lloc) + '</div><p>' + esc(b.text) + '</p></div>'; }).join("") + '</div>');
+    }
+
+    if (D.licitacions) {
+      add('<div class="kicker label">' + t.lic + '</div>' + (D.licitacions.length ?
+          '<table class="lic">' + D.licitacions.map(function (l) {
+            return '<tr><td class="o">' + esc(l.organ) + '</td><td>' + esc(l.titol) + '</td><td class="m">' + esc(l.pressupost || "") + '</td><td class="x">' + t.tanca + ' ' + esc(l.tancament) + '<span class="badge">' + t.oberta + '</span></td></tr>'; }).join("") + '</table>'
+          : '<div class="lead">' + t.nolic + '</div>'));
+    }
+  }
+
+  ORDRE.forEach(function (c) { var D = L[c].D; if (D && D.portada && D.portada.titol) build(c); });
+  if (!slides.length) {
+    slides.push({ lang: "CAT", html: '<div class="kicker label">PUIGCERDA.TV</div><div class="title mid">' + L.CAT.buit + '</div><div id="empty" class="lead">' + L.CAT.auto + '</div>' });
+  }
+
+  stage.innerHTML = slides.map(function (s) { return '<section class="slide" data-lang="' + s.lang + '">' + s.html + '</section>'; }).join("");
+  var els = stage.querySelectorAll(".slide");
+
+  // capçalera: bandera, data, número i avís si l'edició no és d'avui (segons la llengua de la diapositiva)
+  function todayIso() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  var curLang = null;
+  function setLang(code) {
+    if (!code || code === curLang) return; curLang = code;
+    var t = L[code], D = t.D;
+    document.getElementById("lang").innerHTML = FLAG[code] + code; if (window.fitFlags) window.fitFlags();
+    document.getElementById("meta").textContent = D ? (D.data_text || "") : "";
+    var st = "";
+    if (D && D.data_iso && D.data_iso !== todayIso()) { var p = D.data_iso.split("-"); st = t.edicio + " " + Number(p[2]) + " " + t.mes[Number(p[1]) - 1]; }
+    document.getElementById("stale").textContent = st;
+  }
+  setLang(slides[0].lang);
+
+  function tick() { var d = new Date(); document.getElementById("clock").textContent = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); }
+  tick(); setInterval(tick, 1000);
+  // bandeau défilant (texte répété pour une boucle continue)
+  (function () {
+    var MSG = [["CAT", "Segueix Visca Puigcerdà a Instagram @viscapuigcerda i WhatsApp"],
+               ["FRA", "Suivez Visca Puigcerdà sur Instagram @viscapuigcerda et WhatsApp"],
+               ["CAS", "Sigue a Visca Puigcerdà en Instagram @viscapuigcerda y WhatsApp"]];
+    var el = document.getElementById("ticker-in");
+    var one = MSG.map(function (m) { return "<span><i class=\"tf\">" + FLAG[m[0]] + m[0] + "</i>" + m[1].replace(/@viscapuigcerda/g, "<b class=\"ig\">@viscapuigcerda</b>") + "</span>"; }).join("");
+    el.innerHTML = one + one;
+    var px = el.scrollWidth / 2; el.style.setProperty("--tdur", Math.round(px / 70) + "s"); })();
+  // banderes: alçada = majúscules d'Oswald arrodonida al píxel, sobre la línia de base
+  function fitFlags() {
+    Array.prototype.forEach.call(document.querySelectorAll("#lang svg, #ticker .tf svg"), function (g) {
+      var fs = parseFloat(getComputedStyle(g.parentNode).fontSize);
+      var hpx = Math.ceil(fs * 0.819);
+      g.style.height = hpx + "px"; g.style.width = Math.round(hpx * 1.5) + "px";
+      g.style.transform = ""; var b = g.getBoundingClientRect().bottom; g.style.transform = "translateY(" + (Math.round(b) - b).toFixed(3) + "px)";
+    });
+  }
+  window.fitFlags = fitFlags;
+  fitFlags(); window.addEventListener("resize", fitFlags); if (document.fonts) document.fonts.ready.then(fitFlags);
+  // ajusta les xifres perquè no surtin del quadre
+  function fitXifres() { Array.prototype.forEach.call(document.querySelectorAll(".grid4 .n"), function (n) {
+    n.style.fontSize = ""; var s = parseFloat(getComputedStyle(n).fontSize), w = n.parentNode.clientWidth - parseFloat(getComputedStyle(n.parentNode).paddingLeft) - parseFloat(getComputedStyle(n.parentNode).paddingRight);
+    while (n.scrollWidth > w && s > 10) { s -= 2; n.style.fontSize = s + "px"; } }); }
+  fitXifres(); window.addEventListener("resize", fitXifres); if (document.fonts) document.fonts.ready.then(fitXifres);
+
+  // diapositives
+  var i = (Number(Q.get("debut")) || 0) - 1, bar = document.getElementById("bar"), started = Date.now();
+  function next() {
+    if (els.length === 0) return;
+    if (i >= 0) els[i].classList.remove("on");
+    i = (i + 1) % els.length;
+    // recàrrega (noves dades) només en tornar a la primera diapositiva
+    if (i === 0 && Date.now() - started > RELOAD_MIN * 60000) { location.reload(); return; }
+    els[i].classList.add("on"); setLang(els[i].getAttribute("data-lang"));
+    bar.style.transition = "none"; bar.style.width = "0";
+    void bar.offsetWidth;
+    bar.style.transition = "width " + DUR + "ms linear"; bar.style.width = "100%";
+  }
+  next(); setInterval(next, DUR);
+})();
+</script>
+</body>
+</html>
