@@ -113,6 +113,11 @@ body { font-family: "Source Serif 4", Georgia, serif; }
   <div id="ticker"><div id="ticker-in"></div></div>
 </div>
 
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js").catch(function () {});
+}
+</script>
 <script src="dades.js"></script>
 <script src="dades-fra.js"></script>
 <script src="dades-cas.js"></script>
@@ -120,8 +125,31 @@ body { font-family: "Source Serif 4", Georgia, serif; }
 (function () {
   var Q = new URLSearchParams(location.search);
   var DUR = Number(Q.get("dur")) || 10000;  // 10 segons per diapositiva (?dur= per a proves)
-  var RELOAD_MIN = 10;                // recàrrega de la pàgina (noves dades) cada 10 minuts
+  var MADRID_TZ = "Europe/Madrid";
+  var DAILY_REFRESH_AFTER_MINUTE = 7 * 60 + 30;
+  var DAILY_RETRY_MS = 15 * 60 * 1000;
+  var DATA_CACHE_PREFIX = "ptv-data-";
+  var META_CACHE = "ptv-meta-v1";
+  var DATA_FILES = [
+    { file: "dades.js", globalName: "VISCA_TV" },
+    { file: "dades-fra.js", globalName: "VISCA_TV_FRA" },
+    { file: "dades-cas.js", globalName: "VISCA_TV_CAS" }
+  ];
   var stage = document.getElementById("stage");
+
+  function madridNow(date) {
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: MADRID_TZ,
+      year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+    }).formatToParts(date || new Date());
+    var out = {};
+    parts.forEach(function (part) { if (part.type !== "literal") out[part.type] = part.value; });
+    return {
+      iso: out.year + "-" + out.month + "-" + out.day,
+      minuteOfDay: Number(out.hour) * 60 + Number(out.minute)
+    };
+  }
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
   var ICO = { "sol": "☀️", "sol-nuvol": "⛅", "nuvol": "☁️", "pluja": "🌧️", "neu": "❄️", "tempesta": "⛈️", "boira": "🌫️" };
@@ -155,6 +183,74 @@ body { font-family: "Source Serif 4", Georgia, serif; }
            edicio: "Edición del", mes: ["de enero","de febrero","de marzo","de abril","de mayo","de junio","de julio","de agosto","de septiembre","de octubre","de noviembre","de diciembre"] }
   };
   var ORDRE = ["CAT", "FRA", "CAS"];
+
+  var dailyRefreshBusy = false;
+  var lastDailyAttempt = 0;
+
+  function editionIsCurrent(iso) {
+    return DATA_FILES.every(function (item) {
+      var data = window[item.globalName];
+      return data && data.data_iso === iso;
+    });
+  }
+
+  function validDailyFile(text, item, iso) {
+    return text.indexOf("window." + item.globalName + " =") !== -1 &&
+      new RegExp('"data_iso"\\s*:\\s*"' + iso + '"').test(text);
+  }
+
+  async function installDailyEdition(iso) {
+    if (!("serviceWorker" in navigator) || !("caches" in window)) return false;
+    await navigator.serviceWorker.ready;
+
+    var downloaded = await Promise.all(DATA_FILES.map(async function (item) {
+      var url = new URL(item.file, location.href);
+      url.searchParams.set("ptv_daily", iso);
+      var response = await fetch(url.href, { cache: "no-store" });
+      if (!response.ok) throw new Error("daily download failed");
+      var text = await response.text();
+      if (!validDailyFile(text, item, iso)) throw new Error("daily edition is not ready");
+      return { item: item, text: text };
+    }));
+
+    var cacheName = DATA_CACHE_PREFIX + iso;
+    var dailyCache = await caches.open(cacheName);
+    await Promise.all(downloaded.map(function (download) {
+      var canonical = new URL(download.item.file, location.href).href;
+      return dailyCache.put(canonical, new Response(download.text, {
+        headers: { "Content-Type": "application/javascript; charset=utf-8" }
+      }));
+    }));
+
+    var meta = await caches.open(META_CACHE);
+    var metaKey = new URL("__ptv_active_data_cache__", location.href).href;
+    var previousResponse = await meta.match(metaKey);
+    var previousName = previousResponse ? await previousResponse.text() : "";
+    await meta.put(metaKey, new Response(cacheName, {
+      headers: { "Content-Type": "text/plain; charset=utf-8" }
+    }));
+
+    var cacheNames = await caches.keys();
+    await Promise.all(cacheNames.filter(function (name) {
+      return name.indexOf(DATA_CACHE_PREFIX) === 0 && name !== cacheName && name !== previousName;
+    }).map(function (name) { return caches.delete(name); }));
+    return true;
+  }
+
+  async function maybeRefreshDailyEdition() {
+    var now = madridNow();
+    if (now.minuteOfDay < DAILY_REFRESH_AFTER_MINUTE || editionIsCurrent(now.iso)) return;
+    if (dailyRefreshBusy || Date.now() - lastDailyAttempt < DAILY_RETRY_MS) return;
+    dailyRefreshBusy = true;
+    lastDailyAttempt = Date.now();
+    try {
+      if (await installDailyEdition(now.iso)) location.reload();
+    } catch (error) {
+      // Sense xarxa o edició encara no publicada: es conserva la darrera còpia local.
+    } finally {
+      dailyRefreshBusy = false;
+    }
+  }
 
   var slides = [];
   function build(code) {
@@ -241,7 +337,7 @@ body { font-family: "Source Serif 4", Georgia, serif; }
   var els = stage.querySelectorAll(".slide");
 
   // capçalera: bandera, data, número i avís si l'edició no és d'avui (segons la llengua de la diapositiva)
-  function todayIso() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function todayIso() { return madridNow().iso; }
   var curLang = null;
   function setLang(code) {
     if (!code || code === curLang) return; curLang = code;
@@ -254,8 +350,13 @@ body { font-family: "Source Serif 4", Georgia, serif; }
   }
   setLang(slides[0].lang);
 
-  function tick() { var d = new Date(); document.getElementById("clock").textContent = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); }
+  var CLOCK_FORMAT = new Intl.DateTimeFormat("ca-ES", {
+    timeZone: MADRID_TZ, hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  });
+  function tick() { document.getElementById("clock").textContent = CLOCK_FORMAT.format(new Date()); }
   tick(); setInterval(tick, 1000);
+  maybeRefreshDailyEdition();
+  setInterval(maybeRefreshDailyEdition, 60000);
   // bandeau défilant (texte répété pour une boucle continue)
   (function () {
     var MSG = [["CAT", "Segueix Visca Puigcerdà a Instagram @viscapuigcerda i WhatsApp"],
@@ -283,13 +384,11 @@ body { font-family: "Source Serif 4", Georgia, serif; }
   fitXifres(); window.addEventListener("resize", fitXifres); if (document.fonts) document.fonts.ready.then(fitXifres);
 
   // diapositives
-  var i = (Number(Q.get("debut")) || 0) - 1, bar = document.getElementById("bar"), started = Date.now();
+  var i = (Number(Q.get("debut")) || 0) - 1, bar = document.getElementById("bar");
   function next() {
     if (els.length === 0) return;
     if (i >= 0) els[i].classList.remove("on");
     i = (i + 1) % els.length;
-    // recàrrega (noves dades) només en tornar a la primera diapositiva
-    if (i === 0 && Date.now() - started > RELOAD_MIN * 60000) { location.reload(); return; }
     els[i].classList.add("on"); setLang(els[i].getAttribute("data-lang"));
     bar.style.transition = "none"; bar.style.width = "0";
     void bar.offsetWidth;
