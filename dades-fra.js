@@ -1,85 +1,84 @@
-// VISCA PUIGCERDÀ TV · dades du jour en français (généré à partir du PDF «FRA 2026 12 05 VISCA PUIGCERDA 07h00.pdf»)
-// Format: window.VISCA_TV_FRA = {...}. Mis à jour chaque matin par la tâche «visca-tv-actualitzacio».
+// VISCA PUIGCERDÀ TV · dades du jour en français (généré à partir du PDF «FRA AAAA MM JJ VISCA PUIGCERDA 07h00.pdf»)
+// Format : window.VISCA_TV_FRA = {...}. Mis à jour chaque matin par la tâche «visca-tv-actualitzacio».
 window.VISCA_TV_FRA = {
-  "data_iso": "2026-12-05",
-  "numero": "30",
-  "data_text": "Samedi 5 décembre 2026",
-  "sol": { "surt": "8.06", "pon": "17.19" },
+  "data_iso": "2026-12-10",
+  "numero": "35",
+  "data_text": "Jeudi, 10 décembre 2026",
+  "sol": { "surt": "8.10", "pon": "17.19" },
   "portada": {
-    "avantitol": "Économie",
-    "titol": "Au-delà de la neige : les Pyrénées dessinent l'après-neige",
-    "subtitol": "Le projet européen PITON, avec La Molina en site pilote, propose neuf initiatives pour la Cerdagne afin de diversifier l'économie et d'allonger la saison.",
-    "font": "Visca Puigcerdà"
+    "avantitol": "Pont de l'Immaculée",
+    "titol": "Gîtes ruraux à 75 % pour le pont",
+    "subtitol": "Le tourisme rural pyrénéen a dépassé les 70 % prévus. Les hôtels de montagne sont restés à 60 %.",
+    "font": "Pirineus Digital"
   },
   "xifres": [
-    { "n": "20 %", "t": "des revenus d'été visés par FGC en 2040" },
-    { "n": "90-95 %", "t": "des revenus des stations de FGC apportés par l'hiver" },
-    { "n": "9", "t": "initiatives pour la Cerdagne dans le projet PITON" },
-    { "n": "36 040 €", "t": "appel d'offres du Consell Comarcal ouvert jusqu'au 18/12" }
+    { "n": "600 m", "t": "de circuit nordique ouvert à Lles avec de la neige de culture" },
+    { "n": "75%", "t": "d'occupation des gîtes ruraux pendant le pont" },
+    { "n": "600 ha", "t": "de pinèdes cerdanes traitées contre la processionnaire" },
+    { "n": "100%", "t": "de probabilité de pluie vendredi à Puigcerdà" }
   ],
   "temps": {
-    "max": "13", "min": "-1", "icona": "sol-nuvol", "pluja": "30", "vent": "Calme",
-    "text": "Éclaircies, 30 % de risque de pluie et limite pluie-neige à 1 700 m. Gelée au petit matin, vent calme. Dimanche et lundi, plus sec.",
+    "max": "13", "min": "0", "icona": "sol-nuvol", "pluja": "0", "vent": "N 10 km/h",
+    "text": "Éclaircies et nuages, faible gelée au petit matin ; nuages élevés le soir. La pluie arrive vendredi, avec limite de neige à 1 600 m.",
     "dies": [
-      { "dia": "SA", "icona": "sol-nuvol", "cel": "Éclaircies", "pluja": "30", "vent": "Calme", "max": "13", "min": "-1" },
-      { "dia": "DI", "icona": "sol-nuvol", "cel": "Éclaircies", "pluja": "10", "vent": "N 5", "max": "12", "min": "-1" },
-      { "dia": "LU", "icona": "sol", "cel": "Peu nuageux", "pluja": "0", "vent": "Calme", "max": "11", "min": "-1" }
+      { "dia": "VE", "icona": "pluja", "cel": "Averses", "pluja": "100", "vent": "E 20", "max": "8", "min": "3" },
+      { "dia": "SA", "icona": "pluja", "cel": "Pluie faible", "pluja": "55", "vent": "N 10", "max": "10", "min": "1" },
+      { "dia": "DI", "icona": "pluja", "cel": "Pluie faible", "pluja": "55", "vent": "N 5", "max": "11", "min": "3" },
+      { "dia": "LU", "icona": "sol-nuvol", "cel": "Éclaircies", "pluja": "45", "vent": "N 10", "max": "13", "min": "2" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Appels d'offres 7 et 9/12", "text": "Lundi, clôture de l'appel d'offres pour les travaux de cinq logements municipaux (134 209,80 €) ; mercredi, celui des espaces verts (1,51 M€)." },
-    { "etiqueta": "Bus Blanc aujourd'hui", "text": "7 h 50, parking des Monges ; 7 h 55, Repsol. Retour à 15 h 25 / 15 h 30. 2 € le trajet." },
-    { "etiqueta": "Commerces ouverts", "text": "Pont : dim. 6, de 10 h à 14 h et de 17 h à 20 h 30 ; lun. 7, ouvert ; mar. 8, de 10 h à 14 h." },
-    { "etiqueta": "Gelée matin", "text": "Minimales de −1 °C pendant tout le pont : prudence sur trottoirs et routes verglacés." }
+    { "etiqueta": "Pluie vendredi", "text": "L'AEMET annonce 100 % de probabilité de pluie vendredi et 55 % samedi et dimanche ; limite de neige entre 1 500 et 1 800 m." },
+    { "etiqueta": "Verifactu", "text": "Les sociétés devront facturer avec un logiciel conforme à Verifactu dès le 1/1/2027 ; les autres, dont les indépendants, dès le 1/7/2027." }
   ],
   "noticies": [
-    { "seccio": "À la une", "titol": "La mairie cherche des alliés universitaires à Manresa", "text": "Le maire et deux conseillères visitent le campus UManresa (UVic-UCC) pour explorer des pistes de collaboration en formation, innovation et transfert de connaissances.", "font": "Visca Puigcerdà" },
-    { "seccio": "À la une", "titol": "Premier Bus Blanc et première neige à La Molina", "text": "Le premier Bus Blanc (2 €) part aujourd'hui à 7 h 50 du parking des Monges et à 7 h 55 de la Repsol ; La Molina ouvre partiellement.", "font": "Reclam · Pirineus Digital" },
-    { "seccio": "À la une", "titol": "FGC vise 20 % de ses revenus en été d'ici 2040", "text": "Aujourd'hui, l'hiver apporte 90 à 95 % des revenus des stations de FGC, l'été 3 à 5 %. Avec la marque Pirineu365, l'entreprise veut réduire la saisonnalité.", "font": "Viure als Pirineus" },
-    { "seccio": "À la une", "titol": "Masella n'ouvrira pas pour le pont", "text": "La station ouvrira dès que la neige le permettra ; La Molina skiera, elle, dès samedi.", "font": "Masella · Pirineus Digital" },
-    { "seccio": "Cerdagne", "titol": "Batxibac du Pere Borrell, une porte ouverte sur la France", "text": "Depuis 2015, le lycée de Puigcerdà propose le double diplôme batxillerat et baccalauréat ; dix élèves en première année et neuf en seconde cette année.", "font": "Pirineus Digital" },
-    { "seccio": "Cerdagne", "titol": "Neuf initiatives pour la Cerdagne", "text": "Des groupes de 5 à 15 personnes ont défini une vision pour 2050 : lignes de bus, parkings relais, recensement des logements vides, coopération agroalimentaire et préservation de la forêt.", "font": "Viure als Pirineus" }
+    { "seccio": "À la une", "titol": "Appel d'offres du Consell jusqu'au 18/12", "text": "Le Consell Comarcal reçoit des offres pour la rédaction d'un projet et la direction de travaux (exp. 1789/2026, 36 040 €).", "font": "Gobierto" },
+    { "seccio": "À la une", "titol": "Forum d'entreprises au Niu de l'Àliga", "text": "La Molina accueille aujourd'hui, jeudi 10, le forum «El Pirineu que no s'atura», première rencontre d'entreprises de Cerdagne et d'Alt Urgell.", "font": "Reclam" },
+    { "seccio": "À la une", "titol": "Collecte porte-à-porte", "text": "Vendredi 11, de 9 h à 14 h, remise du kit de collecte place del Rec ; aussi les 14, 18 et 21.", "font": "Reclam" },
+    { "seccio": "Cerdagne", "titol": "Les 5 000 visiteurs de la crèche de Prullans", "text": "La crèche vivante fête ses vingt ans avec environ 5 000 visiteurs lors des trois représentations du pont de l'Immaculée.", "font": "Pirineus Digital" },
+    { "seccio": "Cerdagne", "titol": "Cerdanya Nòrdic s'entraîne à Lles", "text": "Le club, dirigé techniquement par Piluca Gasch, a profité du circuit en neige de culture de Lles pour reprendre l'entraînement.", "font": "Viure als Pirineus" },
+    { "seccio": "Cerdagne", "titol": "Traitement aérien contre la processionnaire", "text": "Plus de 2 500 hectares de pinèdes de l'Alt Pirineu, dont 600 en Cerdagne, traités par voie aérienne avec un insecticide biologique.", "font": "Viure als Pirineus" }
   ],
   "breus": [
-    { "titol": "Kit du porte-à-porte", "text": "Le Bureau du logement du Consell Comarcal (pl. del Rec, 5) distribue kit et porte-clés les 7, 11, 14, 18 et 21 décembre, de 9 h à 14 h.", "font": "Reclam" },
-    { "titol": "Jouets solidaires jusqu'au 15/12", "text": "Le service Jeunesse (c/ Major, 50) collecte des jouets pour la campagne solidaire de Noël jusqu'au 15 décembre.", "font": "Reclam" },
-    { "titol": "San Silvestre : T-shirt garanti jusqu'au 15/12", "text": "La course du 31 décembre propose 5 km (18 €), courses enfants (12 €) et minis (10 €) ; 10 % des inscriptions iront à une association sociale locale.", "font": "Ajuntament" }
+    { "titol": "Horaires de Noël des commerces", "text": "Ouverts les 24 et 31 de 10 h à 13 h et de 16 h à 19 h, et les 26 et 27 de 10 h à 14 h et de 17 h à 20 h 30. Fermés le 25.", "font": "Reclam" },
+    { "titol": "Office de tourisme : horaires de Noël", "text": "Du 23 décembre au 5 janvier, ouvert du lundi au vendredi de 9 h 15 à 13 h et de 16 h à 19 h. Fermé les 25 et 26 décembre, puis les 1er, 6 et 7 janvier.", "font": "Reclam" },
+    { "titol": "Le Tió, place del Call", "text": "Jeudi 24 à 17 h, jeux traditionnels avec Fefe i Cia, «Hip Hop Party» de Dansart et chocolat chaud pour tous. Les enfants doivent apporter leur bâton.", "font": "Reclam" }
   ],
   "altra_banda": [
-    { "titol": "Marché de Noël et du vin à Saillagouse", "text": "Saillagouse tient du 5 au 7 décembre la 25e édition de son marché de Noël et salon du vin.", "font": "Tourisme Pyrénées-Orientales" },
-    { "titol": "Font-Romeu allume Noël", "text": "Le chalet de l'Avent et des Rois, avec marché de Noël, ouvre du 4 décembre au 8 janvier ; le marché d'hiver se poursuit jusqu'au 6 mars.", "font": "Tourisme Pyrénées-Orientales" }
+    { "titol": "Font-Romeu rend hommage à Oriol Cardona", "text": "Le campus de l'Université de Perpignan à Font-Romeu a honoré mardi le champion olympique de ski-alpinisme, qui s'y entraîne depuis ses 18 ans.", "font": "Pànxing" },
+    { "titol": "Font-Romeu veut agrandir son domaine", "text": "La station a ouvert le 4 décembre avec 5 télésièges et plus de 500 canons ; elle attend le froid pour étendre le domaine avant les vacances.", "font": "Guide-Ski" },
+    { "titol": "Week-end pour La Marató", "text": "Samedi à 17 h, El Torb et Puighavaneres chantent à la Vil·la Sant Joan ; dimanche, concert de Noël à Sant Domènec avec quatre chorales.", "font": "Ajuntament · Reclam · Pànxing" }
   ],
   "esports": [
-    { "titol": "Cinéma de montagne à Bellver", "text": "Le nouveau festival WILTH démarre aujourd'hui et demain à 18 h aux Escoles Velles, avec Marc Torralles, Piolet d'Or au Yerupajá.", "font": "Pirineus Digital" },
-    { "titol": "30e Fira Pirineu d'Esport i Natura", "text": "Bellver de Cerdanya accueille la foire du sport et de la nature pendant le pont de la Puríssima.", "font": "Pirineus Digital" },
-    { "titol": "San Silvestre : inscriptions ouvertes", "text": "La course du Nouvel An de Puigcerdà a des places limitées ; inscriptions sur cronosports.com.", "font": "Ajuntament" }
+    { "titol": "Le CGP féminin reçoit Huarte", "text": "Après la double victoire contre Tartalo, l'équipe senior féminine affronte Kosner Huarte samedi et dimanche à la patinoire.", "font": "Reclam" },
+    { "titol": "Triple affiche au Camp Municipal", "text": "Samedi, le CFP féminin reçoit le Juventud 25 de Septiembre et le masculin Sant Feliu Sasserra ; dimanche, le féminin joue contre Tibidabo Torre Romeu.", "font": "Reclam" }
   ],
   "agenda_avui": [
-    { "hora": "Jusqu'au 10", "que": "Auditions de Noël de l'École de musique Issi Fabra et du Conservatoire", "lloc": "Puigcerdà · horaires sur puigcerdaturisme.cat", "tipus": "MUSIQUE" },
-    { "hora": "Jusqu'au 15", "que": "Campagne de jouets solidaires", "lloc": "Àrea de Joventut, c/ Major, 50", "tipus": "SOLIDAIRE" },
-    { "hora": "Toute la journée", "que": "Marché trimestriel", "lloc": "Puigcerdà", "tipus": "MARCHÉ" },
-    { "hora": "Dès aujourd'hui", "que": "La Molina : ski à domaine partiel ; FGC met en service 268 canons à neige plus efficaces", "lloc": "La Molina", "tipus": "NEIGE" }
+    { "hora": "19 h 00", "que": "«De l'esbós al dibuix», de Marta Planas", "lloc": "Biblioteca Comtat de Cerdanya", "tipus": "Livres" }
   ],
   "agenda_propers": [
-    { "hora": "Sa 5 · 7 h 50", "que": "Bus Blanc vers La Molina et Masella (2 €)", "lloc": "Parking des Monges", "tipus": "NEIGE" },
-    { "hora": "Sa 5 · 20 h 30", "que": "Patinage artistique : «Charlie et la chocolaterie»", "lloc": "Patinoire du Poliesportiu", "tipus": "GLACE" },
-    { "hora": "Di 6 · 9 h–14 h", "que": "Marché de Noël d'occasion", "lloc": "Plaça del Rec", "tipus": "MARCHÉ" },
-    { "hora": "Di 6 · 12 h", "que": "Patinage artistique : «Charlie et la chocolaterie»", "lloc": "Patinoire du Poliesportiu", "tipus": "GLACE" },
-    { "hora": "Di 6 · 17 h", "que": "Quinto de la Penya Barcelonista", "lloc": "Rambla J. M. Martí, 12", "tipus": "TRADITION" },
-    { "hora": "Di 6 · 17 h 30", "que": "Loto du Poliesportiu (carton 15 €)", "lloc": "Local social du Club", "tipus": "LOTO" },
-    { "hora": "Di 6 · 18 h", "que": "Festival Orgues de Ponent i del Pirineu : Bonastre et Godall", "lloc": "Église paroissiale", "tipus": "MUSIQUE" },
-    { "hora": "Je 10 · 19 h", "que": "«De l'esbós al dibuix», de Marta Planas Pons", "lloc": "Bibliothèque Comtat de Cerdanya", "tipus": "LIVRES" },
-    { "hora": "Ve 11 · 18 h 30", "que": "École de castells (gratuit)", "lloc": "Museu Cerdà", "tipus": "CASTELLS" }
+    { "hora": "Ve 11 · 9 h–14 h", "que": "Remise du kit de collecte porte-à-porte", "lloc": "Plaça del Rec · aussi 14, 18 et 21", "tipus": "Service" },
+    { "hora": "Ve 11 · 18 h 30", "que": "École de castells", "lloc": "Museu Cerdà · gratuit · aussi ve 18", "tipus": "Tradition" },
+    { "hora": "Ve 11 · 21 h 00", "que": "Loto de Noël de l'Escola Alfons I", "lloc": "Ouverture des portes à 20 h", "tipus": "Tradition" },
+    { "hora": "Sa 12 · 17 h 00", "que": "Chants de Noël pour La Marató", "lloc": "Vil·la Sant Joan", "tipus": "Musique" },
+    { "hora": "Di 13 · 11 h 00", "que": "Chants de Noël pour La Marató", "lloc": "Penya Barcelonista", "tipus": "Musique" },
+    { "hora": "Di 13 · 17 h 00", "que": "Concert de Noël pour La Marató", "lloc": "Sant Domènec · don", "tipus": "Musique" },
+    { "hora": "Ma 15 · 20 h 30", "que": "Club de lecture : «Afirma Pereira»", "lloc": "Bibliothèque", "tipus": "Livres" },
+    { "hora": "Je 17 · 12 h 30", "que": "Prix du concours de poésie de Noël", "lloc": "Salle du conseil", "tipus": "Lettres" },
+    { "hora": "Sa 19 · 17 h 00", "que": "«Re-aprendre a contemplar»", "lloc": "Fundació Mentalitat Nova", "tipus": "Atelier" },
+    { "hora": "Je 24 · 17 h 00", "que": "Le «Caga Tió» de Noël", "lloc": "Plaça del Call", "tipus": "Noël" }
   ],
   "neu": [
-    { "lloc": "La Molina", "text": "Ski à domaine partiel dès ce samedi, avec le second tronçon de la télécabine Cadí-Moixeró jusqu'à Alp 2500." },
-    { "lloc": "Masella", "text": "Pas d'ouverture des pistes ce pont : Masella ouvrira dès que la neige le permettra." }
+    { "lloc": "Lles de Cerdagne nordique", "text": "Circuit d'environ 600 m en neige de culture, le seul de nordique ouvert dans l'Alt Pirineu. Vérifiez l'état avant de monter." },
+    { "lloc": "Limite de neige", "text": "1 600 m vendredi, entre 1 500 et 1 600 m samedi et 1 800 m dimanche. Vendredi, pluie assurée dans la vallée." },
+    { "lloc": "Bus blanc", "text": "Vers La Molina et Masella, 2 € le trajet, si les stations ouvrent. Départ à 7 h 50 du parking de las Monges." }
   ],
-  "efemeride": { "any": "1082", "text": "Mort assassiné, selon la tradition, lors d'une chasse à la Perxa de l'Astor (Gualba), Ramon Berenguer II, comte de Barcelone, dit Cap d'Estopes." },
+  "efemeride": {
+    "any": "1906",
+    "text": "Santiago Ramón y Cajal reçoit à Stockholm le prix Nobel de médecine, partagé avec Camillo Golgi, pour ses travaux sur le système nerveux."
+  },
   "licitacions": [
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Travaux d'aménagement de la première phase de 5 logements municipaux (2 lots)", "pressupost": "134.209,80 €", "tancament": "07/12" },
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Entretien et conservation des espaces verts de la commune (3 lots)", "pressupost": "1,51 M€", "tancament": "09/12" },
-    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Rédaction du projet de base et d'exécution, projet d'activité et direction des travaux", "pressupost": "36.040 €", "tancament": "18/12" }
+    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Rédaction du projet de base et d'exécution, projet d'activité, direction de travaux et CSS · exp. 1789/2026", "pressupost": "36 040 €", "tancament": "18/12" }
   ]
 };

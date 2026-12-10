@@ -21,11 +21,7 @@ body { font-family: "Source Serif 4", Georgia, serif; }
   padding: 0 3.5vw; border-bottom: .35vh solid var(--ink); background: var(--bg); z-index: 3; }
 #brand, #meta, #clock { font-family: Oswald, Arial, sans-serif; font-size: 3.8vh; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
 #brand span { color: var(--accent); }
-#brand #lang { margin-left: .9em; color: var(--ink); font: inherit; letter-spacing: inherit; white-space: nowrap; }
-#lang svg { height: .82em; width: auto; display: inline-block; vertical-align: baseline; margin-right: .35em; }  /* hauteur = capitales d'Oswald, posé sur la ligne de base */
-#meta { font-family: Oswald, Arial, sans-serif; font-size: 3.8vh; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); text-align: center; }
 #clock { font-variant-numeric: tabular-nums; text-align: right; }
-#meta { flex: 1; white-space: nowrap; overflow: hidden; padding: 0 2vw; }
 
 #stage { position: fixed; top: 9vh; bottom: 7vh; left: 0; right: 0; }
 .slide { position: absolute; inset: 0; padding: 5vh 5vw 3vh; display: flex; flex-direction: column; justify-content: center;
@@ -89,28 +85,40 @@ body { font-family: "Source Serif 4", Georgia, serif; }
 #bar { position: fixed; bottom: 7vh; left: 0; height: .6vh; background: var(--accent); width: 0; z-index: 4; }
 #stale { color: var(--hot); white-space: nowrap; padding-right: 2vw; }
 #stale:empty { display: none; }
-#bottom { padding: 0 0 0 3.5vw; }
-#ticker { flex: 1; overflow: hidden; white-space: nowrap; height: 100%; display: flex; align-items: center; }
+/* bandeau du haut : défilant entre PUIGCERDA.TV et l'heure */
+#ticker { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; height: 100%; display: flex; align-items: center; margin: 0 2.5vw;
+  font-family: Oswald, Arial, sans-serif; font-size: 3vh; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 3vw, #000 calc(100% - 3vw), transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 3vw, #000 calc(100% - 3vw), transparent 100%); }
 #ticker-in { display: inline-block; white-space: nowrap; will-change: transform; animation: defila var(--tdur, 30s) linear infinite; }
-#ticker-in span { padding-right: 12vw; }
+#ticker-in > span { padding-right: 8vw; }
+#ticker .dt { color: var(--ink); }
+#ticker .sep { color: var(--accent); margin: 0 .8em; }
 #ticker .ig { color: var(--accent); font-weight: inherit; }
 #ticker .tf { font-style: normal; color: var(--ink); margin-right: .7em; }
-#ticker .tf svg { height: .82em; width: auto; display: inline-block; vertical-align: baseline; margin-right: .35em; }  /* même picto que l'en-tête */  /* même jaune que le point de PUIGCERDA.TV */
+#ticker .tf svg, #lang svg, #next svg { height: .82em; width: auto; display: inline-block; vertical-align: baseline; margin-right: .35em; }  /* hauteur = capitales d'Oswald, posé sur la ligne de base */
+/* bandeau du bas : langue de la diapositive + autres langues avec compte à rebours */
+#bottom { padding: 0 3.5vw; font-size: 3vh; }
+#lang { color: var(--ink); font-size: 3.6vh; font-weight: 500; letter-spacing: .08em; white-space: nowrap; }
+#next { margin-left: auto; display: flex; gap: 3.5vw; white-space: nowrap; }
+#next .nx { color: var(--muted); }
+#next .cd { color: var(--accent); font-variant-numeric: tabular-nums; margin-left: .6em; display: inline-block; min-width: 2.6em; text-align: right; }
 @keyframes defila { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 #empty { font-size: 4vh; color: var(--muted); }
 </style>
 </head>
 <body>
 <div id="top">
-  <div id="brand">PUIGCERDA<span>.</span>TV<span id="lang"></span></div>
-  <div id="meta"></div>
+  <div id="brand">PUIGCERDA<span>.</span>TV</div>
+  <div id="ticker"><div id="ticker-in"></div></div>
   <div id="clock">--:--</div>
 </div>
 <div id="stage"></div>
 <div id="bar"></div>
 <div id="bottom">
   <span id="stale"></span>
-  <div id="ticker"><div id="ticker-in"></div></div>
+  <span id="lang"></span>
+  <div id="next"></div>
 </div>
 
 <script>
@@ -339,36 +347,53 @@ if ("serviceWorker" in navigator) {
   // capçalera: bandera, data, número i avís si l'edició no és d'avui (segons la llengua de la diapositiva)
   function todayIso() { return madridNow().iso; }
   var curLang = null;
+  var langs = slides.map(function (s) { return s.lang; });
   function setLang(code) {
     if (!code || code === curLang) return; curLang = code;
     var t = L[code], D = t.D;
-    document.getElementById("lang").innerHTML = FLAG[code] + code; if (window.fitFlags) window.fitFlags();
-    document.getElementById("meta").textContent = D ? (D.data_text || "") : "";
+    document.getElementById("lang").innerHTML = FLAG[code] + code;
+    document.getElementById("next").innerHTML = ORDRE.filter(function (c) { return c !== code && langs.indexOf(c) >= 0; }).map(function (c) {
+      return '<span class="nx" data-l="' + c + '">' + FLAG[c] + c + '<span class="cd"></span></span>'; }).join("");
+    if (window.fitFlags) window.fitFlags();
     var st = "";
     if (D && D.data_iso && D.data_iso !== todayIso()) { var p = D.data_iso.split("-"); st = t.edicio + " " + Number(p[2]) + " " + t.mes[Number(p[1]) - 1]; }
     document.getElementById("stale").textContent = st;
   }
   setLang(slides[0].lang);
 
+  // compte enrere fins a la propera diapositiva de cada altra llengua
+  var i = -1, slideStart = Date.now();
+  function countdown() {
+    var n = els.length;
+    Array.prototype.forEach.call(document.querySelectorAll("#next .nx"), function (x) {
+      var c = x.getAttribute("data-l"), k = 1;
+      while (k <= n && langs[(i + k) % n] !== c) k++;
+      var ms = Math.max(0, slideStart + DUR - Date.now()) + (k - 1) * DUR;
+      var s = Math.ceil(ms / 1000);
+      x.querySelector(".cd").textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+    });
+  }
   var CLOCK_FORMAT = new Intl.DateTimeFormat("ca-ES", {
     timeZone: MADRID_TZ, hour: "2-digit", minute: "2-digit", hourCycle: "h23"
   });
-  function tick() { document.getElementById("clock").textContent = CLOCK_FORMAT.format(new Date()); }
-  tick(); setInterval(tick, 1000);
+  function tick() { document.getElementById("clock").textContent = CLOCK_FORMAT.format(new Date()); countdown(); }
+  tick(); setInterval(tick, 250);
   maybeRefreshDailyEdition();
   setInterval(maybeRefreshDailyEdition, 60000);
-  // bandeau défilant (texte répété pour une boucle continue)
+  // bandeau défilant du haut (date + messages, texte répété pour une boucle continue)
   (function () {
     var MSG = [["CAT", "Segueix Visca Puigcerdà a Instagram @viscapuigcerda i WhatsApp"],
                ["FRA", "Suivez Visca Puigcerdà sur Instagram @viscapuigcerda et WhatsApp"],
                ["CAS", "Sigue a Visca Puigcerdà en Instagram @viscapuigcerda y WhatsApp"]];
     var el = document.getElementById("ticker-in");
-    var one = MSG.map(function (m) { return "<span><i class=\"tf\">" + FLAG[m[0]] + m[0] + "</i>" + m[1].replace(/@viscapuigcerda/g, "<b class=\"ig\">@viscapuigcerda</b>") + "</span>"; }).join("");
+    var one = MSG.map(function (m) {
+      var D = L[m[0]].D, dt = D && D.data_text ? '<span class="dt">' + esc(D.data_text) + '</span><span class="sep">·</span>' : "";
+      return "<span><i class=\"tf\">" + FLAG[m[0]] + m[0] + "</i>" + dt + m[1].replace(/@viscapuigcerda/g, "<b class=\"ig\">@viscapuigcerda</b>") + "</span>"; }).join("");
     el.innerHTML = one + one;
     var px = el.scrollWidth / 2; el.style.setProperty("--tdur", Math.round(px / 70) + "s"); })();
   // banderes: alçada = majúscules d'Oswald arrodonida al píxel, sobre la línia de base
   function fitFlags() {
-    Array.prototype.forEach.call(document.querySelectorAll("#lang svg, #ticker .tf svg"), function (g) {
+    Array.prototype.forEach.call(document.querySelectorAll("#lang svg, #ticker .tf svg, #next svg"), function (g) {
       var fs = parseFloat(getComputedStyle(g.parentNode).fontSize);
       var hpx = Math.ceil(fs * 0.819);
       g.style.height = hpx + "px"; g.style.width = Math.round(hpx * 1.5) + "px";
@@ -384,12 +409,13 @@ if ("serviceWorker" in navigator) {
   fitXifres(); window.addEventListener("resize", fitXifres); if (document.fonts) document.fonts.ready.then(fitXifres);
 
   // diapositives
-  var i = (Number(Q.get("debut")) || 0) - 1, bar = document.getElementById("bar");
+  i = (Number(Q.get("debut")) || 0) - 1; var bar = document.getElementById("bar");
   function next() {
     if (els.length === 0) return;
     if (i >= 0) els[i].classList.remove("on");
     i = (i + 1) % els.length;
-    els[i].classList.add("on"); setLang(els[i].getAttribute("data-lang"));
+    slideStart = Date.now();
+    els[i].classList.add("on"); setLang(els[i].getAttribute("data-lang")); countdown();
     bar.style.transition = "none"; bar.style.width = "0";
     void bar.offsetWidth;
     bar.style.transition = "width " + DUR + "ms linear"; bar.style.width = "100%";

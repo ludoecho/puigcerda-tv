@@ -1,85 +1,84 @@
-// VISCA PUIGCERDÀ TV · datos del día en castellano (generado a partir del PDF «CAS 2026 12 05 VISCA PUIGCERDA 07h00.pdf»)
+// VISCA PUIGCERDÀ TV · datos del día en castellano (generado a partir del PDF «CAS AAAA MM JJ VISCA PUIGCERDA 07h00.pdf»)
 // Formato: window.VISCA_TV_CAS = {...}. Actualizado cada mañana por la tarea «visca-tv-actualitzacio».
 window.VISCA_TV_CAS = {
-  "data_iso": "2026-12-05",
-  "numero": "30",
-  "data_text": "Sábado, 5 de diciembre de 2026",
-  "sol": { "surt": "8:06", "pon": "17:19" },
+  "data_iso": "2026-12-10",
+  "numero": "35",
+  "data_text": "Jueves, 10 de diciembre de 2026",
+  "sol": { "surt": "8.10", "pon": "17.19" },
   "portada": {
-    "avantitol": "Economía",
-    "titol": "Más allá de la nieve: el Pirineo dibuja cómo vivir cuando haya menos",
-    "subtitol": "El proyecto europeo PITON, con La Molina como piloto, propone nueve iniciativas para la Cerdanya para diversificar la economía y alargar la temporada.",
-    "font": "Visca Puigcerdà"
+    "avantitol": "Puente de la Inmaculada",
+    "titol": "Las casas rurales, al 75% en el puente",
+    "subtitol": "El turismo rural del Pirineo superó la previsión del 70%. Los hoteles de montaña se quedaron en el 60%.",
+    "font": "Pirineus Digital"
   },
   "xifres": [
-    { "n": "20%", "t": "de los ingresos de verano que FGC quiere alcanzar en 2040" },
-    { "n": "90-95%", "t": "de los ingresos de las estaciones de FGC que aporta el invierno" },
-    { "n": "9", "t": "iniciativas para la Cerdanya del proyecto PITON" },
-    { "n": "36.040 €", "t": "licitación abierta del Consell Comarcal hasta el 18/12" }
+    { "n": "600 m", "t": "de circuito nórdico abierto en Lles con nieve fabricada" },
+    { "n": "75%", "t": "de ocupación de las casas rurales en el puente" },
+    { "n": "600 ha", "t": "de pinares cerdanos tratados contra la procesionaria" },
+    { "n": "100%", "t": "de probabilidad de lluvia el viernes en Puigcerdà" }
   ],
   "temps": {
-    "max": "13", "min": "-1", "icona": "sol-nuvol", "pluja": "30", "vent": "Calma",
-    "text": "Intervalos de nubes, con un 30% de probabilidad de lluvia y cota de nieve a 1.700 m. Helada a primera hora y viento en calma. Domingo y lunes, más seco.",
+    "max": "13", "min": "0", "icona": "sol-nuvol", "pluja": "0", "vent": "N 10 km/h",
+    "text": "Intervalos de nubes y helada débil a primera hora; nubes altas por la tarde. El viernes llega la lluvia, con cota de nieve a 1.600 m.",
     "dies": [
-      { "dia": "SA", "icona": "sol-nuvol", "cel": "Intervalos", "pluja": "30", "vent": "Calma", "max": "13", "min": "-1" },
-      { "dia": "DO", "icona": "sol-nuvol", "cel": "Intervalos", "pluja": "10", "vent": "N 5", "max": "12", "min": "-1" },
-      { "dia": "LU", "icona": "sol", "cel": "Poco nuboso", "pluja": "0", "vent": "Calma", "max": "11", "min": "-1" }
+      { "dia": "VI", "icona": "pluja", "cel": "Chubascos", "pluja": "100", "vent": "E 20", "max": "8", "min": "3" },
+      { "dia": "SA", "icona": "pluja", "cel": "Lluvia débil", "pluja": "55", "vent": "N 10", "max": "10", "min": "1" },
+      { "dia": "DO", "icona": "pluja", "cel": "Lluvia débil", "pluja": "55", "vent": "N 5", "max": "11", "min": "3" },
+      { "dia": "LU", "icona": "sol-nuvol", "cel": "Intervalos", "pluja": "45", "vent": "N 10", "max": "13", "min": "2" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Licitaciones 7 y 9/12", "text": "El lunes cierra la de obras de cinco viviendas municipales (134.209,80 €); el miércoles, la del verde urbano (1,51 M€)." },
-    { "etiqueta": "Bus Blanc hoy", "text": "7:50 h, aparcamiento de les Monges; 7:55 h, Repsol. Regreso a las 15:25/15:30 h. 2 € el trayecto." },
-    { "etiqueta": "Comercio abierto", "text": "Puente: do 6, de 10 a 14 h y de 17 a 20:30 h; lu 7, abierto; ma 8, de 10 a 14 h." },
-    { "etiqueta": "Helada mañana", "text": "Mínimas de 1 grado bajo cero todo el puente: cuidado con el hielo en aceras y carreteras." }
+    { "etiqueta": "Lluvia", "text": "La AEMET da un 100% de probabilidad de lluvia el viernes y un 55% el sábado y el domingo; cota de nieve entre 1.500 y 1.800 m." },
+    { "etiqueta": "Normativa", "text": "Verifactu: las sociedades deberán facturar con software adaptado desde el 1/1/2027; el resto, autónomos incluidos, desde el 1/7/2027." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "El Ajuntament busca aliados universitarios en Manresa", "text": "El alcalde y dos concejalas visitan el campus UManresa (UVic-UCC) para explorar vías de colaboración en formación, innovación y transferencia de conocimiento.", "font": "Visca Puigcerdà" },
-    { "seccio": "En portada", "titol": "Primer Bus Blanc y primera nieve en La Molina", "text": "Hoy sale el primer Bus Blanc (2 €) a las 7:50 h del aparcamiento de les Monges y a las 7:55 h de la Repsol; La Molina abre con dominio parcial.", "font": "Reclam · Pirineus Digital" },
-    { "seccio": "En portada", "titol": "FGC quiere que el verano sea el 20% de los ingresos en 2040", "text": "Hoy el invierno aporta el 90-95% de los ingresos de las estaciones de FGC y el verano, un 3-5%. Con la marca Pirineu365, la empresa quiere reducir la estacionalidad.", "font": "Viure als Pirineus" },
-    { "seccio": "En portada", "titol": "Masella no abrirá por el puente", "text": "La estación abrirá cuando la nieve lo permita; La Molina sí esquiará desde este sábado.", "font": "Masella · Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Bachibac del Pere Borrell, una puerta abierta a Francia", "text": "Desde 2015, el instituto de Puigcerdà ofrece la doble titulación de bachillerato y baccalauréat; este curso lo estudian diez alumnos en primero y nueve en segundo.", "font": "Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Nueve iniciativas para la Cerdanya", "text": "Grupos de 5 a 15 personas definieron una visión para 2050: líneas de bus, aparcamientos disuasorios, censo de vivienda vacía, cooperación agroalimentaria y preservación del bosque.", "font": "Viure als Pirineus" }
+    { "seccio": "En portada", "titol": "Licitación del Consell hasta el 18/12", "text": "El Consell Comarcal admite ofertas para la redacción de un proyecto y la dirección de obra (exp. 1789/2026, 36.040 €).", "font": "Gobierto" },
+    { "seccio": "En portada", "titol": "Foro de empresas en el Niu de l'Àliga", "text": "La Molina acoge hoy, jueves 10, el foro «El Pirineu que no s'atura», primer encuentro de empresas de la Cerdanya y el Alt Urgell.", "font": "Reclam" },
+    { "seccio": "En portada", "titol": "Recogida puerta a puerta", "text": "El viernes 11, de 9 a 14 h, entrega del kit de recogida en la plaza del Rec; también los días 14, 18 y 21.", "font": "Reclam" },
+    { "seccio": "Cerdanya", "titol": "El belén viviente de Prullans cumple veinte años", "text": "Unos 5.000 visitantes en las tres representaciones del puente de la Inmaculada; nueva iluminación alrededor de la iglesia.", "font": "Pirineus Digital" },
+    { "seccio": "Cerdanya", "titol": "Cerdanya Nòrdic entrena en Lles", "text": "El club, con Piluca Gasch como directora técnica, ha aprovechado el circuito de nieve fabricada de Lles para volver a los entrenamientos.", "font": "Viure als Pirineus" },
+    { "seccio": "Cerdanya", "titol": "Tratamiento aéreo contra la procesionaria", "text": "Más de 2.500 hectáreas de pinares del Alt Pirineu, 600 de ellas en la Cerdanya, tratadas con insecticida biológico.", "font": "Viure als Pirineus" }
   ],
   "breus": [
-    { "titol": "Kit del puerta a puerta", "text": "La Oficina de Vivienda del Consell Comarcal (pl. del Rec, 5) entrega el kit y el llavero los días 7, 11, 14, 18 y 21 de diciembre, de 9 a 14 h.", "font": "Reclam" },
-    { "titol": "Juguete solidario hasta el 15/12", "text": "El Área de Juventud (c/ Major, 50) recoge juguetes para la campaña solidaria de Navidad hasta el 15 de diciembre.", "font": "Reclam" },
-    { "titol": "San Silvestre: camiseta garantizada hasta el 15/12", "text": "La carrera del 31 de diciembre ofrece 5 km (18 €), carreras infantiles (12 €) y minis (10 €); el 10% de las inscripciones irá a una entidad social local.", "font": "Ajuntament" }
+    { "titol": "Horarios del comercio en Navidad", "text": "Los comercios abrirán los días 24 y 31 de 10 a 13 h y de 16 a 19 h, y los días 26 y 27 de 10 a 14 h y de 17 a 20:30 h. El día 25, cerrado.", "font": "Reclam" },
+    { "titol": "Oficina de Turismo en Navidad", "text": "Del 23 de diciembre al 5 de enero, de lunes a viernes de 9:15 a 13 h y de 16 a 19 h. Cerrará los días 25 y 26, y el 1, 6 y 7 de enero.", "font": "Reclam" },
+    { "titol": "El Tió, en la plaza del Call", "text": "El jueves 24 a las 17 h, juegos tradicionales con Fefe i Cia, «Hip Hop Party» de Dansart y coca para todos. Los niños deben llevar el palo.", "font": "Reclam" }
   ],
   "altra_banda": [
-    { "titol": "Mercado de Navidad y del vino en Saillagouse", "text": "Saillagouse celebra del 5 al 7 de diciembre la 25.ª edición de su mercado de Navidad y salón del vino.", "font": "Tourisme Pyrénées-Orientales" },
-    { "titol": "Font-Romeu enciende la Navidad", "text": "El chalet del Adviento y de los Reyes, con mercado de Navidad, abre del 4 de diciembre al 8 de enero; el mercado de invierno continúa hasta el 6 de marzo.", "font": "Tourisme Pyrénées-Orientales" }
+    { "titol": "Font-Romeu homenajea a Oriol Cardona", "text": "El campus de la Universitat de Perpinyà en Font-Romeu rindió homenaje al campeón olímpico de esquí de montaña, que entrena allí desde los 18 años.", "font": "Pànxing" },
+    { "titol": "Font-Romeu quiere ampliar pistas", "text": "La estación abrió el 4 de diciembre con 5 telesillas y más de 500 cañones, y espera el frío para ampliar el dominio antes de las vacaciones francesas.", "font": "Guide-Ski" },
+    { "titol": "Fin de semana por La Marató", "text": "El sábado a las 17 h, El Torb y Puighavaneres cantan villancicos en la Vil·la Sant Joan; el domingo, concierto de Navidad en Sant Domènec.", "font": "Ajuntament · Reclam · Pànxing" }
   ],
   "esports": [
-    { "titol": "Cine de montaña en Bellver", "text": "El nuevo festival WILTH se estrena hoy y mañana a las 18 h en las Escoles Velles, con Marc Torralles, Piolet d'Or en el Yerupajá.", "font": "Pirineus Digital" },
-    { "titol": "30.ª Fira Pirineu d'Esport i Natura", "text": "Bellver de Cerdanya acoge la feria de deporte y naturaleza durante el puente de la Inmaculada.", "font": "Pirineus Digital" },
-    { "titol": "San Silvestre: inscripciones abiertas", "text": "La carrera de Fin de Año de Puigcerdà tiene plazas limitadas; inscripciones en cronosports.com.", "font": "Ajuntament" }
+    { "titol": "El CGP femenino recibe al Huarte", "text": "Tras la doble goleada al Tartalo, el sénior femenino juega sábado y domingo contra el Kosner Huarte en la pista de hielo.", "font": "Reclam" },
+    { "titol": "Triple cita en el Camp Municipal", "text": "El sábado, el CFP femenino recibe al Juventud 25 de Septiembre y el masculino, al Sant Feliu Sasserra; el domingo, el femenino juega contra el Tibidabo Torre Romeu.", "font": "Reclam" }
   ],
   "agenda_avui": [
-    { "hora": "Hasta el 10", "que": "Audiciones de Navidad de la Escola de Música Issi Fabra y del Conservatorio", "lloc": "Puigcerdà · horarios en puigcerdaturisme.cat", "tipus": "MÚSICA" },
-    { "hora": "Hasta el 15", "que": "Campaña del juguete solidario", "lloc": "Área de Juventud, c/ Major, 50", "tipus": "SOLIDARIO" },
-    { "hora": "Todo el día", "que": "Mercado trimestral", "lloc": "Puigcerdà", "tipus": "MERCADO" },
-    { "hora": "Desde hoy", "que": "La Molina: esquí con dominio parcial; FGC estrena 268 cañones de nieve más eficientes", "lloc": "La Molina", "tipus": "NIEVE" }
+    { "hora": "19:00 h", "que": "«De l'esbós al dibuix», de Marta Planas", "lloc": "Biblioteca Comtat de Cerdanya", "tipus": "Libros" }
   ],
   "agenda_propers": [
-    { "hora": "Sá 5 · 7:50", "que": "Bus Blanc hacia La Molina y Masella (2 €)", "lloc": "Aparcamiento de les Monges", "tipus": "NIEVE" },
-    { "hora": "Sá 5 · 20:30", "que": "Patinaje artístico: «Charlie i la fàbrica de xocolata»", "lloc": "Pista de hielo del Poliesportiu", "tipus": "HIELO" },
-    { "hora": "Do 6 · 9–14", "que": "Mercado de segunda mano de Navidad", "lloc": "Plaza del Rec", "tipus": "MERCADO" },
-    { "hora": "Do 6 · 12:00", "que": "Patinaje artístico: «Charlie i la fàbrica de xocolata»", "lloc": "Pista de hielo del Poliesportiu", "tipus": "HIELO" },
-    { "hora": "Do 6 · 17:00", "que": "Quinto de la Penya Barcelonista", "lloc": "Rambla J. M. Martí, 12", "tipus": "TRADICIÓN" },
-    { "hora": "Do 6 · 17:30", "que": "Quina del Poliesportiu (cartón 15 €)", "lloc": "Local social del Club", "tipus": "QUINA" },
-    { "hora": "Do 6 · 18:00", "que": "Festival Orgues de Ponent i del Pirineu: Bonastre y Godall", "lloc": "Iglesia parroquial", "tipus": "MÚSICA" },
-    { "hora": "Ju 10 · 19 h", "que": "«De l'esbós al dibuix», de Marta Planas Pons", "lloc": "Biblioteca Comtat de Cerdanya", "tipus": "LIBROS" },
-    { "hora": "Vi 11 · 18:30", "que": "Escuela de castells (gratis)", "lloc": "Museu Cerdà", "tipus": "CASTELLS" }
+    { "hora": "Vi 11 · 9–14 h", "que": "Entrega del kit de recogida puerta a puerta", "lloc": "Plaça del Rec · también 14, 18 y 21", "tipus": "Servicio" },
+    { "hora": "Vi 11 · 18:30 h", "que": "Escuela de castells", "lloc": "Museu Cerdà · gratis · también vi 18", "tipus": "Tradición" },
+    { "hora": "Vi 11 · 21:00 h", "que": "Quina de Navidad de la Escola Alfons I", "lloc": "Puertas a las 20 h", "tipus": "Tradición" },
+    { "hora": "Sa 12 · 17:00 h", "que": "Villancicos por La Marató: El Torb y Puighavaneres", "lloc": "Vil·la Sant Joan", "tipus": "Música" },
+    { "hora": "Do 13 · 11:00 h", "que": "Villancicos por La Marató", "lloc": "Penya Barcelonista", "tipus": "Música" },
+    { "hora": "Do 13 · 17:00 h", "que": "Concierto de Navidad por La Marató", "lloc": "Sant Domènec · donativo", "tipus": "Música" },
+    { "hora": "Ma 15 · 20:30 h", "que": "Club de lectura: «Afirma Pereira»", "lloc": "Biblioteca", "tipus": "Libros" },
+    { "hora": "Ju 17 · 12:30 h", "que": "Premios del Concurso de poesía de Navidad", "lloc": "Sala de plens", "tipus": "Letras" },
+    { "hora": "Sa 19 · 17:00 h", "que": "«Re-aprendre a contemplar»", "lloc": "Fundació Mentalitat Nova", "tipus": "Taller" },
+    { "hora": "Ju 24 · 17:00 h", "que": "El «Caga Tió» de Navidad", "lloc": "Plaça del Call", "tipus": "Navidad" }
   ],
   "neu": [
-    { "lloc": "La Molina", "text": "Esquí con dominio parcial desde este sábado, con el segundo tramo de la telecabina Cadí-Moixeró hasta Alp 2500." },
-    { "lloc": "Masella", "text": "No abrirá pistas este puente: lo hará el primer día que la nieve lo permita." }
+    { "lloc": "Lles de Cerdanya nórdico", "text": "Circuito de unos 600 m con nieve producida, el único de nórdico abierto en el Alt Pirineu. Consulte el estado antes de subir." },
+    { "lloc": "Cota de nieve", "text": "1.600 m el viernes, entre 1.500 y 1.600 m el sábado y 1.800 m el domingo. El viernes, lluvia segura en el valle." },
+    { "lloc": "Bus blanco", "text": "Hacia La Molina y Masella, 2 € por trayecto, si las estaciones abren. Salida a las 7:50 h del aparcamiento de les Monges." }
   ],
-  "efemeride": { "any": "1082", "text": "Muere asesinado, según la tradición, durante una cacería en la Perxa de l'Astor (Gualba), Ramón Berenguer II, conde de Barcelona, apodado Cap d'Estopes." },
+  "efemeride": {
+    "any": "1906",
+    "text": "Santiago Ramón y Cajal recibe en Estocolmo el premio Nobel de Medicina, compartido con Camillo Golgi, por sus trabajos sobre el sistema nervioso."
+  },
   "licitacions": [
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Obras de adecuación de la primera fase de 5 viviendas municipales (2 lotes)", "pressupost": "134.209,80 €", "tancament": "07/12" },
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Mantenimiento y conservación del verde urbano del municipio (3 lotes)", "pressupost": "1,51 M€", "tancament": "09/12" },
-    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Redacción de proyecto básico y de ejecución, proyecto de actividad y dirección de obra", "pressupost": "36.040 €", "tancament": "18/12" }
+    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Redacción de proyecto básico y de ejecución, proyecto de actividad, dirección de obra y CSS · exp. 1789/2026", "pressupost": "36.040 €", "tancament": "18/12" }
   ]
 };
