@@ -99,7 +99,7 @@ body { font-family: "Source Serif 4", Georgia, serif; }
 #ticker .tf svg, #lang svg, #next svg { height: .82em; width: auto; display: inline-block; vertical-align: baseline; margin-right: .35em; }  /* hauteur = capitales d'Oswald, posé sur la ligne de base */
 /* bandeau du bas : langue de la diapositive + autres langues avec compte à rebours */
 #bottom { padding: 0 3.5vw; font-size: 3vh; }
-#lang { color: var(--ink); font-size: 3.6vh; font-weight: 500; letter-spacing: .08em; white-space: nowrap; }
+#lang { color: var(--ink); font-size: 3.4vh; font-weight: 500; letter-spacing: .08em; white-space: nowrap; }
 #next { margin-left: auto; display: flex; gap: 3.5vw; white-space: nowrap; }
 #next .nx { color: var(--muted); }
 #next .cd { color: var(--accent); font-variant-numeric: tabular-nums; margin-left: .6em; display: inline-block; min-width: 2.6em; text-align: right; }
@@ -348,12 +348,31 @@ if ("serviceWorker" in navigator) {
   function todayIso() { return madridNow().iso; }
   var curLang = null;
   var langs = slides.map(function (s) { return s.lang; });
+  // bandeau du bas : nom complet de la langue en cours, et « Édition … dans » dans la langue de chaque autre édition
+  var NOM = { CAT: "Català", FRA: "Français", CAS: "Castellano" };
+  var EDI = { CAT: "Edició en català d'aquí a", FRA: "Édition française dans", CAS: "Edición en castellano dentro de" };
+  // bandeau défilant du haut : date + message, uniquement dans la langue des diapositives en cours
+  var MSG = { CAT: "Segueix Visca Puigcerdà a Instagram @viscapuigcerda i WhatsApp",
+              FRA: "Suivez Visca Puigcerdà sur Instagram @viscapuigcerda et WhatsApp",
+              CAS: "Sigue a Visca Puigcerdà en Instagram @viscapuigcerda y WhatsApp" };
+  function setTicker(code) {
+    var el = document.getElementById("ticker-in"), D = L[code].D;
+    var dt = D && D.data_text ? '<span class="dt">' + esc(D.data_text) + '</span><span class="sep">·</span>' : "";
+    var one = "<span><i class=\"tf\">" + FLAG[code] + code + "</i>" + dt + MSG[code].replace(/@viscapuigcerda/g, "<b class=\"ig\">@viscapuigcerda</b>") + "</span>";
+    el.innerHTML = one;
+    var w = el.scrollWidth || 1, k = Math.max(1, Math.ceil(document.getElementById("ticker").clientWidth / w));
+    var half = new Array(k + 1).join(one);   // assez long pour remplir la largeur, puis doublé pour la boucle
+    el.innerHTML = half + half;
+    el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+    el.style.setProperty("--tdur", Math.round((el.scrollWidth / 2) / 70) + "s");
+  }
   function setLang(code) {
     if (!code || code === curLang) return; curLang = code;
     var t = L[code], D = t.D;
-    document.getElementById("lang").innerHTML = FLAG[code] + code;
+    document.getElementById("lang").innerHTML = FLAG[code] + NOM[code];
     document.getElementById("next").innerHTML = ORDRE.filter(function (c) { return c !== code && langs.indexOf(c) >= 0; }).map(function (c) {
-      return '<span class="nx" data-l="' + c + '">' + FLAG[c] + c + '<span class="cd"></span></span>'; }).join("");
+      return '<span class="nx" data-l="' + c + '">' + FLAG[c] + EDI[c] + '<span class="cd"></span></span>'; }).join("");
+    setTicker(code);
     if (window.fitFlags) window.fitFlags();
     var st = "";
     if (D && D.data_iso && D.data_iso !== todayIso()) { var p = D.data_iso.split("-"); st = t.edicio + " " + Number(p[2]) + " " + t.mes[Number(p[1]) - 1]; }
@@ -380,17 +399,6 @@ if ("serviceWorker" in navigator) {
   tick(); setInterval(tick, 250);
   maybeRefreshDailyEdition();
   setInterval(maybeRefreshDailyEdition, 60000);
-  // bandeau défilant du haut (date + messages, texte répété pour une boucle continue)
-  (function () {
-    var MSG = [["CAT", "Segueix Visca Puigcerdà a Instagram @viscapuigcerda i WhatsApp"],
-               ["FRA", "Suivez Visca Puigcerdà sur Instagram @viscapuigcerda et WhatsApp"],
-               ["CAS", "Sigue a Visca Puigcerdà en Instagram @viscapuigcerda y WhatsApp"]];
-    var el = document.getElementById("ticker-in");
-    var one = MSG.map(function (m) {
-      var D = L[m[0]].D, dt = D && D.data_text ? '<span class="dt">' + esc(D.data_text) + '</span><span class="sep">·</span>' : "";
-      return "<span><i class=\"tf\">" + FLAG[m[0]] + m[0] + "</i>" + dt + m[1].replace(/@viscapuigcerda/g, "<b class=\"ig\">@viscapuigcerda</b>") + "</span>"; }).join("");
-    el.innerHTML = one + one;
-    var px = el.scrollWidth / 2; el.style.setProperty("--tdur", Math.round(px / 70) + "s"); })();
   // banderes: alçada = majúscules d'Oswald arrodonida al píxel, sobre la línia de base
   function fitFlags() {
     Array.prototype.forEach.call(document.querySelectorAll("#lang svg, #ticker .tf svg, #next svg"), function (g) {
