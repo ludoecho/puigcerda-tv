@@ -1,82 +1,81 @@
 // VISCA PUIGCERDÀ TV · dades del dia en castellano (generat a partir del PDF «CAS AAAA MM JJ VISCA PUIGCERDA 07h00.pdf»)
 // Format: window.VISCA_TV_CAS = {...}. Actualitzat cada matí per la tasca «visca-tv-actualitzacio».
 window.VISCA_TV_CAS = {
-  "data_iso": "2026-12-13",
-  "numero": "38",
-  "data_text": "Domingo, 13 de diciembre de 2026",
+  "data_iso": "2026-12-14",
+  "numero": "39",
+  "data_text": "Lunes, 14 de diciembre de 2026",
   "sol": { "surt": "8:13", "pon": "17:19" },
   "portada": {
-    "avantitol": "Eje Pirenaico",
-    "titol": "La Generalitat licita por 21,6 millones la mejora de la N-260 hasta Puigcerdà",
-    "subtitol": "Las obras, de 48,3 km entre la Seu d'Urgell y Puigcerdà, renovarán el firme y tenderán fibra óptica pública. Empezarán en el verano de 2027 y durarán 18 meses.",
-    "font": "Generalitat de Cataluña"
+    "avantitol": "Emergencias",
+    "titol": "Puigcerdà despide a los bomberos voluntarios tras 165 años de servicio",
+    "subtitol": "Un homenaje en el Casino Ceretà y una escultura de hierro en el Estany cierran la etapa del cuerpo voluntario. El parque ya es profesional y funciona las 24 horas.",
+    "font": "Visca Puigcerdà"
   },
   "xifres": [
-    { "n": "21,6 M€", "t": "para mejorar la N-260 entre la Seu y Puigcerdà" },
-    { "n": "48,3 km", "t": "de carretera con firme nuevo y fibra óptica" },
-    { "n": "21", "t": "helipuertos H24 en estudio, uno en el aeródromo" },
-    { "n": "78.841 €", "t": "para adecuar el nuevo local de juventud" }
+    { "n": "165", "t": "años de bomberos voluntarios en Puigcerdà" },
+    { "n": "27", "t": "bomberos profesionales en el parque, 24 horas" },
+    { "n": "324.990 €", "t": "para rehacer aceras en 23 puntos de la villa" },
+    { "n": "70.000 €", "t": "que los vecinos de Bellver deciden en qué gastar" }
   ],
   "temps": {
-    "max": "11", "min": "0", "icona": "sol-nuvol", "pluja": "5", "vent": "NO 5 km/h",
-    "text": "Mañana despejada con helada débil e intervalos de nubes por la tarde. Semana seca hasta el miércoles; el jueves llegan nubes y un 35% de probabilidad de lluvia, con la nieve a 1.600 m.",
+    "max": "10", "min": "1", "icona": "sol-nuvol", "pluja": "0", "vent": "NE 10 km/h",
+    "text": "Semana seca hasta el miércoles con máximas de 13 a 15 grados; el jueves, cielo muy nublado y 35% de probabilidad de lluvia, con la nieve a 1.600 m.",
     "dies": [
-      { "dia": "LU", "icona": "sol-nuvol", "cel": "Intervalos", "pluja": "0", "vent": "N 5", "max": "12", "min": "2" },
-      { "dia": "MA", "icona": "sol", "cel": "Poco nuboso", "pluja": "0", "vent": "C 0", "max": "15", "min": "2" },
+      { "dia": "LU", "icona": "sol-nuvol", "cel": "Intervalos", "pluja": "0", "vent": "NE 10", "max": "10", "min": "1" },
+      { "dia": "MA", "icona": "sol", "cel": "Despejado", "pluja": "0", "vent": "N 5", "max": "13", "min": "3" },
       { "dia": "MI", "icona": "nuvol", "cel": "Nubes altas", "pluja": "0", "vent": "SO 10", "max": "13", "min": "4" },
-      { "dia": "JU", "icona": "nuvol", "cel": "Muy nuboso", "pluja": "35", "vent": "S 10", "max": "12", "min": "4" }
+      { "dia": "JU", "icona": "nuvol", "cel": "Muy nublado", "pluja": "35", "vent": "S 10", "max": "12", "min": "4" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Helada", "text": "Mínima de 0 grados: cuidado con el hielo en aceras y carreteras a primera hora." },
-    { "etiqueta": "Bus Blanco", "text": "Hoy, salidas hacia La Molina y Masella a las 7:50 h (aparcamiento de las Monges) y 7:55 h (Repsol). 2 € el trayecto." }
+    { "etiqueta": "R3", "text": "Hoy termina el corte por obras entre la Garriga y Figaró a las 7 h, según Rodalies. Compruebe horarios antes de salir." },
+    { "etiqueta": "Juguete solidario", "text": "El martes 15 es el último día para llevar juguetes nuevos o en buen estado al Área de Juventud (c/ Major, 50)." },
+    { "etiqueta": "Día del esquiador", "text": "El miércoles, forfaits a mitad de precio con FlexiPass en las estaciones de FGC." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "¿Un helipuerto H24 en el aeródromo?", "text": "Aeroports de Catalunya ha licitado el estudio de 21 helipuertos operativos de día y de noche; el aeródromo de la Cerdanya, en el lote 3 con el Pont de Suert, es uno de los emplazamientos en estudio.", "font": "Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Tren Amarillo a 5 euros desde hoy", "text": "Hasta el 28 de febrero, el trayecto en Tren Amarillo entre Vilafranca de Conflent y la Tor de Querol cuesta 5 euros, una oferta de la Región de Occitania y SNCF.", "font": "Le Train Jaune · SNCF Occitanie" },
-    { "seccio": "En portada", "titol": "Juguete solidario hasta el 15/12", "text": "Últimos días para llevar juguetes nuevos o en buen estado al Área de Juventud (c/ Major, 50).", "font": "Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Dos conciertos por La Marató, hoy", "text": "A las 11 h, villancicos en la Penya Barcelonista (gratis). A las 17 h, cinco corales y la orquesta de la Escola de Música Issi Fabra en Sant Domènec, con donativo voluntario.", "font": "Turisme de Puigcerdà · Reclam" },
-    { "seccio": "Cerdanya", "titol": "Eje Pirenaico, obra a obra hasta 2033", "text": "El convenio entre la Generalitat y el Estado suma 260 millones para la carretera que une la Cerdanya con el Alt Urgell y el Pallars.", "font": "Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Encuesta de vivienda hasta el 31", "text": "Los vecinos pueden responder hasta el 31 de diciembre, en línea o en el Ajuntament, la encuesta anónima que debe definir el Plan Local de Vivienda 2027-2032.", "font": "Ajuntament · Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Turismo, horario de Navidad", "text": "Del 23/12 al 5/1, la oficina de la plaza de Santa Maria abrirá de lunes a viernes de 9:15 a 13 h y de 16 a 19 h. Cerrará el 25 y 26/12 y el 1, 6 y 7/1.", "font": "Reclam" }
+    { "seccio": "En portada", "titol": "Nuevas aceras en 23 puntos de Puigcerdà", "text": "El Ajuntament destina 324.990 euros, IVA incluido, a mejorar la seguridad y la accesibilidad de los peatones. Las obras comenzaron el 17 de noviembre.", "font": "Visca Puigcerdà" },
+    { "seccio": "En portada", "titol": "Masella abre cada día", "text": "La estación abrió el viernes de forma parcial, solo con nieve fabricada, y asegura que no cerrará hasta final de temporada. Prevé abrir más pistas antes de Navidad si vuelve el frío.", "font": "Pirineus Digital · Viure als Pirineus" },
+    { "seccio": "En portada", "titol": "Lles salva el puente con 600 metros de nieve artificial", "text": "Con un nuevo cañón de baja presión, Lles fabricó en cinco días un circuito de unos 600 metros al pie del refugio del Cap del Rec.", "font": "Viure als Pirineus" },
+    { "seccio": "En portada", "titol": "Esquiar fuera, a 14 € el forfait", "text": "Sin nieve en la Cerdanya, el club nórdico ha tenido que entrenar en Francia y Andorra, donde el forfait cuesta 14 €.", "font": "Viure als Pirineus" },
+    { "seccio": "Cerdanya", "titol": "Font-Romeu homenajea a Oriol Cardona", "text": "La estación y la universidad de Perpiñán homenajearon al campeón olímpico de esquí de montaña, oro en el sprint en Milán-Cortina 2026.", "font": "Viure als Pirineus" },
+    { "seccio": "Cerdanya", "titol": "Nuevo depósito de vehículos", "text": "Las obras del depósito de 440 m² en el aparcamiento de les Teresines deben terminar el 18 de diciembre. Con el depósito arrancará el primer servicio municipal de grúa.", "font": "Ajuntament · Pirineus Digital" },
+    { "seccio": "Cerdanya", "titol": "Un estudio prevé innivar Lles", "text": "Un estudio de la red Tot Nòrdic prevé innivar hasta 2,5 km, pero aún no tiene presupuesto. El sector nunca ha recibido ayuda para la nieve producida.", "font": "Viure als Pirineus" }
   ],
   "breus": [
-    { "titol": "Recogida del kit puerta a puerta", "text": "El Consell Comarcal entrega el material el lunes 14 y el viernes 18 de diciembre, de 9 a 14 h, en la Oficina de Vivienda (pl. del Rec, 5).", "font": "Reclam" },
-    { "titol": "El comercio abre por fiestas", "text": "Los comercios abrirán los lunes 21 y 28, los días 26 y 27 de 10 a 14 h y de 17 a 20:30 h, y el 24 y el 31 hasta las 19 h. El 25, cerrado.", "font": "Pànxing" }
+    { "titol": "Bellver vota dónde invertir 70.000 €", "text": "Los vecinos mayores de 16 años pueden elegir entre cuatro proyectos: el patio del Institut Escola, un mirador astronómico, las balsas de Gallissà o el gimnasio municipal. Se vota en línea o en el Ajuntament durante 15 días.", "font": "Viure als Pirineus" },
+    { "titol": "San Silvestre: inscripciones abiertas", "text": "La carrera del 31 de diciembre tiene categorías de 5 km, infantil y mini. Un 10% de las inscripciones irá a una entidad social de la villa.", "font": "Ajuntament · Pirineus Digital" },
+    { "titol": "Dos citas navideñas", "text": "«Lux aeterna», con el Cor de Cambra Femení Scherzo, el 28/12 a las 18 h en Sant Domènec, y el Concierto de Año Nuevo el 1/1 a las 21 h en el Casino Ceretà. Entradas en codetickets.com.", "font": "Ajuntament · Reclam" }
   ],
   "altra_banda": [
-    { "titol": "Vacaciones de Navidad en Francia", "text": "Las escuelas de la zona C cerrarán el sábado 19 de diciembre y volverán a clase el lunes 4 de enero.", "font": "Planning Puigcerdà · SNCF" },
-    { "titol": "Font-Romeu y Les Angles, abiertos", "text": "Font-Romeu Pyrénées 2000 funciona con 11 pistas de 41 y Les Angles con 8 de 45. Porté, el Cambre d'Aze y Formiguères esperan el frío.", "font": "Diari de la Neu" }
+    { "titol": "Vacaciones de Navidad en Francia", "text": "La zona C está de vacaciones del 19/12 al 3/1, y el puente catalán de Navidad–Reyes va del 25/12 al 10/1.", "font": "Visca Puigcerdà" },
+    { "titol": "Peaje del Cadí", "text": "El peaje del túnel del Cadí subirá un 2,82% en 2027, hasta 14,56 € por turismo. Los residentes del Berguedà, la Cerdanya y el Alt Urgell no pagan.", "font": "Nevasport" }
   ],
   "esports": [
-    { "titol": "Hockey y fútbol femenino, en casa", "text": "El CGP sénior femenino recibe hoy al Kosner Huarte en la pista de hielo y el CFP femenino, al Tibidabo Torre Romeu en el Campo Municipal.", "font": "Pànxing" },
-    { "titol": "Doble jornada de baloncesto", "text": "El AEE Vedruna juega el sábado 19 en el Polideportivo: el masculino contra la Escola Daina Isard y el femenino contra el Soem Cfs Vilanova.", "font": "Pànxing" },
-    { "titol": "El Jaca visita la pista de hielo", "text": "El CGP sénior masculino recibe al CH Jaca el sábado 19 de diciembre, en un clásico de la liga.", "font": "Pànxing" }
+    { "titol": "Un olímpico entrena en Lles", "text": "El esquiador olímpico Bernat Sellés y los jóvenes del club nórdico de la Cerdanya ya entrenan en el circuito de nieve fabricada de Lles.", "font": "Viure als Pirineus" },
+    { "titol": "El Jaca, en la pista de hielo", "text": "El CGP sénior masculino recibe al CH Jaca el sábado 19, en un clásico de la liga.", "font": "Pànxing" },
+    { "titol": "Doble jornada de baloncesto", "text": "El AEE Vedruna juega el sábado 19 en el Polideportivo: el masculino contra la Escola Daina Isard y el femenino contra el Soem Cfs Vilanova.", "font": "Pànxing" }
   ],
   "agenda_avui": [
-    { "hora": "11:00 h", "que": "Concierto de villancicos por La Marató", "lloc": "Penya Barcelonista · gratis", "tipus": "Música" },
-    { "hora": "17:00 h", "que": "Concierto de Navidad por La Marató · cinco corales y orquesta", "lloc": "Iglesia de Sant Domènec · donativo", "tipus": "Música" },
-    { "hora": "17:00 h", "que": "Quina", "lloc": "Penya Barcelonista, rambla Josep Maria Martí, 12", "tipus": "Bingo" },
-    { "hora": "17:30 h", "que": "Quintos del Poliesportiu", "lloc": "Local social · cartón 15 €", "tipus": "Bingo" }
+    { "hora": "9–14 h", "que": "Entrega del kit puerta a puerta", "lloc": "Oficina d'Habitatge, pl. del Rec, 5", "tipus": "Servicio" }
   ],
   "agenda_propers": [
+    { "hora": "Ma 15 · Todo el día", "que": "Último día del Juguete Solidario", "lloc": "Área de Juventud, c/ Major, 50", "tipus": "Solidario" },
     { "hora": "Ma 15 · 20:30 h", "que": "Club de lectura: «Afirma Pereira»", "lloc": "Biblioteca Comtat de Cerdanya", "tipus": "Libros" },
     { "hora": "Mi 16", "que": "Salt d'escena, especial Navidad", "lloc": "Área de Juventud, c/ Major, 50", "tipus": "Jóvenes" },
     { "hora": "Ju 17 · 12:30 h", "que": "Premios del Concurso de poesía de Navidad 2026", "lloc": "Sala de plenos del Ajuntament", "tipus": "Cultura" },
-    { "hora": "Vi 18 · 18:00 h", "que": "Villancicos en la calle · Coral Capella de Santa Maria", "lloc": "Puigcerdà", "tipus": "Música" },
-    { "hora": "Vi 18 · 18:30 h", "que": "Escuela de castells", "lloc": "Museu Cerdà · gratis", "tipus": "Cultura" },
-    { "hora": "Sá 19 · 17:00 h", "que": "«Re-aprendre a contemplar»", "lloc": "Fundació Mentalitat Nova", "tipus": "Taller" },
+    { "hora": "Vi 18 · 18:30–21 h", "que": "Escuela de castells", "lloc": "Museu Cerdà · gratis", "tipus": "Cultura" },
+    { "hora": "Sá 19 · 17–18 h", "que": "«Re-aprendre a contemplar»", "lloc": "Fundació Mentalitat Nova", "tipus": "Taller" },
     { "hora": "Lu 21", "que": "Fiesta Mayor de Ventajola", "lloc": "Ventajola", "tipus": "Fiesta" },
     { "hora": "Ju 24 · 17:00 h", "que": "Caga Tió con Fefe i Cia y Dansart Cerdanya", "lloc": "Plaça del Call · traed el palo", "tipus": "Navidad" }
   ],
   "neu": [
-    { "lloc": "La Molina · Masella", "text": "La Molina, 5,5 km de 71 y tres remontes. Masella, 11 km de 74 entre la Tosa y Coma Oriola, de 9 a 15 h. Abiertas hoy." },
-    { "lloc": "Font-Romeu y Les Angles", "text": "Font-Romeu Pyrénées 2000, 11 pistas de 41; Les Angles, 8 de 45, abiertas cada día." }
+    { "lloc": "La Molina · Masella", "text": "Dominio parcial con nieve fabricada: Masella abre cada día y La Molina, unos 5,5 km desde el 12/12. Consulte el estado de las pistas antes de subir." },
+    { "lloc": "Lles", "text": "Lles es la única estación nórdica abierta en el Alt Pirineu, con un circuito de unos 600 metros de nieve fabricada." }
   ],
   "efemeride": {
-    "any": "1835",
-    "text": "Puigcerdà inscribe en el registro parroquial a Pere Borrell del Caso, pintor y pedagogo. Su trampantojo «Huyendo de la crítica» (1874) es una de las imágenes más reproducidas del arte catalán."
+    "any": "1909",
+    "text": "Muere en Madrid el escultor tortosino Agustí Querol i Subirats, uno de los grandes nombres de la monumentalidad del cambio de siglo. Es autor del grupo «Moisès i les lleis», que corona el Palau de Justícia de Barcelona."
   },
   "licitacions": [
     { "organ": "Ajuntament de Puigcerdà", "titol": "Obras de adecuación del nuevo local de juventud en la plaza Regne de Mallorca · exp. 6505/2026", "pressupost": "78.841 €", "tancament": "24/12" },
