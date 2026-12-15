@@ -1,81 +1,83 @@
 // VISCA PUIGCERDÀ TV · dades del dia en français (generat a partir del PDF «FRA AAAA MM JJ VISCA PUIGCERDA 07h00.pdf»)
 // Format: window.VISCA_TV_FRA = {...}. Actualitzat cada matí per la tasca «visca-tv-actualitzacio».
 window.VISCA_TV_FRA = {
-  "data_iso": "2026-12-14",
-  "numero": "39",
-  "data_text": "Lundi, 14 décembre 2026",
-  "sol": { "surt": "8.13", "pon": "17.19" },
+  "data_iso": "2026-12-15",
+  "numero": "40",
+  "data_text": "Mardi, 15 décembre 2026",
+  "sol": { "surt": "8.14", "pon": "17.20" },
   "portada": {
-    "avantitol": "Secours",
-    "titol": "Puigcerdà dit adieu à ses pompiers volontaires après 165 ans",
-    "subtitol": "Hommage au Casino Ceretà et sculpture en fer à l'Estany : la caserne est désormais professionnelle, 24 h/24.",
-    "font": "Visca Puigcerdà"
+    "avantitol": "Deuil officiel",
+    "titol": "La Catalogne dit adieu à Pasqual Maragall, défenseur de la voix des Pyrénées",
+    "subtitol": "L'ancien président est mort dimanche à 85 ans. Deuil officiel jusqu'à jeudi ; chapelle ardente demain au Palau de la Generalitat.",
+    "font": "3Cat · Viure als Pirineus"
   },
   "xifres": [
-    { "n": "165", "t": "ans de pompiers volontaires à Puigcerdà" },
-    { "n": "27", "t": "pompiers professionnels à la caserne, 24 h/24" },
-    { "n": "324 990 €", "t": "pour refaire les trottoirs en 23 points de la ville" },
-    { "n": "70 000 €", "t": "que les habitants de Bellver décident d'employer" }
+    { "n": "4", "t": "jours de deuil officiel après la mort de Pasqual Maragall" },
+    { "n": "15,24 €", "t": "coûtera le péage du Cadí aux voitures en 2027" },
+    { "n": "21 buts", "t": "du CG Puigcerdà en deux matchs contre l'Andorra HG" },
+    { "n": "1 200 m", "t": "limite pluie-neige minimale prévue jeudi" }
   ],
   "temps": {
-    "max": "10", "min": "1", "icona": "sol-nuvol", "pluja": "0", "vent": "NE 10 km/h",
-    "text": "Semaine sèche jusqu'à mercredi, 13 à 15 degrés ; jeudi, ciel très couvert, 35 % de risque de pluie, neige à 1 600 m.",
+    "max": "15", "min": "4", "icona": "sol", "pluja": "0", "vent": "Calme",
+    "text": "Ciel dégagé et vent calme, quelques nuages en soirée. Demain, nuages élevés. Jeudi, la neige revient, limite à 1 200-1 300 m ; samedi, elle remonte à 1 600 m.",
     "dies": [
-      { "dia": "LU", "icona": "sol-nuvol", "cel": "Éclaircies", "pluja": "0", "vent": "NE 10", "max": "10", "min": "1" },
-      { "dia": "MA", "icona": "sol", "cel": "Dégagé", "pluja": "0", "vent": "N 5", "max": "13", "min": "3" },
-      { "dia": "ME", "icona": "nuvol", "cel": "Nuages hauts", "pluja": "0", "vent": "SO 10", "max": "13", "min": "4" },
-      { "dia": "JE", "icona": "nuvol", "cel": "Très couvert", "pluja": "35", "vent": "S 10", "max": "12", "min": "4" }
+      { "dia": "ME", "icona": "nuvol", "cel": "Nuages hauts", "pluja": "0", "vent": "SO 10", "max": "14", "min": "4" },
+      { "dia": "JE", "icona": "neu", "cel": "Neige", "pluja": "65", "vent": "SO 5", "max": "8", "min": "1" },
+      { "dia": "VE", "icona": "pluja", "cel": "Averses", "pluja": "100", "vent": "C", "max": "8", "min": "-1" },
+      { "dia": "SA", "icona": "pluja", "cel": "Averses", "pluja": "90", "vent": "SO 5", "max": "10", "min": "-1" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "R3", "text": "Aujourd'hui, fin de la coupure pour travaux entre la Garriga et Figaró à 7 h, selon Rodalies. Vérifiez les horaires avant de partir." },
-    { "etiqueta": "Jouets solidaires", "text": "Mardi 15 est le dernier jour pour déposer des jouets neufs ou en bon état à l'Àrea de Joventut (c/ Major, 50)." },
-    { "etiqueta": "Journée du skieur", "text": "Mercredi, forfaits à moitié prix avec FlexiPass dans les stations FGC." }
+    { "etiqueta": "Jouet solidaire", "text": "Aujourd'hui, dernier jour pour déposer des jouets neufs ou en bon état à l'Àrea de Joventut (c/ Major, 50)." },
+    { "etiqueta": "Neige sur la route", "text": "Jeudi et vendredi, limite de neige à 1 200-1 300 m : vérifiez pneus et chaînes et l'état des routes avant de partir." },
+    { "etiqueta": "Cadí", "text": "Les résidents de Cerdagne inscrits au registre de mobilité obligatoire continueront de passer gratuitement." }
   ],
   "noticies": [
-    { "seccio": "À la une", "titol": "Nouveaux trottoirs en 23 points de Puigcerdà", "text": "L'Ajuntament y consacre 324 990 euros TTC pour la sécurité et l'accessibilité des piétons. Les travaux ont débuté le 17 novembre.", "font": "Visca Puigcerdà" },
-    { "seccio": "À la une", "titol": "Masella ouvre tous les jours", "text": "La station a ouvert vendredi partiellement, avec de la neige de culture seulement, et assure qu'elle ne fermera pas avant la fin de saison.", "font": "Pirineus Digital · Viure als Pirineus" },
-    { "seccio": "À la une", "titol": "Lles sauve le pont avec 600 mètres de neige de culture", "text": "Un nouveau canon basse pression a produit en cinq jours un circuit d'environ 600 mètres. C'est la seule station nordique ouverte dans le Haut Pyrénées catalan.", "font": "Viure als Pirineus" },
-    { "seccio": "À la une", "titol": "Skier ailleurs, forfait à 14 €", "text": "Faute de neige en Cerdagne, le club nordique s'est entraîné en France et en Andorre, où le forfait coûte 14 €.", "font": "Viure als Pirineus" },
-    { "seccio": "Cerdagne", "titol": "Font-Romeu honore Oriol Cardona", "text": "La station et l'université de Perpignan ont fêté le champion olympique de ski-alpinisme, médaillé d'or en sprint à Milan-Cortina 2026.", "font": "Viure als Pirineus" },
-    { "seccio": "Cerdagne", "titol": "Nouvelle fourrière aux Teresines", "text": "Les travaux de la fourrière de 440 m² doivent s'achever le 18 décembre. Elle lancera le premier service municipal de dépannage.", "font": "Pirineus Digital" },
-    { "seccio": "Cerdagne", "titol": "Enneiger Lles jusqu'à 2,5 km", "text": "Une étude du réseau Tot Nòrdic prévoit d'enneiger jusqu'à 2,5 km, mais sans budget pour l'instant. Le secteur n'a jamais reçu d'aide pour la neige produite.", "font": "Viure als Pirineus" }
+    { "seccio": "À la une", "titol": "Maragall, promoteur de l'Alt Pirineu i Aran", "text": "Dans les Pyrénées, on se souvient de lui comme d'un des promoteurs de la reconnaissance de l'Alt Pirineu i Aran, et du maire des Jeux de 1992.", "font": "Viure als Pirineus" },
+    { "seccio": "À la une", "titol": "Le Cadí passera à 15,24 euros", "text": "Le péage du tunnel augmentera de 4,65 % en 2027 pour les voitures sans remise.", "font": "Gobierto · ElNacional.cat" },
+    { "seccio": "À la une", "titol": "La neige pourrait revenir jeudi", "text": "L'AEMET prévoit pour Puigcerdà 65 % de probabilité de précipitations jeudi et 100 % vendredi, avec une limite pluie-neige entre 1 200 et 1 300 mètres.", "font": "AEMET" },
+    { "seccio": "À la une", "titol": "Deuil officiel jusqu'à jeudi", "text": "Le cercueil doit arriver ce soir au Palau de la Generalitat. La chapelle ardente ouvrira demain de 9 h à 21 h au Saló de Sant Jordi.", "font": "3Cat" },
+    { "seccio": "Cerdagne", "titol": "Puigcerdà vers les 850 ans", "text": "Le maire, Joan Manel Serra, rappelle que la ville aura 850 ans en 2027. Le calendrier des événements sera présenté le 30 décembre à 12 h à l'Arxiu Comarcal.", "font": "Pànxing · Reclam" },
+    { "seccio": "Cerdagne", "titol": "La future directrice de la RAE a sa maison à Llívia", "text": "Inés Fernández-Ordóñez sera la première femme à la tête de l'Académie royale espagnole, fondée en 1713. Elle prendra ses fonctions le 14 janvier 2027.", "font": "Viure als Pirineus" },
+    { "seccio": "Cerdagne", "titol": "Cinq trains R3 par jour depuis Puigcerdà", "text": "Selon l'horaire de Renfe pour aujourd'hui, le premier part à 5 h 53 et le dernier à 17 h 20. Des bus complémentaires circulent jusqu'au 11 janvier.", "font": "Catalunya Info" }
   ],
   "breus": [
-    { "titol": "Bellver vote l'usage de 70 000 €", "text": "Les habitants de plus de 16 ans choisissent entre quatre projets : la cour de l'Institut Escola, un belvédère astronomique, les bassins de Gallissà ou le gymnase municipal. Vote en ligne ou à l'Ajuntament pendant 15 jours.", "font": "Viure als Pirineus" },
-    { "titol": "Sant Silvestre : inscriptions ouvertes", "text": "La course du 31 décembre propose un 5 km, une catégorie enfants et une mini. 10 % des inscriptions iront à une association sociale de la ville.", "font": "Ajuntament · Pirineus Digital" },
-    { "titol": "Deux rendez-vous de Noël", "text": "« Lux aeterna », avec le Cor de Cambra Femení Scherzo, le 28/12 à 18 h à Sant Domènec, et le Concert du Nouvel An le 1/1 à 21 h au Casino Ceretà. Billets sur codetickets.com.", "font": "Ajuntament · Reclam" }
+    { "titol": "Rectificatif : péage et Verifactu", "text": "Le péage du Cadí augmentera de 4,65 % en 2027, à 15,24 € (et non de 2,82 %), et Verifactu est repoussé à octobre 2028.", "font": "Rédaction" },
+    { "titol": "Bourses pour études technologiques", "text": "La Fundació PEUSA a remis ses premières bourses à quatre étudiants, pour un total de 5 500 euros. Sur 17 candidatures, trois venaient de Cerdagne.", "font": "Viure als Pirineus" },
+    { "titol": "Sant Silvestre : de 10 à 18 euros", "text": "La course du 31 propose une épreuve de 5 km (18 €), enfants (12 €) et mini (10 €).", "font": "Pirineus Digital" }
   ],
   "altra_banda": [
-    { "titol": "Vacances françaises", "text": "La zone C est en vacances du 19/12 au 3/1, et le pont catalan de Noël–Rois va du 25/12 au 10/1.", "font": "Visca Puigcerdà" },
-    { "titol": "Péage du Cadí", "text": "Le péage du tunnel du Cadí augmentera de 2,82 % en 2027, à 14,56 € par voiture. Les résidents du Berguedà, de la Cerdagne et de l'Alt Urgell ne paient pas.", "font": "Nevasport" }
+    { "titol": "Trois stations visent samedi", "text": "Porté-Puymorens, Cambre d'Aze et Formiguères prévoient d'ouvrir le 19 décembre, si la neige le permet.", "font": "Pirineus Digital" },
+    { "titol": "Les Bains de Llo, bientôt de retour", "text": "Le site du centre annonce la réouverture en décembre, après travaux. Le nouveau bassin arrivera au printemps 2027.", "font": "Bains de Llo · Pànxing" },
+    { "titol": "WILTH Mountain Film Festival", "text": "La première édition à Bellver a réuni près de 500 personnes en deux jours : longs métrages, sept courts liés aux Pyrénées et rencontres avec les protagonistes.", "font": "Pirineus Digital" }
   ],
   "esports": [
-    { "titol": "Un olympien s'entraîne à Lles", "text": "Le skieur olympique Bernat Sellés et les jeunes du club nordique de la Cerdagne s'entraînent déjà sur le circuit de neige de culture de Lles.", "font": "Viure als Pirineus" },
-    { "titol": "Jaca à la patinoire", "text": "Le CGP sénior masculin reçoit le CH Jaca samedi 19, un classique du championnat.", "font": "Pànxing" },
-    { "titol": "Double programme de basket", "text": "L'AEE Vedruna joue samedi 19 au Poliesportiu : les hommes contre l'Escola Daina Isard, les femmes contre le Soem Cfs Vilanova.", "font": "Pànxing" }
+    { "titol": "21 buts en un week-end", "text": "Le CG Puigcerdà a battu deux fois l'Andorra HG à domicile : 11-4 samedi et 10-1 dimanche.", "font": "Andorra Esportiu · Bondia" },
+    { "titol": "Paula Blasi, meilleure jeune selon l'UCI", "text": "La cycliste de Llívia a reçu à Benidorm le prix, voté par les fans. En 2027, elle courra pour Movistar, sur trois saisons.", "font": "Viure als Pirineus" },
+    { "titol": "Le Jaca, samedi sur la patinoire", "text": "Le CGP seniors masculin reçoit le CH Jaca le 19.", "font": "Andorra Esportiu · Pànxing" }
   ],
   "agenda_avui": [
-    { "hora": "9 h–14 h", "que": "Remise du kit porte-à-porte", "lloc": "Oficina d'Habitatge, pl. del Rec, 5", "tipus": "Service" }
+    { "hora": "Toute la journée", "que": "Dernier jour du Jouet solidaire", "lloc": "Àrea de Joventut, c/ Major, 50", "tipus": "Solidaire" },
+    { "hora": "20 h 30", "que": "Club de lecture : « Afirma Pereira », d'Antonio Tabucchi", "lloc": "Biblioteca Comtat de Cerdanya", "tipus": "Livres" }
   ],
   "agenda_propers": [
-    { "hora": "Ma 15 · Toute la journée", "que": "Dernier jour des Jouets solidaires", "lloc": "Àrea de Joventut, c/ Major, 50", "tipus": "Solidaire" },
-    { "hora": "Ma 15 · 20 h 30", "que": "Club de lecture : «Afirma Pereira»", "lloc": "Biblioteca Comtat de Cerdanya", "tipus": "Livres" },
-    { "hora": "Me 16", "que": "Salt d'escena, spécial Noël", "lloc": "Àrea de Joventut, c/ Major, 50", "tipus": "Jeunes" },
+    { "hora": "Me 16", "que": "Salt d'escena, spécial Noël", "lloc": "Àrea de Joventut", "tipus": "Jeunesse" },
+    { "hora": "Me 16 · 7 h 50", "que": "Bus blanc : départs vers La Molina et Masella (2 €)", "lloc": "Parking Les Monges", "tipus": "Service" },
     { "hora": "Je 17 · 12 h 30", "que": "Prix du Concours de poésie de Noël 2026", "lloc": "Sala de plens de l'Ajuntament", "tipus": "Culture" },
-    { "hora": "Ve 18 · 18 h 30–21 h", "que": "École de castells", "lloc": "Museu Cerdà · gratuit", "tipus": "Culture" },
-    { "hora": "Sa 19 · 17 h–18 h", "que": "«Re-aprendre a contemplar»", "lloc": "Fundació Mentalitat Nova", "tipus": "Atelier" },
-    { "hora": "Lu 21", "que": "Fête patronale de Ventajola", "lloc": "Ventajola", "tipus": "Fête" },
+    { "hora": "Ve 18 · 9–14", "que": "Remise du kit porte-à-porte", "lloc": "Oficina d'Habitatge, pl. del Rec, 5", "tipus": "Service" },
+    { "hora": "Ve 18 · 18 h 30–21", "que": "École de castells", "lloc": "Museu Cerdà · gratuit", "tipus": "Culture" },
+    { "hora": "Sa 19 · 17–18", "que": "« Re-aprendre a contemplar »", "lloc": "Fundació Mentalitat Nova", "tipus": "Atelier" },
+    { "hora": "Lu 21", "que": "Fête majeure de Ventajola", "lloc": "Ventajola", "tipus": "Fête" },
     { "hora": "Je 24 · 17 h", "que": "Caga Tió avec Fefe i Cia et Dansart Cerdanya", "lloc": "Plaça del Call · apportez le bâton", "tipus": "Noël" }
   ],
   "neu": [
-    { "lloc": "La Molina · Masella", "text": "Domaine partiel en neige de culture : Masella ouvre tous les jours et La Molina, environ 5,5 km depuis le 12/12. Vérifiez l'état des pistes avant de monter." },
-    { "lloc": "Lles", "text": "Lles est la seule station nordique ouverte dans l'Alt Pirineu, avec un circuit d'environ 600 mètres de neige de culture." }
+    { "lloc": "La Molina · Masella", "text": "Masella annonce 8 pistes, 12 km et 20-30 cm de neige ; La Molina, 6 pistes et 10 km, avec 30 cm de neige dure." },
+    { "lloc": "Porté-Puymorens · Cambre d'Aze · Formiguères", "text": "Trois stations prévoient d'ouvrir le 19 décembre, si la neige le permet." }
   ],
   "efemeride": {
-    "any": "1909",
-    "text": "Mort à Madrid du sculpteur de Tortosa Agustí Querol i Subirats, l'un des grands noms de la statuaire monumentale du tournant du siècle. Il est l'auteur du groupe « Moïse et les lois », qui couronne le Palais de Justice de Barcelone."
+    "any": "1950",
+    "text": "Mort à Barcelone de l'écrivain Josep Maria Folch i Torres, âme d'« En Patufet » et auteur d'« Els Pastorets » (1916), version la plus jouée de ce classique de Noël."
   },
   "licitacions": [
     { "organ": "Ajuntament de Puigcerdà", "titol": "Travaux d'aménagement du nouveau local jeunesse, plaça Regne de Mallorca · exp. 6505/2026", "pressupost": "78 841 €", "tancament": "24/12" },
