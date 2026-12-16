@@ -1,86 +1,85 @@
 // VISCA PUIGCERDÀ TV · dades del dia en castellano (generat a partir del PDF «CAS AAAA MM JJ VISCA PUIGCERDA 07h00.pdf»)
 // Format: window.VISCA_TV_CAS = {...}. Actualitzat cada matí per la tasca «visca-tv-actualitzacio».
 window.VISCA_TV_CAS = {
-  "data_iso": "2026-12-15",
-  "numero": "40",
-  "data_text": "Martes, 15 de diciembre de 2026",
-  "sol": { "surt": "8:14", "pon": "17:20" },
+  "data_iso": "2026-12-16",
+  "numero": "41",
+  "data_text": "Miércoles, 16 de diciembre de 2026",
+  "sol": { "surt": "8.15", "pon": "17.20" },
   "portada": {
-    "avantitol": "Luto oficial",
-    "titol": "Cataluña se despide de Pasqual Maragall, defensor de un Pirineo con voz propia",
-    "subtitol": "El expresidente murió el domingo a los 85 años. Hay luto oficial hasta el jueves y mañana se abre la capilla ardiente en el Palau de la Generalitat.",
-    "font": "3Cat · Viure als Pirineus"
+    "avantitol": "Vivienda",
+    "titol": "Sale a concurso la construcción de 134 pisos de alquiler protegido en Puigcerdà",
+    "subtitol": "El Govern busca promotores para los dos solares municipales de la Pedragosa. Las empresas tienen hasta el 2 de abril para presentar ofertas.",
+    "font": "Segre"
   },
   "xifres": [
-    { "n": "4", "t": "días de luto oficial por la muerte de Pasqual Maragall" },
-    { "n": "15,24 €", "t": "costará el peaje del Cadí a los turismos en 2027" },
-    { "n": "21 goles", "t": "del CG Puigcerdà en dos partidos contra el Andorra HG" },
-    { "n": "1.200 m", "t": "cota de nieve mínima prevista para el jueves" }
+    { "n": "134", "t": "pisos de alquiler protegido en la Pedragosa" },
+    { "n": "75 años", "t": "de cesión de los dos solares municipales" },
+    { "n": "3,9%", "t": "subió el IPC en Cataluña en noviembre" },
+    { "n": "1.341", "t": "viviendas en 28 solares de toda Cataluña" }
   ],
   "temps": {
-    "max": "15", "min": "4", "icona": "sol", "pluja": "0", "vent": "Calma",
-    "text": "Cielo despejado y viento en calma, con algunas nubes al anochecer. Mañana, nubes altas. El jueves vuelve la nieve, con cota a 1.200-1.300 m; el sábado sube a 1.600 m.",
+    "max": "14", "min": "5", "icona": "sol-nuvol", "pluja": "0", "vent": "NE 10 km/h",
+    "text": "Cielo poco nuboso, con nubes altas a primera hora y al anochecer. Mañana, lluvia todo el día y nieve sobre los 1.700 m. La cota baja el viernes a 1.300 m y el domingo puede nevar en la villa.",
     "dies": [
-      { "dia": "MI", "icona": "nuvol", "cel": "Nubes altas", "pluja": "0", "vent": "SO 10", "max": "14", "min": "4" },
-      { "dia": "JU", "icona": "neu", "cel": "Nieve", "pluja": "65", "vent": "SO 5", "max": "8", "min": "1" },
-      { "dia": "VI", "icona": "pluja", "cel": "Chubascos", "pluja": "100", "vent": "C", "max": "8", "min": "-1" },
-      { "dia": "SA", "icona": "pluja", "cel": "Chubascos", "pluja": "90", "vent": "SO 5", "max": "10", "min": "-1" }
+      { "dia": "JU", "icona": "pluja", "cel": "Lluvia", "pluja": "100", "vent": "C", "max": "9", "min": "2" },
+      { "dia": "VI", "icona": "pluja", "cel": "Chubascos", "pluja": "95", "vent": "C", "max": "5", "min": "-2" },
+      { "dia": "SA", "icona": "pluja", "cel": "Lluvia débil", "pluja": "95", "vent": "SO 10", "max": "8", "min": "-4" },
+      { "dia": "DO", "icona": "neu", "cel": "Nieve", "pluja": "100", "vent": "C", "max": "6", "min": "-3" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Juguete solidario", "text": "Hoy termina la recogida de juguetes nuevos o en buen estado en el Àrea de Joventut (c/ Major, 50)." },
-    { "etiqueta": "Nieve en la carretera", "text": "El jueves y el viernes habrá nieve, con cota a 1.200-1.300 m: revisa neumáticos y cadenas y el estado de las vías antes de salir." },
-    { "etiqueta": "Cadí", "text": "Los residentes de la Cerdanya inscritos en el registro de movilidad obligada seguirán pasando gratis." }
+    { "etiqueta": "Despedida a Maragall", "text": "La capilla ardiente abre hoy de 9 a 21 h en el Palau de la Generalitat. Mañana a las 10 h, ceremonia de despedida sin público, que pondrá fin al luto oficial." },
+    { "etiqueta": "Forfaits a mitad de precio", "text": "Hoy, miércoles, es el día del esquiador en las estaciones de FGC, como La Molina. Hay que tener la tarjeta FlexiPass." },
+    { "etiqueta": "Kit puerta a puerta", "text": "Recogida del material en la Oficina d'Habitatge, pl. del Rec, 5, de 9 a 14 h, el viernes 18." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "Maragall, impulsor del Alt Pirineu i Aran", "text": "En el Pirineo se le recuerda como uno de los impulsores del reconocimiento del Alt Pirineu i Aran como ámbito territorial propio, y como alcalde de los Juegos de 1992.", "font": "Viure als Pirineus" },
-    { "seccio": "En portada", "titol": "El Cadí subirá a 15,24 euros", "text": "El peaje del túnel se encarecerá un 4,65% en 2027 para los turismos sin descuento.", "font": "Gobierto · ElNacional.cat" },
-    { "seccio": "En portada", "titol": "La nieve puede volver el jueves", "text": "La AEMET prevé para Puigcerdà un 65% de probabilidad de precipitación el jueves y del 100% el viernes, con la cota de nieve entre 1.200 y 1.300 metros.", "font": "AEMET" },
-    { "seccio": "En portada", "titol": "Luto oficial hasta el jueves", "text": "El féretro llegará esta tarde al Palau de la Generalitat. La capilla ardiente abrirá mañana de 9 a 21 h en el Saló de Sant Jordi.", "font": "3Cat" },
-    { "seccio": "Cerdanya", "titol": "Puigcerdà, rumbo a los 850 años", "text": "El alcalde, Joan Manel Serra, recuerda que la villa cumplirá 850 años en 2027. El calendario de actos se presentará el 30 de diciembre a las 12 h en el Arxiu Comarcal.", "font": "Pànxing · Reclam" },
-    { "seccio": "Cerdanya", "titol": "La futura directora de la RAE tiene casa en Llívia", "text": "Inés Fernández-Ordóñez será la primera mujer al frente de la Real Academia Española, fundada en 1713. Tomará posesión el 14 de enero de 2027.", "font": "Viure als Pirineus" },
-    { "seccio": "Cerdanya", "titol": "Cinco trenes R3 al día desde Puigcerdà", "text": "Según el horario de Renfe para hoy, el primero sale a las 5:53 h y el último a las 17:20 h. Hay autobuses complementarios hasta el 11 de enero.", "font": "Catalunya Info" }
+    { "seccio": "En portada", "titol": "Puigcerdà en el mismo lote que Sort y Ripoll", "text": "El lote incluye Sort (39 pisos) y Ripoll (35). Cuatro solares del Pirineo quedaron desiertos en el primer concurso, y la Generalitat eleva ahora las ayudas entre un 15% y un 30%.", "font": "Segre" },
+    { "seccio": "En portada", "titol": "Los precios se frenan: 3,9%", "text": "La inflación catalana bajó nueve décimas en noviembre. La vivienda, con la luz y el gas, es lo que más se encarece (7,4%). Girona sigue con el IPC más alto, un 4,7%.", "font": "Idescat · Moncloa.com" },
+    { "seccio": "En portada", "titol": "El Centre Excursionista cumple 150 años", "text": "La entidad lo celebra con más de 400 actividades. En Cerdanya, el 6 de marzo habrá en La Molina una subida popular por el centenario de la carrera Puig d'Alp – Puigllançada.", "font": "Viure als Pirineus" },
+    { "seccio": "En portada", "titol": "Lluvia mañana y nieve cada vez más abajo", "text": "La AEMET prevé precipitación casi segura de jueves a lunes. Mañana la cota estará en 1.700 m; el viernes bajará hacia 1.300 m y el lunes, a 1.200 m.", "font": "AEMET" },
+    { "seccio": "Cerdanya", "titol": "Una sala inmersiva explicará la frontera que convirtió Llívia en una isla", "text": "El Museu de Llívia prepara el Espai Fita Zero, un espacio sobre la frontera, el enclave y la memoria de quienes han vivido en él. Ocupará unos 40 m² en la torre Bernat de So.", "font": "Pànxing" },
+    { "seccio": "Cerdanya", "titol": "Ocho cajas nido para el mochuelo boreal en el Cadí", "text": "El Parc Natural y el equipo ERA de Forestal Catalana han instalado ocho cajas nido para esta pequeña rapaz nocturna, en los bosques de pino negro y pino silvestre, a unos cuatro metros del suelo.", "font": "Pirineus Digital" }
   ],
   "breus": [
-    { "titol": "Rectificación: peaje y Verifactu", "text": "El peaje del Cadí subirá un 4,65% en 2027, hasta 15,24 € (no un 2,82%). Verifactu se ha aplazado a octubre de 2028.", "font": "Redacció" },
-    { "titol": "Becas para estudios tecnológicos", "text": "La Fundació PEUSA ha entregado las primeras becas a cuatro estudiantes, por un total de 5.500 euros. De las 17 candidaturas, tres eran de la Cerdanya.", "font": "Viure als Pirineus" },
-    { "titol": "San Silvestre: de 10 a 18 euros", "text": "La carrera del día 31 tiene prueba de 5 km (18 €), infantiles (12 €) y mini (10 €).", "font": "Pirineus Digital" }
+    { "titol": "Cinco cámaras cierran el proyecto Galop", "text": "Las cámaras de comercio de Girona, Lleida, Andorra, Perpiñán y Occitania hacen balance de tres años de cooperación: más de 1.000 participantes y doce encuentros transfronterizos.", "font": "Pirineus Digital" },
+    { "titol": "Horario invernal del Casal de la Gent Gran", "text": "De lunes a viernes, de 9.30 a 13 h y de 15 a 19 h. Hay gimnasia, pilates, memoria, costura, informática y club de lectura. Información: 623 269 314.", "font": "Pànxing" },
+    { "titol": "Bellver vota hasta el sábado", "text": "El 19 de diciembre se cierra la votación para decidir en qué se invierten 70.000 euros de los presupuestos participativos. Pueden votar los vecinos desde los 16 años.", "font": "Pirineus Digital · Viure als Pirineus" },
+    { "titol": "Caminar y meditar, el 23 de enero", "text": "«Camina amb Consciència» retoma los talleres de sábado por la mañana en Cerdanya, con marcha nórdica y relajación. Información: 637 729 612.", "font": "Pànxing" }
   ],
   "altra_banda": [
-    { "titol": "Tres estaciones miran al sábado", "text": "Porté-Puymorens, el Cambre d'Aze y Formiguères prevén abrir el 19 de diciembre, si la nieve lo permite.", "font": "Pirineus Digital" },
-    { "titol": "Los baños de Llo, a punto de volver", "text": "El centro anuncia la reapertura este diciembre, tras las obras. La nueva piscina llegará en la primavera de 2027.", "font": "Bains de Llo · Pànxing" },
-    { "titol": "WILTH Mountain Film Festival", "text": "La primera edición, en Bellver, reunió a cerca de 500 personas en dos días: largometrajes, siete cortos vinculados al Pirineo y charlas con los protagonistas.", "font": "Pirineus Digital" }
+    { "titol": "Font-Romeu: esquí gratis para menores", "text": "Del 2 al 29 de enero, cada forfait de adulto de 3 a 6 días da uno gratuito a un joven de 5 a 17 años. Solo se vende en línea.", "font": "Diari de la Neu" },
+    { "titol": "Cadenas o neumáticos de nieve obligatorios", "text": "Francia los exige hasta el 31 de marzo en los municipios de montaña. En los Pirineos Orientales son 48.", "font": "Sud Radio" }
   ],
   "esports": [
-    { "titol": "21 goles en un fin de semana", "text": "El CG Puigcerdà ganó dos veces al Andorra HG en casa: 11-4 el sábado y 10-1 el domingo.", "font": "Andorra Esportiu · Bondia" },
-    { "titol": "Paula Blasi, mejor joven para la UCI", "text": "La ciclista de Llívia ha recibido en Benidorm el premio, que vota la afición. En 2027 correrá con el Movistar, por tres temporadas.", "font": "Viure als Pirineus" },
-    { "titol": "El Jaca, el sábado en la pista de hielo", "text": "El CGP sénior masculino recibe al CH Jaca el día 19.", "font": "Andorra Esportiu · Pànxing" }
+    { "titol": "El Jaca, el sábado en la pista de hielo", "text": "El CGP sénior masculino recibe al CH Jaca este sábado 19 en Puigcerdà, en uno de los duelos clásicos del hockey hielo español.", "font": "Pànxing" },
+    { "titol": "Baloncesto por partida doble", "text": "El AEE Vedruna juega el sábado en el Poliesportiu: el masculino contra la Escola Daina Isard y el femenino contra el Soem Cfs Vilanova.", "font": "Pànxing" },
+    { "titol": "El Gel Puigcerdà confía en los jóvenes de casa", "text": "El sénior masculino juega con una plantilla corta y reforzada con chicos de 16 a 18 años. El femenino ganó la Copa y la Liga.", "font": "Pànxing" }
   ],
   "agenda_avui": [
-    { "hora": "Todo el día", "que": "Último día del Juguete Solidario", "lloc": "Àrea de Joventut, c/ Major, 50", "tipus": "Solidario" },
-    { "hora": "20:30 h", "que": "Club de lectura: «Afirma Pereira», de Antonio Tabucchi", "lloc": "Biblioteca Comtat de Cerdanya", "tipus": "Libros" }
+    { "hora": "Todo el día", "que": "Salt d'escena, especial Navidad", "lloc": "Àrea de Joventut, c/ Major, 50", "tipus": "Jóvenes" }
   ],
   "agenda_propers": [
-    { "hora": "Mi 16", "que": "Salt d'escena, especial Navidad", "lloc": "Àrea de Joventut", "tipus": "Jóvenes" },
-    { "hora": "Mi 16 · 7:50 h", "que": "Bus blanco: salidas hacia La Molina y Masella (2 €)", "lloc": "Aparcamiento de les Monges", "tipus": "Servicio" },
-    { "hora": "Ju 17 · 12:30 h", "que": "Premios del Concurso de poesía de Navidad 2026", "lloc": "Sala de plens de l'Ajuntament", "tipus": "Cultura" },
-    { "hora": "Vi 18 · 9–14 h", "que": "Entrega del kit puerta a puerta", "lloc": "Oficina d'Habitatge, pl. del Rec, 5", "tipus": "Servicio" },
-    { "hora": "Vi 18 · 18:30–21 h", "que": "Escuela de castells", "lloc": "Museu Cerdà · gratuito", "tipus": "Cultura" },
-    { "hora": "Sa 19 · 17–18 h", "que": "«Re-aprendre a contemplar»", "lloc": "Fundació Mentalitat Nova", "tipus": "Taller" },
+    { "hora": "Ju 17 · 12.30", "que": "Premios del Concurso de poesía de Navidad 2026", "lloc": "Sala de plens de l'Ajuntament", "tipus": "Cultura" },
+    { "hora": "Vi 18 · 9–14", "que": "Entrega del kit puerta a puerta", "lloc": "Oficina d'Habitatge, pl. del Rec, 5", "tipus": "Servicio" },
+    { "hora": "Vi 18 · 18.30–21", "que": "Escuela de castells", "lloc": "Museu Cerdà · gratuito", "tipus": "Cultura" },
+    { "hora": "Sá 19 · 17–18", "que": "«Re-aprendre a contemplar»", "lloc": "Fundació Mentalitat Nova", "tipus": "Taller" },
     { "hora": "Lu 21", "que": "Fiesta Mayor de Ventajola", "lloc": "Ventajola", "tipus": "Fiesta" },
-    { "hora": "Ju 24 · 17:00 h", "que": "Caga Tió con Fefe i Cia y Dansart Cerdanya", "lloc": "Plaça del Call · traed el bastón", "tipus": "Navidad" }
+    { "hora": "Ju 24 · 17.00", "que": "Caga Tió con Fefe i Cia y Dansart Cerdanya", "lloc": "Plaça del Call · traed el palo", "tipus": "Navidad" },
+    { "hora": "Lu 28 · 18.00", "que": "Concierto «Lux aeterna» · Cor de Cambra Femení", "lloc": "Scherzo, Iglesia de Sant Domènec", "tipus": "Música" },
+    { "hora": "Mi 30 · 12.00", "que": "Presentación de los actos de los 850 años de Puigcerdà", "lloc": "Arxiu Comarcal, sala Sebastià Bosom", "tipus": "Historia" }
   ],
   "neu": [
-    { "lloc": "La Molina · Masella", "text": "Masella anuncia 8 pistas, 12 km y 20-30 cm de nieve; La Molina, 6 pistas y 10 km, con 30 cm de nieve dura." },
-    { "lloc": "Porté-Puymorens · Cambre d'Aze · Formiguères", "text": "Tres estaciones prevén abrir el 19 de diciembre, si la nieve lo permite." }
+    { "lloc": "Masella", "text": "Remontes de 9 a 15 h hasta el viernes; después prevé pasar al horario habitual. La estación quiere abrir más pistas antes de Navidad." },
+    { "lloc": "Esquí nórdico", "text": "El fin de semana pasado solo Lles tenía abierto el circuito de debutantes. Aransa y Guils Fontanera esperan la nieve." },
+    { "lloc": "Cota de nieve natural", "text": "1.700 m mañana, 1.300 m el viernes, 1.600 m el sábado, 1.300 m el domingo y 1.200 m el lunes." }
   ],
   "efemeride": {
-    "any": "1950",
-    "text": "Muere en Barcelona el escritor Josep Maria Folch i Torres, alma de «En Patufet» y autor de «Els Pastorets» (1916), la versión más representada de este clásico navideño."
+    "any": "1877",
+    "text": "Se realiza en Barcelona la primera prueba de teléfono de Cataluña y de la España peninsular, con dos aparatos Bell traídos por la familia Dalmau. Poco después se enlazan Barcelona y Girona: primera llamada entre ciudades."
   },
   "licitacions": [
     { "organ": "Ajuntament de Puigcerdà", "titol": "Obras de adecuación del nuevo local de juventud en la plaza Regne de Mallorca · exp. 6505/2026", "pressupost": "78.841 €", "tancament": "24/12" },
-    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Redacción del proyecto básico y de ejecución, dirección de obra y CSS · exp. 1789/2026", "pressupost": "36.040 €", "tancament": "18/12" }
+    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Redacción del proyecto básico y de ejecución y del proyecto de actividad, dirección de obra y CSS · exp. 1789/2026", "pressupost": "36.040 €", "tancament": "18/12" }
   ]
 };
