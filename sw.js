@@ -1,4 +1,4 @@
-const SHELL_CACHE = "ptv-shell-v1";
+const SHELL_CACHE = "ptv-shell-v2"; // v2 : diapositiva previsió de nevades (2026-12-18)
 const META_CACHE = "ptv-meta-v1";
 const DATA_CACHE_PREFIX = "ptv-data-";
 const BOOTSTRAP_DATA_CACHE = "ptv-data-bootstrap-v1";

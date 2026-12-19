@@ -175,18 +175,18 @@ if ("serviceWorker" in navigator) {
   var L = {
     CAT: { D: window.VISCA_TV, num: "Núm.", noticia: "La notícia del dia", xifres: "Les xifres del dia", temps: "El temps a Puigcerdà", surt: "Surt el sol", pon: "Es pon",
            pluja: "Pluja", vent: "Vent", portada: "En portada", cal: "Cal saber avui", avui: "Agenda d'avui", propers: "Agenda · propers dies",
-           efem: "Efemèride · un dia com avui", breus: "Breus · comarca", altra: "L'altra banda · Cerdagne", esports: "Esports · Cerdanya", neu: "Neu i muntanya",
+           efem: "Efemèride · un dia com avui", breus: "Breus · comarca", altra: "L'altra banda · Cerdagne", esports: "Esports · Cerdanya", neu: "Neu i muntanya", nev: "Neu · previsió de nevades", nevHl: "ca", nevDia: "dia més nevat:", nev7: "en 7 dies",
            lic: "Business · licitacions obertes", tanca: "Tanca", oberta: "Oberta", nolic: "Cap licitació oberta avui a l'Ajuntament ni al Consell Comarcal.",
            buit: "Les dades del dia encara no estan disponibles.", auto: "La pantalla s'actualitzarà automàticament.", edicio: "Edició del",
            mes: ["de gener","de febrer","de març","d'abril","de maig","de juny","de juliol","d'agost","de setembre","d'octubre","de novembre","de desembre"] },
     FRA: { D: window.VISCA_TV_FRA, num: "N°", noticia: "L'info du jour", xifres: "Les chiffres du jour", temps: "La météo à Puigcerdà", surt: "Lever du soleil", pon: "Coucher",
            pluja: "Pluie", vent: "Vent", portada: "À la une", cal: "À savoir aujourd'hui", avui: "Agenda du jour", propers: "Agenda · prochains jours",
-           efem: "Éphéméride · un jour comme aujourd'hui", breus: "Brèves · Cerdagne", altra: "De l'autre côté · Cerdagne française", esports: "Sports · Cerdagne", neu: "Neige et montagne",
+           efem: "Éphéméride · un jour comme aujourd'hui", breus: "Brèves · Cerdagne", altra: "De l'autre côté · Cerdagne française", esports: "Sports · Cerdagne", neu: "Neige et montagne", nev: "Neige · chutes prévues", nevHl: "fr", nevDia: "plus grosse journée :", nev7: "sur 7 jours",
            lic: "Business · appels d'offres ouverts", tanca: "Clôture", oberta: "Ouvert", nolic: "Aucun appel d'offres ouvert aujourd'hui à la mairie ni au Consell Comarcal.",
            edicio: "Édition du", mes: ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"] },
     CAS: { D: window.VISCA_TV_CAS, num: "Núm.", noticia: "La noticia del día", xifres: "Las cifras del día", temps: "El tiempo en Puigcerdà", surt: "Sale el sol", pon: "Se pone",
            pluja: "Lluvia", vent: "Viento", portada: "En portada", cal: "Hay que saber hoy", avui: "Agenda de hoy", propers: "Agenda · próximos días",
-           efem: "Efeméride · un día como hoy", breus: "Breves · comarca", altra: "Al otro lado · Cerdanya francesa", esports: "Deportes · Cerdanya", neu: "Nieve y montaña",
+           efem: "Efeméride · un día como hoy", breus: "Breves · comarca", altra: "Al otro lado · Cerdanya francesa", esports: "Deportes · Cerdanya", neu: "Nieve y montaña", nev: "Nieve · nevadas previstas", nevHl: "es", nevDia: "día de más nieve:", nev7: "en 7 días",
            lic: "Business · licitaciones abiertas", tanca: "Cierra", oberta: "Abierta", nolic: "Ninguna licitación abierta hoy en el Ayuntamiento ni en el Consell Comarcal.",
            edicio: "Edición del", mes: ["de enero","de febrero","de marzo","de abril","de mayo","de junio","de julio","de agosto","de septiembre","de octubre","de noviembre","de diciembre"] }
   };
@@ -326,6 +326,19 @@ if ("serviceWorker" in navigator) {
     if ((D.neu || []).length) {
       add('<div class="kicker label">' + t.neu + '</div><div class="items">' + D.neu.map(function (b) {
         return '<div class="item"><div class="tag">' + esc(b.lloc) + '</div><p>' + esc(b.text) + '</p></div>'; }).join("") + '</div>');
+    }
+
+    // Previsió de nevades (Mountain-Forecast, lectura de les 05.30 : window.VISCA_NEU, al final de dades.js)
+    var NV = window.VISCA_NEU;
+    var nvFresh = NV && NV.estat === "ok" && NV.generat && (Date.now() - Date.parse(NV.generat)) < 24 * 3600 * 1000;
+    if (nvFresh && (NV.llocs || []).length) {
+      var top = NV.llocs[0];
+      function cm(v) { return (v == null ? "–" : (Math.round(v * 10) / 10)) + " cm"; }
+      add('<div class="kicker label">' + t.nev + '</div><div class="title mid">' + esc(top[t.nevHl] || top.ca) + '</div>' +
+          '<div class="grid4">' + NV.llocs.slice(0, 4).map(function (l) {
+            var dia = l.max ? '<br>' + t.nevDia + ' ' + esc(l.max["day_" + t.nevHl] || "") + ' ' + cm(l.max.snow_cm) : "";
+            return '<div class="k"><div class="n">' + cm(l.d7) + '</div><div class="t"><b>' + esc(l.nom) + '</b> · ' + t.nev7 +
+                   '<br>24 h ' + cm(l.h24) + ' · 72 h ' + cm(l.h72) + dia + '</div></div>'; }).join("") + '</div>' + src(NV.font));
     }
 
     if (D.licitacions) {

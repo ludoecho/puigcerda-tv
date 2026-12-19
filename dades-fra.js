@@ -1,85 +1,81 @@
 // VISCA PUIGCERDÀ TV · dades del dia en français (generat a partir del PDF «FRA AAAA MM JJ VISCA PUIGCERDA 07h00.pdf»)
-// Format: window.VISCA_TV_FRA = {...}. Actualitzat cada matí per la tasca «visca-tv-actualitzacio».
 window.VISCA_TV_FRA = {
-  "data_iso": "2026-12-18",
-  "numero": "43",
-  "data_text": "Vendredi, 18 décembre 2026",
-  "sol": { "surt": "8.16", "pon": "17.21" },
+  "data_iso": "2026-12-19",
+  "numero": "44",
+  "data_text": "Samedi, 19 décembre 2026",
+  "sol": { "surt": "8.17", "pon": "17.21" },
   "portada": {
-    "avantitol": "Culture",
-    "titol": "Fundació Cerdanya Cinema rachète le matériel du Casino Ceretà",
-    "subtitol": "50 000 € pour débloquer le cinéma à Puigcerdà, avec une programmation minimale visée dès cette année.",
-    "font": ""
+    "avantitol": "La météo Puigcerdà",
+    "titol": "Week-end d'orages, puis la neige jusque dans la vallée pour Noël",
+    "subtitol": "Après les orages d'aujourd'hui et de demain, l'AEMET annonce de la neige à Puigcerdà de lundi à mercredi, jusqu'à 600 mètres.",
+    "font": "AEMET"
   },
   "xifres": [
-    { "n": "50 000 €", "t": "valeur de l'équipement de cinéma du Casino Ceretà" },
-    { "n": "21,6 M€", "t": "appel d'offres pour moderniser la N-260 jusqu'à La Seu" },
-    { "n": "380 000 €", "t": "investissement prévu au Cadí-Moixeró en 2027" },
-    { "n": "3,9 %", "t": "inflation en Catalogne en novembre (INE)" }
+    { "n": "600 m", "t": "limite de la neige prévue mercredi à Puigcerdà" },
+    { "n": "22 km", "t": "de pistes ouvertes entre La Molina et Masella" },
+    { "n": "60", "t": "places du centre « Nadal en moviment », déjà complet" },
+    { "n": "57 024 €", "t": "appel d'offres du traiteur de la crèche" }
   ],
   "temps": {
-    "max": "5", "min": "-3", "icona": "pluja", "pluja": "40", "vent": "N 5 km/h",
-    "text": "Ciel couvert, faible pluie l'après-midi (neige à 1 400 m). Demain, orages et vent de sud-ouest ; lundi et mardi, neige à basse altitude.",
+    "max": "9", "min": "2", "icona": "tempesta", "pluja": "100", "vent": "S 15 km/h",
+    "text": "Brume le matin et orages l'après-midi (limite de la neige à 1 800 m, descendant à 1 500 m). Demain, averses et orages ; lundi et mardi, neige jusqu'à 1 000-1 200 m.",
     "dies": [
-      { "dia": "SA", "icona": "tempesta", "cel": "Orages", "pluja": "100", "vent": "SO 30", "max": "8", "min": "-1" },
-      { "dia": "DI", "icona": "pluja", "cel": "Averses", "pluja": "100", "vent": "C", "max": "7", "min": "-2" },
-      { "dia": "LU", "icona": "neu", "cel": "Neige", "pluja": "100", "vent": "N 5", "max": "5", "min": "1" },
-      { "dia": "MA", "icona": "neu", "cel": "Neige", "pluja": "100", "vent": "NO 10", "max": "5", "min": "-1" }
+      { "dia": "DI", "icona": "tempesta", "cel": "Orages", "pluja": "100", "vent": "SO 15", "max": "8", "min": "1" },
+      { "dia": "LU", "icona": "neu", "cel": "Neige", "pluja": "100", "vent": "N 15", "max": "5", "min": "0" },
+      { "dia": "MA", "icona": "neu", "cel": "Neige", "pluja": "100", "vent": "NO 15", "max": "5", "min": "-2" },
+      { "dia": "ME", "icona": "neu", "cel": "Giboulées", "pluja": "85", "vent": "N 10", "max": "4", "min": "-4" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Alerte météo", "text": "Samedi, orages et rafales jusqu'à 45 km/h l'après-midi. Lundi et mardi, neige : la limite descend à 900 m. Prudence sur la route." },
-    { "etiqueta": "Vacances françaises", "text": "Vacances de Noël françaises du 19/12 au 3/1 ; pont Noël–Rois du 25/12 au 10/1." }
+    { "etiqueta": "Alerte météo", "text": "Orages aujourd'hui et demain ; dimanche, tempête de vent et de neige en haute montagne. De lundi à mercredi, neige dans la vallée : limite jusqu'à 600 m." },
+    { "etiqueta": "Vacances FR", "text": "Début des vacances de Noël françaises (19/12–3/1). Le pont Noël–Rois court du 25 décembre au 10 janvier." }
   ],
   "noticies": [
-    { "seccio": "À la une", "titol": "Masella ouvre pour ne pas fermer", "text": "La station a ouvert le 11 décembre sur neige de culture (11 km, six pistes le week-end) et vise l'ouverture totale pour Noël ; dès demain, horaires habituels.", "font": "Pirineus Digital · Viure als Pirineus" },
-    { "seccio": "À la une", "titol": "21,6 M€ pour la N-260 jusqu'à La Seu", "text": "La Generalitat a lancé l'appel d'offres pour 48,3 km de la N-260 entre la Seu d'Urgell et Puigcerdà : chaussée, fibre optique, signalisation. Travaux prévus dès l'été 2027, pour 18 mois.", "font": "Pirineus Digital" },
-    { "seccio": "À la une", "titol": "Deux poèmes pour souhaiter Noël", "text": "L'Ajuntament a remis hier les prix de son concours de poésie de Noël : Marina Pou (« Vull Nadal ») chez les adultes, Marc Carpizo, de l'école Alfons I, chez les enfants.", "font": "Pirineus Digital" },
-    { "seccio": "À la une", "titol": "Le Cadí-Moixeró vote son plan 2027", "text": "La Junta Rectora du parc a approuvé un programme d'environ 380 000 €. Priorité à la prévention des incendies, avec recherche, pierre sèche et soutien à l'élevage.", "font": "Pirineus Digital" },
-    { "seccio": "Cerdagne", "titol": "Puigcerdà salue 165 ans de pompiers volontaires", "text": "Le Casino Ceretà a accueilli samedi 12 décembre l'hommage aux pompiers volontaires, avec la conseillère de l'Intérieur Núria Parlon et le maire Joan Manel Serra. La caserne, professionnelle depuis le 1er avril, sera entièrement rénovée vers 2031-2032.", "font": "" },
-    { "seccio": "Cerdagne", "titol": "Le WILTH de Bellver affiche complet", "text": "La première édition du WILTH Mountain Film Festival a vendu tous ses billets et réuni près de 500 personnes en deux jours.", "font": "Pirineus Digital" },
-    { "seccio": "Cerdagne", "titol": "Plan local du logement : enquête jusqu'au 31/12", "text": "L'Ajuntament invite les habitants à répondre à l'enquête anonyme qui définira le plan du logement 2027-2032, ouverte jusqu'à fin d'année.", "font": "Ajuntament · Pirineus Digital" }
+    { "seccio": "En portada", "titol": "Le centre « Nadal en moviment » complet en quelques jours", "text": "Les 60 places du centre sportif gratuit du Consell Comarcal et du Consell Esportiu sont déjà prises. Il aura lieu du 22 au 24 décembre au Poliesportiu de Puigcerdà et du 28 au 30 à Bolvir.", "font": "Pirineus Digital" },
+    { "seccio": "En portada", "titol": "Premières bourses technologiques de la Fundació PEUSA", "text": "La fondation a distribué 5 500 euros à quatre étudiants en ingénierie et BTS/BUT. Sur 17 candidatures, trois venaient de jeunes de Cerdagne.", "font": "Pànxing" },
+    { "seccio": "En portada", "titol": "La crèche Els Bretons lance l'appel d'offres de sa cantine", "text": "La mairie cherche un prestataire pour le traiteur de la crèche municipale, pour un budget de 57 024 euros. Les offres sont recevables jusqu'au 30 décembre.", "font": "Gobierto" },
+    { "seccio": "En portada", "titol": "Horaires de Noël à l'Office de tourisme", "text": "Du 23 décembre au 5 janvier, ouvert du lundi au vendredi de 9 h 15 à 13 h et de 16 h à 19 h. Fermé les 25 et 26 décembre et les 1er, 6 et 7 janvier.", "font": "Reclam" },
+    { "seccio": "Cerdagne", "titol": "Une friperie qui aide des deux côtés de la frontière", "text": "L'association Nouvelle Chance, de La Guingueta d'Ix, a soutenu cette année plus de dix familles de Cerdagne. Celui qui dépose un objet touche 50 % du prix de vente.", "font": "" },
+    { "seccio": "Cerdagne", "titol": "Le Calendari Cerdà 2027 revisite l'histoire de la villégiature", "text": "Amics de Cerdanya et l'Institut d'Estudis Ceretans consacrent la nouvelle édition aux premiers estivants, en douze chapitres illustrés de photographies et de cartes postales anciennes.", "font": "Pànxing" }
   ],
   "breus": [
-    { "titol": "Une directrice de la RAE liée à Llívia", "text": "L'Ajuntament de Llívia a félicité la philologue Inés Fernández-Ordóñez, résidente à temps partiel dans la ville, première femme à la tête de la Real Academia Española.", "font": "Pirineus Digital" },
-    { "titol": "L'école de Bourg-Madame, aux étoiles", "text": "Pour la première fois, l'école de Bourg-Madame participe aux quelque 300 étoiles de Noël qui décorent l'Hôpital de Cerdagne.", "font": "Pirineus Digital" },
-    { "titol": "Horaires des commerces pour les fêtes", "text": "Les 24 et 31 : 10 h–13 h et 16 h–19 h ; 25 : fermé ; 26 et 27 : 10 h–14 h et 17 h–20 h 30.", "font": "" },
-    { "titol": "Sant Silvestre : inscriptions ouvertes", "text": "La course du 31/12 propose 5 km et des courses enfants et mini ; 10 % des inscriptions vont à une association sociale.", "font": "Ajuntament · Pirineus Digital" }
+    { "titol": "Neige fraîche dans les stations", "text": "Le front de jeudi a laissé plus de 5 cm de neige sur les pistes. La Molina a 10 km ouverts avec jusqu'à 40 cm et Masella 12 km avec jusqu'à 30 cm.", "font": "Segre (ACN)" },
+    { "titol": "Gel avant la neige", "text": "L'aérodrome de Das est descendu à −7,2 °C et Puigcerdà à −3,3 °C avant les chutes de neige. À Lles de Cerdagne, la zone d'initiation au nordique fonctionne déjà.", "font": "Segre (ACN)" }
   ],
   "altra_banda": [
-    { "titol": "Font-Romeu ouverte sur neige de culture", "text": "La station ouvre en partie et attend le froid pour compléter son domaine avant le 19/12, début des vacances françaises.", "font": "L'Écho touristique (AFP)" },
-    { "titol": "Font-Romeu : 13 000 skieurs pour le pont", "text": "La station française a reçu plus de 13 000 skieurs pour le pont de l'Immaculée Conception. Sans neige naturelle, les canons couvrent plus de 90 % des 43 km de pistes.", "font": "L'Écho touristique (AFP)" }
+    { "titol": "Vacances de Noël en zone C", "text": "Depuis aujourd'hui et jusqu'au 3 janvier, les écoles françaises de l'académie de Montpellier sont en vacances : semaines clés pour la clientèle de la vallée.", "font": "Planning Puigcerdà 2026-2027" },
+    { "titol": "Les stations françaises visent le 19/12", "text": "Avec peu de neige naturelle, la plupart des stations des Pyrénées françaises prévoyaient une ouverture partielle dès aujourd'hui.", "font": "L'Écho touristique (AFP)" }
   ],
   "esports": [
-    { "titol": "Le CGP reçoit Jaca", "text": "Samedi, les seniors masculins du CG Puigcerdà reçoivent le CH Jaca, rival classique du championnat.", "font": "Pànxing" },
-    { "titol": "Double programme de basket", "text": "Samedi, l'AEE Vedruna joue au Poliesportiu : les garçons contre l'Escola Daina Isard, les filles contre Vilanova.", "font": "Pànxing" }
+    { "titol": "Le CGP reçoit Jaca aujourd'hui", "text": "Les seniors masculins du CG Puigcerdà jouent à domicile face au CH Jaca, adversaire classique du championnat de hockey sur glace.", "font": "Pànxing" },
+    { "titol": "Double programme de basket", "text": "L'AEE Vedruna joue aujourd'hui au Poliesportiu : les garçons contre l'Escola Daina Isard et les filles contre Vilanova.", "font": "Pànxing" },
+    { "titol": "Coupe d'Europe à La Molina", "text": "Les 1er et 2 février, la Coupe d'Europe de slalom géant masculin ; du 3 au 7 mars, les Mondiaux juniors de ski-alpinisme.", "font": "Pànxing" }
   ],
   "agenda_avui": [
-    { "hora": "18 h 30–21 h", "que": "École de castells", "lloc": "Museu Cerdà · Colla Castellera de Cerdanya · gratuit", "tipus": "Tradition" }
+    { "hora": "17–18 h", "que": "«Re-aprendre a contemplar»", "lloc": "Fundació Mentalitat Nova · Vil·la Sant Joan", "tipus": "CULTURE" },
+    { "hora": "—", "que": "Hockey sur glace : CGP seniors masc. – CH Jaca", "lloc": "Pista de gel del Poliesportiu", "tipus": "SPORT" },
+    { "hora": "—", "que": "Basket : AEE Vedruna – Escola Daina Isard (masc.) et – Vilanova (fém.)", "lloc": "Poliesportiu", "tipus": "SPORT" }
   ],
   "agenda_propers": [
-    { "hora": "Sa 19 · 17 h–18 h", "que": "« Re-aprendre a contemplar »", "lloc": "Fundació Mentalitat Nova", "tipus": "Atelier" },
-    { "hora": "Sa 19", "que": "Hockey sur glace : CGP seniors hommes – CH Jaca", "lloc": "Pista de gel del Poliesportiu", "tipus": "Sport" },
-    { "hora": "Sa 19", "que": "Basket (masc.) : AEE Vedruna – Escola Daina Isard", "lloc": "Poliesportiu", "tipus": "Sport" },
-    { "hora": "Di 20 · 17 h 00", "que": "Quinto de la Penya Barcelonista", "lloc": "Rambla Josep Maria Martí, 12 · aussi le 27", "tipus": "Tradition" },
-    { "hora": "Di 20 · 17 h 30", "que": "Loto du Poliesportiu", "lloc": "Local social du club · aussi le 27", "tipus": "Tradition" },
-    { "hora": "Lu 21", "que": "Fête majeure de Ventajola", "lloc": "Ventajola", "tipus": "Fête" },
-    { "hora": "Je 24 · 17 h 00", "que": "Caga Tió : jeux, « Hip Hop Party » et coca", "lloc": "Plaça del Call · apportez le bâton", "tipus": "Noël" },
-    { "hora": "Lu 28 · 18 h 00", "que": "Concert « Lux aeterna » · Chœur Scherzo et Josep Mateu (orgue)", "lloc": "Église de Sant Domènec", "tipus": "Musique" },
-    { "hora": "Me 30 · 12 h 00", "que": "Présentation du calendrier des 850 ans de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "Histoire" },
-    { "hora": "Je 31", "que": "14e Sant Silvestre de Puigcerdà · 5 km, enfants et mini", "lloc": "Puigcerdà", "tipus": "Sport" }
+    { "hora": "Di 20 · 17.00", "que": "Quinto de la Penya Barcelonista", "lloc": "Rambla Josep Maria Martí, 12", "tipus": "TRADITION" },
+    { "hora": "Di 20 · 17.30", "que": "Quina du Poliesportiu", "lloc": "Local social del club", "tipus": "TRADITION" },
+    { "hora": "Lu 21 · toute la journée", "que": "Fête patronale de Ventajola", "lloc": "Ventajola", "tipus": "FÊTE" },
+    { "hora": "Je 24 · 17.00", "que": "Caga Tió : jeux, « Hip Hop Party » et brioche", "lloc": "Plaça del Call · apportez le bâton", "tipus": "NOËL" },
+    { "hora": "Lu 28 · 18.00", "que": "Concert « Lux aeterna » · Cor Scherzo et Josep Mateu (orgue)", "lloc": "Església de Sant Domènec", "tipus": "MUSIQUE" },
+    { "hora": "Me 30 · 12.00", "que": "Présentation du calendrier des 850 ans de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "HISTOIRE" },
+    { "hora": "Me 30 · 21.30", "que": "Poésie et musique d'hiver : Chant de la Sibylle", "lloc": "Museu Cerdà", "tipus": "CULTURE" },
+    { "hora": "Je 31 · 24.00", "que": "Les douze coups du Nouvel An", "lloc": "Plaça Major de Vilallobent · cava", "tipus": "FÊTE" },
+    { "hora": "Ve 1er · 21.00", "que": "Concert du Nouvel An · Orquestra Simfònica del Vallès", "lloc": "Casino Ceretà · codetickets.com", "tipus": "MUSIQUE" },
+    { "hora": "Sa 2 · 17.30", "que": "Arrivée des Pages Royaux et chants de Noël", "lloc": "Pl. de l'Ajuntament → pl. de Santa Maria", "tipus": "NOËL" }
   ],
   "neu": [
-    { "lloc": "Masella ouverte", "text": "Saison lancée le 11/12 sur neige de culture. Dès demain, horaires habituels ; objectif : tout ouvrir pour Noël. — Pirineus Digital" },
-    { "lloc": "Neige dans la vallée", "text": "L'AEMET prévoit de la neige lundi (limite à 1 200 m) et mardi (900 m) à Puigcerdà, après les orages du week-end. — AEMET" }
+    { "lloc": "La Molina · Masella", "text": "La Molina compte 10 km de pistes avec jusqu'à 40 cm de neige et Masella 12 km avec jusqu'à 30 cm, après le front de jeudi." },
+    { "lloc": "Haute montagne", "text": "Dimanche : fort vent d'ouest et neige en haute montagne, avec risque de neige soufflée et minimales proches de −10 °C. De lundi à mercredi, neige aussi dans la vallée." }
   ],
-  "efemeride": {
-    "any": "1979",
-    "text": "Promulgation de la loi organique 4/1979, le Statut de Sau, approuvé par référendum le 25 octobre. Il rétablissait l'autogouvernement et la Generalitat, y compris pour Puigcerdà et la Cerdagne, jusqu'en 2006."
-  },
+  "efemeride": { "any": "1359", "text": "Les Corts de Cervera instituent de façon permanente la Diputació del General, origine de la Generalitat de Catalunya. L'institution percevait les impôts votés dans toute la Principauté, Cerdagne comprise." },
   "licitacions": [
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Travaux d'aménagement du nouveau local jeunesse, place Regne de Mallorca · dossier 6505/2026", "pressupost": "78 841 €", "tancament": "24/12" },
-    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Rédaction du projet de base et d'exécution, projet d'activité et direction des travaux · dossier 1789/2026", "pressupost": "36 040 €", "tancament": "18/12" }
+    { "organ": "Ajuntament de Puigcerdà", "titol": "Travaux d'aménagement du nouveau local jeunesse de la plaça Regne de Mallorca", "pressupost": "78 841,31 €", "tancament": "24/12" },
+    { "organ": "Ajuntament de Puigcerdà", "titol": "Service de traiteur pour la cantine de la crèche municipale Els Bretons", "pressupost": "57 024,00 €", "tancament": "30/12" }
   ]
 };
