@@ -1,79 +1,78 @@
-// VISCA PUIGCERDÀ TV · dades del dia (generat a partir del PDF «CAT AAAA MM JJ VISCA PUIGCERDA 07h00.pdf»)
-// Format: window.VISCA_TV = {...}. Actualitzat cada matí per la tasca «visca-tv-actualitzacio».
 window.VISCA_TV = {
-  "data_iso": "2026-12-20",
-  "numero": "45",
-  "data_text": "Diumenge, 20 de desembre de 2026",
-  "sol": { "surt": "8.17", "pon": "17.21" },
+  "data_iso": "2026-12-21", "numero": "46", "data_text": "Dilluns, 21 de desembre de 2026",
+  "sol": { "surt": "8.18", "pon": "17.22" },
   "portada": {
-    "avantitol": "El temps",
-    "titol": "Diumenge de tempestes i, des de demà, tres dies de neu a la vall",
-    "subtitol": "L'AEMET preveu nevades a Puigcerdà de dilluns a dimecres, amb la cota baixant fins als 600 metres just abans de Nadal.",
-    "font": "AEMET"
+    "avantitol": "Habitatge",
+    "titol": "La Pedragosa ja té concurs: 134 pisos de lloguer protegit",
+    "subtitol": "La Generalitat ha convocat la licitació per construir i gestionar els habitatges; els promotors tenen fins al 2 d'abril per presentar ofertes i l'adjudicació es preveu al juny.",
+    "font": "Ajuntament de Puigcerdà"
   },
   "xifres": [
-    { "n": "21,6 M€", "t": "licitació per renovar 48 km de l'N-260" },
-    { "n": "380.000 €", "t": "inversió prevista al Cadí-Moixeró el 2027" },
-    { "n": "50.000 €", "t": "valor de l'equip de cinema del Casino Ceretà" },
-    { "n": "600 m", "t": "cota de neu prevista dimecres a Puigcerdà" }
+    { "n": "134", "t": "pisos de lloguer protegit a concurs a la Pedragosa" },
+    { "n": "700 m", "t": "cota de neu prevista dimarts a Puigcerdà" },
+    { "n": "50.000 €", "t": "del Consell Comarcal per a La Cuina de l'ADIS" },
+    { "n": "37,4%", "t": "cobertura de la vacuna de la grip a l'Alt Pirineu" }
   ],
   "temps": {
-    "max": "8", "min": "1", "icona": "tempesta", "pluja": "100", "vent": "SO 15 km/h",
-    "text": "Ruixats al matí i tempestes a la tarda (cota de neu 1.300 m). Demà i dimarts, neu a la vall; dimecres, cota a 600 m.",
+    "max": "5", "min": "−1", "icona": "pluja", "pluja": "100", "vent": "N 10 km/h",
+    "text": "Ruixats de neu al matí (cota 1.000-1.100 m), cel molt ennuvolat a la tarda i pluja feble al vespre. Avís per vent al Pirineu de Girona.",
     "dies": [
-      { "dia": "DL", "icona": "neu", "cel": "Neu", "pluja": "100", "vent": "N 15", "max": "5", "min": "0" },
-      { "dia": "DT", "icona": "neu", "cel": "Neu", "pluja": "100", "vent": "NO 15", "max": "5", "min": "-2" },
-      { "dia": "DC", "icona": "neu", "cel": "Ruixats de neu", "pluja": "85", "vent": "N 10", "max": "4", "min": "-4" },
-      { "dia": "DJ", "icona": "pluja", "cel": "Ruixats", "pluja": "45", "vent": "N 5", "max": "11", "min": "-2" }
+      { "dia": "DT", "icona": "tempesta", "cel": "Tempesta, neu", "pluja": "100", "vent": "N 35", "max": "4", "min": "−1" },
+      { "dia": "DC", "icona": "sol-nuvol", "cel": "Intervals", "pluja": "10", "vent": "N 20", "max": "6", "min": "−5" },
+      { "dia": "DJ", "icona": "nuvol", "cel": "Núvols alts", "pluja": "5", "vent": "Calma", "max": "11", "min": "−1" },
+      { "dia": "DV", "icona": "sol-nuvol", "cel": "Intervals", "pluja": "10", "vent": "N 5", "max": "14", "min": "1" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Avís meteo", "text": "Avui, tempestes. De dilluns a dimecres, neu a Puigcerdà amb la cota baixant fins als 600 m. Compte amb el gel a voreres i carreteres." },
-    { "etiqueta": "Vacances franceses", "text": "La neu coincideix amb la primera setmana de vacances escolars franceses i amb l'inici, divendres, del pont Nadal–Reis. Cal consultar l'estat de les carreteres." }
+    { "etiqueta": "Sol·licitud de pisos", "text": "L'Ajuntament avisa que encara no s'ha obert el procés per als veïns interessats: s'anunciarà més endavant." },
+    { "etiqueta": "Vacunes: avui, últim dia sense cita", "text": "Els CAP vacunen sense cita fins avui. Després caldrà demanar hora per telèfon, La Meva Salut o citasalut.gencat.cat." },
+    { "etiqueta": "Comerç per festes", "text": "Botigues obertes els dilluns 21 i 28; els dies 24 i 31, de 10 a 13 h i de 16 a 19 h; el 25, tancat." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "El Cadí-Moixeró aprova el pla del 2027", "text": "La Junta Rectora del parc natural ha aprovat unes 380.000 euros d'inversió, amb prevenció d'incendis, patrimoni, recerca i gestió de la freqüentació.", "font": "Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Dos poemes per felicitar el Nadal", "text": "L'Ajuntament ha premiat el concurs de poesia nadalenca: Marina Pou guanya en adults i Marc Carpizo, alumne de primària, en infants.", "font": "Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Una directora de la RAE lligada a Llívia", "text": "La filòloga Inés Fernández-Ordóñez, nova directora de la Real Academia Espanyola, és llivienca d'adopció: fa dècades que estiueja a Llívia. Prendrà possessió el gener del 2027.", "font": "Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Homenatge als bombers voluntaris", "text": "Puigcerdà ha reconegut 165 anys de servei dels bombers voluntaris. El parc és professional des de l'abril i la renovació de la caserne es preveu cap al 2031-2032.", "font": "Ajuntament · Viure als Pirineus" },
-    { "seccio": "Cerdanya", "titol": "La Fundació Cerdanya Cinema compra l'equip del Casino Ceretà", "text": "L'entitat ha comprat a l'empresa Palau la maquinària i els projectors, valorats en 50.000 euros, i vol recuperar una programació mínima de cinema.", "font": "Pirineus Digital" }
+    { "seccio": "En portada", "titol": "Neu avui i temporal dimarts", "text": "L'AEMET preveu ruixats de neu aquest matí i pluja al vespre. Dimarts arriben tempestes i neu, amb la cota a 700 m i vent del nord de 35 km/h amb ratxes de 50.", "font": "AEMET" },
+    { "seccio": "En portada", "titol": "Vacunes: avui, últim dia sense cita", "text": "A l'Alt Pirineu i Aran, la cobertura de la grip és del 37,4% i la de la covid, del 23,9%. Després caldrà demanar hora.", "font": "Pirineus Digital" },
+    { "seccio": "En portada", "titol": "Quatre beques per al talent tecnològic", "text": "La Fundació PEUSA ha lliurat les primeres beques d'estudis tecnològics: 5.500 euros per a quatre estudiants. Dels 17 candidats, tres eren de la Cerdanya.", "font": "Pànxing" },
+    { "seccio": "En portada", "titol": "La Cadí Orquestra tanca l'any a Das", "text": "La formació amateur, que celebra 25 anys, acabarà la gira de Nadal a Das el 27 de desembre.", "font": "Pirineus Digital" },
+    { "seccio": "Cerdanya", "titol": "La Cuina de l'ADIS: feina digna i àpats per a la gent gran", "text": "El Consell Comarcal aporta 50.000 euros a un projecte que unirà formació, inserció laboral i atenció a domicili. La meitat ja s'ha pagat; l'altra arribarà al llarg del 2027.", "font": "Visca Puigcerdà" },
+    { "seccio": "Cerdanya", "titol": "Calendari Cerdà 2027: l'estiueig a la comarca", "text": "L'Associació Amics de Cerdanya i l'Institut d'Estudis Ceretans repassen en dotze capítols la història de l'estiueig, amb fotografies i postals antigues.", "font": "Pànxing" }
   ],
   "breus": [
-    { "titol": "Nou dipòsit de vehicles i grua", "text": "L'Ajuntament preveia acabar el 18 de desembre el dipòsit de 440 m² a les Teresines, amb un servei municipal de grua per retirar vehicles mal estacionats.", "font": "Pirineus Digital" },
-    { "titol": "Festa Major de Ventajola", "text": "El nucli de Ventajola celebra demà, dilluns 21, la seva festa major.", "font": "Turisme de Puigcerdà" },
-    { "titol": "Enquesta del Pla Local d'Habitatge", "text": "L'Ajuntament manté oberta l'enquesta ciutadana per elaborar el Pla Local d'Habitatge 2027-2032 de Puigcerdà.", "font": "Pànxing · Ajuntament" }
+    { "titol": "Horari d'hivern del Casal de la Gent Gran", "text": "Obert de dilluns a divendres, de 9.30 a 13 h i de 15 a 19 h: esport, pilates, memòria, informàtica i club de lectura. Tel. 623 269 314.", "font": "Pànxing" },
+    { "titol": "Avís per vent al Pirineu", "text": "L'AEMET manté avisos per vent al Pirineu de Girona durant el matí i la tarda d'avui. Dimecres la mínima baixarà fins a −5 °C.", "font": "AEMET" },
+    { "titol": "Vacances escolars franceses fins al 3 de gener", "text": "Les famílies de la zona C són de vacances fins al 3 de gener, i el pont català de Nadal i Reis comença divendres.", "font": "Redacció" }
   ],
   "altra_banda": [
-    { "titol": "Estels per a l'Hospital de Cerdanya", "text": "Alumnes de vuit escoles, per primer cop també una de francesa, han fet unes 300 estels amb missatges d'esperança per decorar l'hospital transfronterer.", "font": "Pirineus Digital" },
-    { "titol": "Font-Romeu, gairebé sola a les pistes", "text": "La majoria d'estacions del Pirineu francès han ajornat l'obertura; Font-Romeu ha obert parcialment amb neu produïda.", "font": "L'Écho touristique (AFP)" }
+    { "titol": "Nouvelle Chance, solidaritat a les dues bandes", "text": "L'associació de la Guingueta d'Ix finança ajuts socials amb una botiga de segona mà. Aquest 2026 ha ajudat més de deu famílies de l'Alta i la Baixa Cerdanya.", "font": "Viure als Pirineus" }
   ],
   "esports": [
-    { "titol": "La 14a Sant Silvestre tanca l'any", "text": "Curses de 5 km, infantil i mini el dijous 31; part de les inscripcions va a una entitat social.", "font": "Ajuntament" },
-    { "titol": "El casal «Nadal en moviment» ja està cobert", "text": "Les 60 places del casal gratuït són cobertes: del 22 al 24 al Poliesportiu de Puigcerdà i del 28 al 30 a Bolvir.", "font": "Pirineus Digital" },
-    { "titol": "22 km d'esquí oberts a la vall", "text": "La Molina (10 km) i Masella (12 km) esperen la nevada d'aquesta setmana per ampliar el domini abans de Nadal.", "font": "Segre (ACN)" }
+    { "titol": "La 14a Sant Silvestre de Puigcerdà", "text": "Curses de 5 km, infantil i mini el 31 de desembre. El 10% de les inscripcions va a una entitat social.", "font": "Ajuntament · Pirineus Digital" },
+    { "titol": "Nòrdic: Lles i Aransa obren la zona d'iniciació", "text": "Les dues estacions de fons mantenen oberta la zona d'iniciació mentre esperen més neu per ampliar circuits.", "font": "Diari de la Neu (ACN)" }
   ],
   "agenda_avui": [
-    { "hora": "17.00", "que": "Quinto de la Penya Barcelonista", "lloc": "Rambla Josep Maria Martí, 12 · també el 27", "tipus": "TRADICIÓ" },
-    { "hora": "17.30", "que": "Quina del Poliesportiu", "lloc": "Local social del club · 15 € · també el 27", "tipus": "TRADICIÓ" }
+    { "hora": "Tot el dia", "que": "Festa Major de Ventajola", "lloc": "Ventajola", "tipus": "FESTA" }
   ],
   "agenda_propers": [
-    { "hora": "Dl 21 · tot el dia", "que": "Festa Major de Ventajola", "lloc": "Ventajola", "tipus": "FESTA" },
-    { "hora": "Dt 22 · 9.00–13.30", "que": "Casal esportiu «Nadal en moviment» (places exhaurides)", "lloc": "Poliesportiu · fins al 24", "tipus": "ESPORT" },
-    { "hora": "Dj 24 · 17.00", "que": "Caga Tió: jocs, «Hip Hop Party» i coca", "lloc": "Plaça del Call · porteu el bastó", "tipus": "NADAL" },
-    { "hora": "Dl 28 · 18.00", "que": "Concert «Lux aeterna» · cor femení i orgue", "lloc": "Església de Sant Domènec · codetickets.com", "tipus": "MÚSICA" },
-    { "hora": "Dm 29 · 18.00", "que": "Nadales al carrer · Coral Capella de Santa Maria", "lloc": "Centre de la vila", "tipus": "NADAL" },
+    { "hora": "Dt 22 – Dj 24", "que": "Casal esportiu «Nadal en moviment» (places exhaurides)", "lloc": "Poliesportiu de Puigcerdà", "tipus": "ESPORT" },
+    { "hora": "Dj 24 · 17.00", "que": "Fem cagar el Tió: jocs i animació amb Fefe i Cia", "lloc": "Puigcerdà", "tipus": "NADAL" },
+    { "hora": "Dg 27 · 17.00", "que": "Quinto de la Penya Barcelonista", "lloc": "Rambla Josep Maria Martí, 12", "tipus": "TRADICIÓ" },
+    { "hora": "Dg 27 · 17.30", "que": "Quintos del Poliesportiu · 15 €", "lloc": "Local social del club", "tipus": "TRADICIÓ" },
+    { "hora": "Dl 28 · 18.00", "que": "Concert «Lux aeterna» · cor femení i orgue", "lloc": "Església de Sant Domènec", "tipus": "MÚSICA" },
+    { "hora": "Dt 29 · 18.00", "que": "Nadales al carrer · Coral Capella de Santa Maria", "lloc": "Centre de la vila", "tipus": "NADAL" },
     { "hora": "Dc 30 · 12.00", "que": "Presentació del calendari dels 850 anys de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "HISTÒRIA" },
     { "hora": "Dc 30 · 21.30", "que": "Poesia i música d'hivern: Cant de la Sibil·la", "lloc": "Museu Cerdà · Grup de Recerca", "tipus": "CULTURA" },
-    { "hora": "Dj 31 · 24.00", "que": "Campanades de Cap d'Any", "lloc": "Plaça Major de Vilallobent · cava", "tipus": "FESTA" },
-    { "hora": "Dv 1 · 21.00", "que": "Concert de Cap d'Any · Orquestra Simfònica del Vallès", "lloc": "Casino Ceretà · codetickets.com", "tipus": "MÚSICA" },
-    { "hora": "Ds 2 · 17.30", "que": "Arribada dels Patges Reials i nadales", "lloc": "Pl. de l'Ajuntament → pl. de Santa Maria", "tipus": "NADAL" }
+    { "hora": "Dj 31 · 8–17", "que": "14a Sant Silvestre de Puigcerdà (5 km, infantil i mini)", "lloc": "Puigcerdà", "tipus": "ESPORT" },
+    { "hora": "Dj 31 · 23.59", "que": "Campanades de Cap d'Any", "lloc": "Plaça Major de Vilallobent", "tipus": "FESTA" }
   ],
   "neu": [
-    { "lloc": "Neu a la vall", "text": "L'AEMET preveu neu a Puigcerdà de dilluns a dimecres: cota d'1.100-1.200 m dilluns, 1.000 m dimarts i 600 m dimecres, amb mínimes fins a −4 °C." },
-    { "lloc": "La Molina · Masella", "text": "Abans de la nevada, La Molina tenia 10 km de pistes obertes i Masella, 12 km, amb neu produïda i la del front de dijous." }
+    { "lloc": "La Molina · Masella", "text": "Abans del temporal: La Molina, 10 km de pistes (gruix fins a 40 cm); Masella, 12 km (fins a 30 cm). — Diari de la Neu (ACN)" },
+    { "lloc": "Alt Pirineu", "text": "L'AEMET preveu neu avui al matí (cota 1.000-1.100 m) i dimarts, amb tempestes i la cota baixant a 700 m. Dimecres, mínima de −5 °C." },
+    { "lloc": "Pirineu català", "text": "Consulteu el butlletí diari de perill d'allaus de l'ICGC abans de sortir per la muntanya: el vent i la neu poden provocar torb." }
   ],
-  "efemeride": { "any": "1990", "text": "Neix a Girona Marta Xargay, que serà una de les grans jugadores del bàsquet català: medalla de plata amb la selecció espanyola als Jocs Olímpics de Rio 2016." },
+  "efemeride": {
+    "any": "1874",
+    "text": "Neix a Barcelona Josep Maria Sert, un dels grans muralistes del segle XX. Va decorar la catedral de Vic, el Rockefeller Center de Nova York i la sala del Consell de la Societat de Nacions, a Ginebra."
+  },
   "licitacions": [
     { "organ": "Ajuntament de Puigcerdà", "titol": "Obres d'adequació del nou local de joventut de la plaça Regne de Mallorca", "pressupost": "78.841,31 €", "tancament": "24/12" },
     { "organ": "Ajuntament de Puigcerdà", "titol": "Servei de càtering del menjador de l'escola bressol municipal Els Bretons", "pressupost": "57.024,00 €", "tancament": "30/12" }
