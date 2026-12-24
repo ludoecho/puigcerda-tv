@@ -1,82 +1,83 @@
 window.VISCA_TV_CAS = {
-  "data_iso": "2026-12-23", "numero": "48", "data_text": "Miércoles, 23 de diciembre de 2026",
+  "data_iso": "2026-12-24", "numero": "49", "data_text": "Jueves, 24 de diciembre de 2026",
   "sol": { "surt": "8.19", "pon": "17.23" },
   "portada": {
-    "avantitol": "Tiempo de Navidad",
-    "titol": "Navidad soleada en Puigcerdà: hasta 19 grados el sábado",
-    "subtitol": "La AEMET no prevé lluvia hasta el domingo, cuando volverán el frío y la nieve desde 1.200 metros.",
-    "font": "AEMET · Mountain-Forecast"
+    "avantitol": "Ayuntamiento",
+    "titol": "Jordi Palomino deja el acta de concejal y la política",
+    "subtitol": "El teniente de alcalde comunica su renuncia por motivos personales y profesionales, a cinco meses de las municipales de 2027.",
+    "font": "Ajuntament · Viure als Pirineus"
   },
   "xifres": [
-    { "n": "19°", "t": "máxima prevista el sábado en Puigcerdà" },
-    { "n": "24/12", "t": "cierra la licitación del nuevo casal de joves" },
-    { "n": "1.286 €", "t": "salario mínimo mensual desde el 1 de enero" },
-    { "n": "3.700 m", "t": "isoterma de cero grados prevista en Navidad" }
+    { "n": "12°", "t": "máxima prevista hoy en Puigcerdà" },
+    { "n": "24/12", "t": "cierra la licitación del nuevo casal de jóvenes" },
+    { "n": "9 cm", "t": "de nieve prevista en el Carlit el miércoles" },
+    { "n": "23 km", "t": "de pistas abiertas en La Molina desde mañana" }
   ],
   "temps": {
-    "max": "5", "min": "−5", "icona": "sol-nuvol", "pluja": "0", "vent": "E 15 km/h",
-    "text": "Intervalos nubosos y después nubes altas. Viento del este que rola a sudeste por la tarde. Fuerte helada a primera hora.",
+    "max": "12", "min": "−1", "icona": "sol-nuvol", "pluja": "0", "vent": "NE 10 km/h",
+    "text": "Intervalos nubosos y nubes altas al anochecer. Helada débil a primera hora y viento flojo del nordeste por la tarde. Sin lluvia hasta el domingo.",
     "dies": [
-      { "dia": "JU", "icona": "nuvol", "cel": "Nubes altas", "pluja": "0", "vent": "NE 30", "max": "12", "min": "−2" },
-      { "dia": "VI", "icona": "nuvol", "cel": "Nubes altas", "pluja": "0", "vent": "N 10", "max": "14", "min": "0" },
-      { "dia": "SA", "icona": "sol", "cel": "Despejado", "pluja": "0", "vent": "Calma", "max": "19", "min": "0" },
-      { "dia": "DO", "icona": "sol-nuvol", "cel": "Intervalos", "pluja": "45", "vent": "N 10", "max": "6", "min": "−2" }
+      { "dia": "VI", "icona": "nuvol", "cel": "Nubes altas", "pluja": "0", "vent": "NO 15", "max": "14", "min": "1" },
+      { "dia": "SA", "icona": "sol", "cel": "Despejado", "pluja": "0", "vent": "N 10", "max": "18", "min": "3" },
+      { "dia": "DO", "icona": "pluja", "cel": "Lluvia débil", "pluja": "75", "vent": "N 10", "max": "8", "min": "−1" },
+      { "dia": "LU", "icona": "sol-nuvol", "cel": "Intervalos", "pluja": "10", "vent": "C", "max": "13", "min": "−3" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Helada por la mañana", "text": "Mínima de −5 °C: cuidado con el hielo en aceras y carreteras a primera hora." },
-    { "etiqueta": "Horario comercial", "text": "Jueves 24 y jueves 31: de 10 a 13 h y de 16 a 19 h. Viernes 25, cerrado. Los días 26 y 27: de 10 a 14 h y de 17 a 20:30 h." },
-    { "etiqueta": "SMI 2027", "text": "Desde el 1 de enero, el salario mínimo será de 1.286 € al mes en 14 pagas (42,87 € al día), según el RD 1013/2026." }
+    { "etiqueta": "Comercio", "text": "Hoy, comercios de 10 a 13 h y de 16 a 19 h. Mañana, día de Navidad, cerrado." },
+    { "etiqueta": "Licitación urgente", "text": "Las obras del nuevo casal de jóvenes (78.841 €) admiten ofertas hasta hoy, 24/12." },
+    { "etiqueta": "Tren R3", "text": "Servicio alternativo por carretera entre Puigcerdà y Ripoll tras el incidente del martes. Consulte el estado de la línea antes de viajar." },
+    { "etiqueta": "Censo electoral", "text": "Ciudadanos de la UE empadronados: últimos días para inscribirse y votar en las municipales, hasta el 30/12." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "Tiempo de Navidad: sol y hasta 19 grados el sábado", "text": "La AEMET prevé una subida constante de las máximas: 5 grados hoy, 12 el jueves, 14 en Navidad y 19 el sábado. Probabilidad de lluvia del 0 % hasta el sábado.", "font": "AEMET" },
-    { "seccio": "En portada", "titol": "Cierra la licitación del nuevo casal de joves", "text": "Las obras del casal de la plaza Regne de Mallorca (78.841 €) admiten ofertas hasta mañana, 24/12.", "font": "Gobierto" },
-    { "seccio": "En portada", "titol": "El aeródromo, a votación hoy", "text": "El Consorci de l'Aeròdrom de la Cerdaña se reúne este miércoles para aprobar unos acuerdos que no prosperaron el 4 de junio. El colectivo Per una Cerdanya Sostenible critica que se haga sin nuevos estatutos.", "font": "Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Censo electoral: últimos días hasta el 30/12", "text": "Los ciudadanos de la UE empadronados tienen los últimos días para inscribirse y votar en las municipales.", "font": "Reclam" },
-    { "seccio": "Cerdaña", "titol": "Estaciones abiertas a ambos lados", "text": "Formiguera y Cambra d'Ase abren este miércoles de 9 a 17 h con forfait reducido según los sectores abiertos. Porté-Puymorens funciona desde el 18 de diciembre.", "font": "Viure als Pirineus · Pirineus Digital" },
-    { "seccio": "Cerdaña", "titol": "Plan local de vivienda: encuesta hasta el 31 de diciembre", "text": "El Ayuntamiento mantiene abierta una encuesta anónima, en línea o en papel, para recoger las necesidades vecinales antes de redactar el Plan Local de Vivienda 2027-2032.", "font": "Ajuntament · Pirineus Digital" },
-    { "seccio": "Cerdaña", "titol": "300.000 € para quitar nieve", "text": "El Govern ha resuelto las ayudas a la limpieza de vías por nieve del invierno pasado. Los entes locales gastaron 895.318 €: la ayuda no cubre ni la mitad.", "font": "Pirineus Digital" }
+    { "seccio": "En portada", "titol": "Jordi Palomino deja el acta de concejal", "text": "Abril comunicó este miércoles que deja su cargo de concejal en el Ayuntamiento de Puigcerdà. No se ha detallado cuándo será efectiva la renuncia ni quién ocupará el escaño.", "font": "Ajuntament · Viure als Pirineus" },
+    { "seccio": "En portada", "titol": "El Tió, hoy en la plaça del Call", "text": "Puigcerdà hace cagar al Tió esta tarde en la plaça del Call, con juegos tradicionales, animación y danza. Cada niño debe llevar su bastón.", "font": "Ajuntament" },
+    { "seccio": "En portada", "titol": "R3: autobuses entre Puigcerdà y Ripoll", "text": "Un tren de la R3 chocó el martes por la tarde con un árbol caído cerca de Ribes de Freser. Los Bombers evacuaron ilesos a los 18 pasajeros y a dos trabajadores.", "font": "Viure als Pirineus" },
+    { "seccio": "En portada", "titol": "Censo electoral hasta el 30/12", "text": "Los ciudadanos de la UE empadronados tienen los últimos días para inscribirse y votar en las municipales del 23 de mayo de 2027.", "font": "Ajuntament" },
+    { "seccio": "Cerdaña", "titol": "Del Tió a la Cabalgata: la Navidad de Puigcerdà", "text": "Programa del 24 de diciembre al 5 de enero: Tió, «quintos» y «quines», concierto «Lux aeterna», villancicos y el Canto de la Sibila.", "font": "Ajuntament" },
+    { "seccio": "Cerdaña", "titol": "50.000 € para La Cuina de l'ADIS", "text": "El Consell Comarcal aporta 50.000 euros al nuevo proyecto de ADIS, que fomentará el empleo inclusivo y servirá comidas saludables contra la soledad de los mayores.", "font": "Viure als Pirineus" },
+    { "seccio": "Cerdaña", "titol": "Ley de alta montaña, al Parlament", "text": "El Govern ha aprobado el proyecto de ley, con un plan de acciones de seis años, una oficina técnica y un consejo general. Tendrá un apartado para la Cerdaña.", "font": "CCC · Pirineus Digital" },
+    { "seccio": "Cerdaña", "titol": "Alp amplía el Parque de Navidad", "text": "El Parque de Navidad de Alp, para niños de 0 a 12 años, pasa a tres días en el pabellón y se mantiene antes de Navidad, lejos de los picos de Fin de Año.", "font": "Pirineus Digital" }
   ],
   "breus": [
-    { "titol": "Fuego en una chimenea en Das", "text": "Cinco dotaciones de Bombers trabajaron el martes en un incendio de chimenea que afectó parte del tejado de una casa. No hubo heridos.", "font": "Viure als Pirineus · Pirineus Digital" },
-    { "titol": "Nuevo robo en Llívia", "text": "Los aseos públicos de la Torre Bernat de So han vuelto a sufrir el robo de grifos y fontanería. El Ayuntamiento lo ha denunciado a los Mossos.", "font": "Viure als Pirineus" },
-    { "titol": "Nace ANDOCCAT", "text": "Andorra, Occitania y Cataluña han firmado la creación de una agrupación europea de cooperación con sede en la Seu d'Urgell: economía, movilidad y montaña.", "font": "Pirineus Digital" },
-    { "titol": "Horario comercial de fiestas", "text": "Los comercios abren el 26 y 27 de 10 a 14 h y de 17 a 20:30 h; el 24 y el 31, de 10 a 13 h y de 16 a 19 h. El 25 cierran.", "font": "Pànxing" }
+    { "titol": "Procesionaria: tratamiento en el Bosquet", "text": "El Ayuntamiento ha tratado los pinos del Bosquet con endoterapia. No toque orugas ni nidos; si un animal tiene contacto, hay que ir al veterinario.", "font": "Ajuntament" },
+    { "titol": "Porta a Porta con horario festivo", "text": "Los jueves 24 y 31 la recogida comarcal se hace por la tarde: en Llívia, Bellver, Ger, Guils y Prats i Sansor hay que sacar la orgánica y el papel antes de las 13 h.", "font": "CCC" }
   ],
   "altra_banda": [
-    { "titol": "Cerdaña francesa y Capcir: pistas abiertas", "text": "Formiguera y Cambra d'Ase abren hoy y completan la oferta de la Cerdaña francesa y el Capcir, para las vacaciones de la zona C hasta el 3 de enero.", "font": "Diari de la neu" }
+    { "titol": "Font-Romeu: mercado navideño hasta Reyes", "text": "En la plaza de los Comtes de Cerdanya, el mercado acoge el Chalet de l'Avent et des Mages, con decorados que cambian del Adviento a la Epifanía.", "font": "iloveski" },
+    { "titol": "Un forfait para seis estaciones", "text": "Les Angles, Font-Romeu, Formiguera, Cambra d'Ase, Portè-Pimorent y La Quillane comparten un forfait de seis días; los dominios están separados y se va por carretera.", "font": "iloveski" }
   ],
   "esports": [
-    { "titol": "Miércoles del esquiador", "text": "Con el FlexiPass de Pirineu365, los miércoles los forfaits están a mitad de precio en las seis estaciones de FGC, La Molina incluida.", "font": "Reclam" },
-    { "titol": "La Copa de Europa, en La Molina", "text": "La estación acogerá la Copa de Europa de eslalon gigante masculino el 1 y 2 de febrero, y el Mundial júnior de esquí de montaña del 3 al 7 de marzo.", "font": "Reclam" },
-    { "titol": "San Silvestre el 31", "text": "La 14.ª carrera cierra el año con 5 km y carreras infantiles; el 10% de las inscripciones va a una entidad social.", "font": "Ajuntament · Pirineus Digital" }
+    { "titol": "La Molina, lista para Navidad", "text": "20 pistas, 23 km y seis remontes para el fin de semana, con tubbing y Campamento de Navidad. La nieve puede resentirse con la subida de temperaturas.", "font": "El Gerió · FGC" },
+    { "titol": "Sant Silvestre del 31", "text": "La 14.ª carrera cierra el año con 5 km y pruebas infantiles; el 10% de las inscripciones va a una entidad social.", "font": "Ajuntament" },
+    { "titol": "Copa de Europa en La Molina", "text": "Eslalon gigante masculino el 1 y 2 de febrero y Mundial júnior de esquí de montaña del 3 al 7 de marzo.", "font": "Reclam" }
   ],
   "agenda_avui": [
-    { "hora": "9–13:30 h", "que": "Casal deportivo «Nadal en moviment» (lleno)", "lloc": "Poliesportiu · hasta el jueves", "tipus": "DEPORTE" }
+    { "hora": "17:00", "que": "Hacemos cagar al Tió: juegos, danza y coca", "lloc": "Plaça del Call · traed el bastón", "tipus": "NAVIDAD" }
   ],
   "agenda_propers": [
-    { "hora": "Ju 24 · 17:00 h", "que": "Cagar el Tió: juegos, danza y coca", "lloc": "Plaça del Call · Fefe i Cia y Dansart", "tipus": "NAVIDAD" },
-    { "hora": "Do 27 · 17:00 h", "que": "Quinto de la Penya Barcelonista", "lloc": "Rambla Josep Maria Martí, 12", "tipus": "TRADICIÓN" },
-    { "hora": "Do 27 · 17:30 h", "que": "Quinto del Poliesportiu · 15 €", "lloc": "Local social del club", "tipus": "TRADICIÓN" },
-    { "hora": "Lu 28 · 18:00 h", "que": "Concierto «Lux aeterna» · Cor Scherzo y órgano", "lloc": "Iglesia de Sant Domènec", "tipus": "MÚSICA" },
-    { "hora": "Mi 30 · 12:00 h", "que": "Presentación de los actos de los 850 años de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "HISTORIA" },
-    { "hora": "Mi 30 · 21:30 h", "que": "Poesía y música de invierno: Canto de la Sibila", "lloc": "Museu Cerdà · Grup de Recerca", "tipus": "CULTURA" },
-    { "hora": "Ju 31 · todo el día", "que": "14.ª Sant Silvestre de Puigcerdà (5 km, infantil y mini)", "lloc": "Puigcerdà", "tipus": "DEPORTE" },
-    { "hora": "Ju 31 · medianoche", "que": "Campanadas de Fin de Año", "lloc": "Plaça Major de Vilallobent", "tipus": "FIESTA" },
-    { "hora": "Vi 1 · 21:00 h", "que": "Concierto de Año Nuevo · Simfònica del Vallès", "lloc": "Teatre Municipal del Casino Ceretà", "tipus": "MÚSICA" }
+    { "hora": "Dom 27 · 17:00", "que": "«Quinto» de la Penya Barcelonista", "lloc": "Rambla Josep Maria Martí, 12", "tipus": "TRADICIÓN" },
+    { "hora": "Dom 27 · 17:30", "que": "«Quinto» del Poliesportiu · 15 €", "lloc": "Local social del club", "tipus": "TRADICIÓN" },
+    { "hora": "Lun 28 · 18:00", "que": "Concierto «Lux aeterna» · coro femenino y órgano", "lloc": "Iglesia de Sant Domènec", "tipus": "MÚSICA" },
+    { "hora": "Mar 29 · 18:00", "que": "Villancicos en la calle · Coral Capella de Santa Maria", "lloc": "Centro de la villa", "tipus": "NAVIDAD" },
+    { "hora": "Mié 30 · 12:00", "que": "Presentación de los actos de los 850 años de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "HISTORIA" },
+    { "hora": "Mié 30 · 17:30", "que": "Los pajes Fumera y la Xum", "lloc": "Parque de l'Estació", "tipus": "NAVIDAD" },
+    { "hora": "Mié 30 · 21:30", "que": "Poesía y música de invierno: Canto de la Sibila", "lloc": "Museu Cerdà", "tipus": "CULTURA" },
+    { "hora": "Jue 31 · todo el día", "que": "14.ª Sant Silvestre de Puigcerdà (5 km, infantil y mini)", "lloc": "Puigcerdà", "tipus": "DEPORTE" },
+    { "hora": "Vie 1 · 21:00", "que": "Concierto de Año Nuevo · Simfònica del Vallès", "lloc": "Teatro Municipal del Casino Ceretà", "tipus": "MÚSICA" }
   ],
   "neu": [
-    { "lloc": "Carlit · Puigmal", "text": "El Carlit es la cumbre con más nieve prevista: 3 cm el domingo 27, 2 cm en 72 horas y 5 cm en siete días. Puigmal: 1 / 2 cm. — Mountain-Forecast" },
-    { "lloc": "Viento e isoterma", "text": "Rachas de hasta 55 km/h en el Carlit y el Puigmal. Isoterma de cero grados hoy entre 1.050 y 2.750 m; en Navidad subirá hasta 3.250–3.700 m. — Mountain-Forecast" },
-    { "lloc": "Sin nieve", "text": "No hay nieve prevista en siete días en La Molina ni en el Niu de l'Àliga. — Mountain-Forecast" }
+    { "lloc": "Carlit · Puigmal", "text": "El Carlit es la cima con más nieve: 9 cm el miércoles 30 y 11 cm en siete días. Puigmal: 5 cm en siete días. — Mountain-Forecast" },
+    { "lloc": "Viento e isoterma", "text": "Rachas de hasta 55 km/h en el Carlit y el Puigmal. Isoterma de cero grados hoy entre 2.550 y 3.200 m. — Mountain-Forecast" },
+    { "lloc": "Ranking 72 h / 7 días", "text": "Carlit 0 / 11 cm · Puigmal 0 / 5 cm · Niu de l'Àliga 0 / 3 cm · La Molina 0 / 1 cm. La nieve llegará la semana que viene. — Mountain-Forecast" }
   ],
   "efemeride": {
-    "any": "1938",
-    "text": "El ejército franquista inicia la ofensiva de Cataluña, la última gran ofensiva de la Guerra Civil. En siete semanas ocupará todo el país hasta la frontera, y cientos de miles de personas cruzarán a Francia, también por los pasos de la Cerdaña."
+    "any": "1905",
+    "text": "El cardenal Salvador Casañas, obispo de Barcelona, sale con vida de un atentado en la catedral de Barcelona."
   },
   "licitacions": [
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Obras de adecuación del nuevo casal de joves en la plaza Regne de Mallorca", "pressupost": "78.841,31 €", "tancament": "24/12" },
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Servicio de cáterin del comedor de la guardería municipal Els Bretons", "pressupost": "57.024,00 €", "tancament": "30/12" }
+    { "organ": "Ajuntament de Puigcerdà", "titol": "Obras de adecuación del nuevo casal de jóvenes en la plaça Regne de Mallorca", "pressupost": "78.841,31 €", "tancament": "24/12" },
+    { "organ": "Ajuntament de Puigcerdà", "titol": "Servicio de catering del comedor de la guardería municipal Els Bretons", "pressupost": "57.024,00 €", "tancament": "30/12" }
   ]
 };
