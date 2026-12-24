@@ -363,7 +363,7 @@ if ("serviceWorker" in navigator) {
   var langs = slides.map(function (s) { return s.lang; });
   // bandeau du bas : nom complet de la langue en cours, et « Édition … dans » dans la langue de chaque autre édition
   var NOM = { CAT: "Català", FRA: "Français", CAS: "Castellano" };
-  var EDI = { CAT: "Edició en català d'aquí a", FRA: "Édition française dans", CAS: "Edición en castellano dentro de" };
+  var EDI = { CAT: "Català d'aquí a", FRA: "Français dans", CAS: "Castellano en" };
   // bandeau défilant du haut : date + message, uniquement dans la langue des diapositives en cours
   var MSG = { CAT: "Segueix Visca Puigcerdà a Instagram @viscapuigcerda i WhatsApp",
               FRA: "Suivez Visca Puigcerdà sur Instagram @viscapuigcerda et WhatsApp",
@@ -386,12 +386,22 @@ if ("serviceWorker" in navigator) {
     document.getElementById("next").innerHTML = ORDRE.filter(function (c) { return c !== code && langs.indexOf(c) >= 0; }).map(function (c) {
       return '<span class="nx" data-l="' + c + '">' + FLAG[c] + EDI[c] + '<span class="cd"></span></span>'; }).join("");
     setTicker(code);
-    if (window.fitFlags) window.fitFlags();
     var st = "";
     if (D && D.data_iso && D.data_iso !== todayIso()) { var p = D.data_iso.split("-"); st = t.edicio + " " + Number(p[2]) + " " + t.mes[Number(p[1]) - 1]; }
     document.getElementById("stale").textContent = st;
+    fitPeu(); if (window.fitFlags) window.fitFlags();
+  }
+  // bandeau du bas : réduit le texte jusqu'à ce que tout tienne dans la largeur de l'écran
+  function fitPeu() {
+    var b = document.getElementById("bottom"), n = document.getElementById("next"), l = document.getElementById("lang");
+    n.style.fontSize = ""; l.style.fontSize = "";
+    var a = parseFloat(getComputedStyle(n).fontSize), c = parseFloat(getComputedStyle(l).fontSize), k = 1;
+    var max = b.getBoundingClientRect().right - parseFloat(getComputedStyle(b).paddingRight);
+    while (k > .4 && (n.getBoundingClientRect().right > max + .5 || n.getBoundingClientRect().left < l.getBoundingClientRect().right + 2 * a)) {
+      k -= .04; n.style.fontSize = a * k + "px"; l.style.fontSize = c * k + "px"; }
   }
   setLang(slides[0].lang);
+  window.addEventListener("resize", fitPeu); if (document.fonts) document.fonts.ready.then(fitPeu);
 
   // compte enrere fins a la propera diapositiva de cada altra llengua
   var i = -1, slideStart = Date.now();
