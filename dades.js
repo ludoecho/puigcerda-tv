@@ -1,84 +1,83 @@
 window.VISCA_TV = {
-  "data_iso": "2026-12-24", "numero": "49", "data_text": "Dijous, 24 de desembre de 2026",
-  "sol": { "surt": "8.19", "pon": "17.23" },
+  "data_iso": "2026-12-25", "numero": "50", "data_text": "Divendres, 25 de desembre de 2026",
+  "sol": { "surt": "8.20", "pon": "17.24" },
   "portada": {
-    "avantitol": "Ajuntament",
-    "titol": "Jordi Palomino deixa l'acta de regidor i la política",
-    "subtitol": "El tinent d'alcalde comunica la renúncia per motius personals i professionals, a cinc mesos de les municipals de 2027.",
-    "font": "Ajuntament · Viure als Pirineus"
+    "avantitol": "Aeròdrom",
+    "titol": "L'aeròdrom passa a Aeroports de Catalunya per 13 anys",
+    "subtitol": "El Consorci aprova una concessió amb fins a 3,1 M€ d'inversió i un heliport per a emergències obert les 24 hores.",
+    "font": "Viure als Pirineus · Pirineus Digital"
   },
   "xifres": [
-    { "n": "12°", "t": "màxima prevista avui a Puigcerdà" },
-    { "n": "24/12", "t": "darrer dia per licitar el nou casal de joves" },
-    { "n": "9 cm", "t": "neu prevista al Carlit dimecres" },
-    { "n": "23 km", "t": "de pistes obertes a La Molina per Nadal" }
+    { "n": "14°", "t": "màxima prevista avui a Puigcerdà" },
+    { "n": "16 cm", "t": "de neu prevista al Carlit dijous 31" },
+    { "n": "58 km", "t": "anunciats al domini Alp 2500 per Nadal" },
+    { "n": "3,1 M€", "t": "d'inversió prevista a l'aeròdrom de la Cerdanya" }
   ],
   "temps": {
-    "max": "12", "min": "−1", "icona": "sol-nuvol", "pluja": "0", "vent": "NE 10 km/h",
-    "text": "Intervals de núvols i núvols alts al vespre. Gelada feble a primera hora i vent fluix de nord-est a la tarda. Sense pluja fins diumenge.",
+    "max": "14", "min": "1", "icona": "sol-nuvol", "pluja": "0", "vent": "NO 15 km/h",
+    "text": "Núvols alts i ambient suau per Nadal. Dissabte, cel serè i fins a 18°. Diumenge, pluja i fred, amb neu a partir de 1.500 m.",
     "dies": [
-      { "dia": "DV", "icona": "nuvol", "cel": "Núvols alts", "pluja": "0", "vent": "NO 15", "max": "14", "min": "1" },
       { "dia": "DS", "icona": "sol", "cel": "Serè", "pluja": "0", "vent": "N 10", "max": "18", "min": "3" },
-      { "dia": "DG", "icona": "pluja", "cel": "Pluja feble", "pluja": "75", "vent": "N 10", "max": "8", "min": "−1" },
-      { "dia": "DL", "icona": "sol-nuvol", "cel": "Intervals", "pluja": "10", "vent": "C", "max": "13", "min": "−3" }
+      { "dia": "DG", "icona": "pluja", "cel": "Pluja feble", "pluja": "75", "vent": "N 10", "max": "8", "min": "-1" },
+      { "dia": "DL", "icona": "sol-nuvol", "cel": "Intervals", "pluja": "10", "vent": "Calma", "max": "13", "min": "-3" },
+      { "dia": "DT", "icona": "sol", "cel": "Serè", "pluja": "5", "vent": "Calma", "max": "15", "min": "3" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Comerç", "text": "Avui, comerços de 10 a 13 h i de 16 a 19 h. Demà, dia de Nadal, tancat." },
-    { "etiqueta": "Licitació urgent", "text": "Les obres del nou casal de joves (78.841 €) admeten ofertes fins avui, 24/12." },
-    { "etiqueta": "Tren R3", "text": "Servei alternatiu per carretera entre Puigcerdà i Ripoll. Consulteu l'estat de la línia abans de viatjar." },
-    { "etiqueta": "Cens electoral", "text": "Ciutadans de la UE empadronats: últims dies per inscriure's per votar a les municipals, fins al 30/12." }
+    { "etiqueta": "Nadal i Sant Esteve festius", "text": "Avui i demà són festius a Catalunya. El pont de Nadal a Reis s'allarga fins al 10 de gener." },
+    { "etiqueta": "Diumenge plujós", "text": "75% de probabilitat de pluja diumenge, amb cota de neu a 1.500 m." },
+    { "etiqueta": "Verifactu fins al 2028", "text": "L'AEAT fixa el 6 d'octubre de 2028 com a nou límit per adaptar els programes de facturació." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "Jordi Palomino deixa l'acta de regidor", "text": "Abril ha comunicat aquest dimecres que deixa el seu càrrec de regidor. L'Ajuntament no ha precisat quan serà efectiva la renúncia ni qui ocuparà l'escó.", "font": "Ajuntament · Viure als Pirineus" },
-    { "seccio": "En portada", "titol": "El Tió, avui a la plaça del Call", "text": "Puigcerdà fa cagar el Tió aquesta tarda a la plaça del Call, amb jocs tradicionals, animació i dansa. Cada infant ha de portar el seu bastó.", "font": "Ajuntament" },
-    { "seccio": "En portada", "titol": "R3: autobusos entre Puigcerdà i Ripoll", "text": "Un tren de l'R3 va topar dimarts al vespre amb un arbre caigut prop de Ribes de Freser. Els Bombers van evacuar il·lesos els 18 passatgers i dos treballadors.", "font": "Viure als Pirineus" },
-    { "seccio": "En portada", "titol": "Cens electoral: fins al 30/12", "text": "Els ciutadans de la UE empadronats tenen els darrers dies per inscriure's per votar a les municipals del 23 de maig de 2027.", "font": "Ajuntament" },
-    { "seccio": "Cerdanya", "titol": "Tió a la Cavalcada: el Nadal de Puigcerdà", "text": "Programa del 24 de desembre al 5 de gener: Tió, quintos i quines, concert «Lux aeterna», nadales al carrer i el Cant de la Sibil·la.", "font": "Ajuntament" },
-    { "seccio": "Cerdanya", "titol": "50.000 € per a La Cuina de l'ADIS", "text": "El Consell Comarcal aporta 50.000 euros al nou projecte que fomentarà el treball inclusiu i servirà àpats saludables contra la solitud de la gent gran.", "font": "Viure als Pirineus" },
-    { "seccio": "Cerdanya", "titol": "Llei d'alta muntanya, al Parlament", "text": "El Govern ha aprovat el projecte de llei, amb un pla d'actuacions de sis anys, una oficina tècnica i un consell general. Inclourà un apartat per a la Cerdanya.", "font": "CCC · Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Alp amplia el Parc de Nadal", "text": "El Parc de Nadal d'Alp, per a infants de 0 a 12 anys, passa a tres dies al pavelló, abans de Nadal, lluny dels pics de visitants de Cap d'Any.", "font": "Pirineus Digital" }
+    { "seccio": "En portada", "titol": "Verifactu s'ajorna fins al 2028", "text": "L'Agència Tributària fixa el 6 d'octubre de 2028 com a nou límit per adaptar els programes de facturació (RDL 43/2026).", "font": "AEAT" },
+    { "seccio": "En portada", "titol": "El Consorci modificarà els estatuts el 2027", "text": "Al primer trimestre del 2027, el Consorci dependrà del Consell Comarcal, que n'assumirà la presidència. També hi haurà obres: depuradora i retirada de l'amiant.", "font": "Viure als Pirineus" },
+    { "seccio": "En portada", "titol": "El Manifest critica el diàleg amb la comarca", "text": "Els impulsors van qualificar el diàleg de «minso i inútil» i anuncien suport a accions legals.", "font": "Pirineus Digital" },
+    { "seccio": "En portada", "titol": "«La Cerdanya creix, però la indústria queda enrere»", "text": "Joan Manuel Casanovas, president d'Empresariat Cerdanya, cita la diversificació, la desestacionalització i el talent com a reptes.", "font": "Empresariat Cerdanya" },
+    { "seccio": "Cerdanya", "titol": "Alp 2500 anuncia 58 km per al cap de setmana de Nadal", "text": "La Molina i Masella obren el domini connectat, amb un gruix de 20 a 50 cm de neu. El Diari de la Neu en compta 49 km.", "font": "Alp 2500 · Diari de la Neu" },
+    { "seccio": "Cerdanya", "titol": "La Molina licita dues cuines mòbils", "text": "FGC licita per 580.000 € dues cuines mòbils per a La Molina i Boí Taüll.", "font": "Lugares de Nieve" },
+    { "seccio": "Cerdanya", "titol": "Esquí nocturn a Masella", "text": "Dimarts 29 de desembre i dissabte 2 de gener, amb el telecadira TGV com a remuntador principal.", "font": "Lugares de Nieve" },
+    { "seccio": "Cerdanya", "titol": "Gimcana de la Llufa a La Molina", "text": "La Molina organitza dilluns 28 de desembre una gimcana per a famílies a les pistes.", "font": "Lugares de Nieve" }
   ],
   "breus": [
-    { "titol": "Processionària: tractament al Bosquet", "text": "L'Ajuntament ha tractat els pins del Bosquet amb endoteràpia. No toqueu erugues ni nius; si un animal hi té contacte, cal anar al veterinari.", "font": "Ajuntament" },
-    { "titol": "Porta a Porta amb horari de festes", "text": "Els dijous 24 i 31 la recollida comarcal es fa a la tarda: a Llívia, Bellver, Ger, Guils i Prats i Sansor cal treure l'orgànica i el paper abans de les 13 h.", "font": "CCC" }
+    { "titol": "Una felicitació de Nadal amb poemes", "text": "L'Ajuntament ha publicat una felicitació digital interactiva amb el missatge de l'alcalde i els dos poemes guanyadors.", "font": "Ajuntament" },
+    { "titol": "El Pare Noel, avui a les pistes", "text": "La Molina i Masella reben avui el Pare Noel. El 5 de gener, els Reis baixaran amb torxes per la Pista Llarga de La Molina.", "font": "Lugares de Nieve" },
+    { "titol": "Demà, Sant Esteve", "text": "El 26 de desembre també és festiu a Catalunya. Dilluns es reprèn l'activitat ordinària dins del pont de Nadal a Reis.", "font": "Planning Puigcerdà 2026-2027" }
   ],
   "altra_banda": [
-    { "titol": "Font-Romeu: mercat de Nadal fins a Reis", "text": "A la plaça dels Comtes de Cerdanya, el mercat acull el Chalet de l'Avent et des Mages, amb decorats que canvien de l'Advent fins a l'Epifania.", "font": "iloveski" },
-    { "titol": "Un forfet per a sis estacions", "text": "Les Angles, Font-Romeu, Formiguera, Cambra d'Ase, Portè-Pimorent i La Quillane comparteixen un forfet de sis dies; els dominis són separats i s'hi va per carretera.", "font": "iloveski" }
+    { "titol": "Font-Romeu i Les Angles, més de mig domini obert", "text": "Per als tres dies de Nadal, Font-Romeu obre 26 de 41 pistes i Les Angles, 28 de 45. Dades provisionals.", "font": "Diari de la Neu" },
+    { "titol": "Capcir i Carlit també esquien", "text": "Formiguera obre 14 de 20 pistes, Portè-Pimorent 13 de 32 i Cambra d'Ase 6 de 24.", "font": "Diari de la Neu" }
   ],
   "esports": [
-    { "titol": "La Molina, a punt per Nadal", "text": "20 pistes, 23 km i sis remuntadors per al cap de setmana, amb tubbing i Campament de Nadal. La neu pot patir amb la pujada de temperatures.", "font": "El Gerió · FGC" },
-    { "titol": "Sant Silvestre del 31", "text": "La 14a cursa tanca l'any amb 5 km i curses infantils; el 10% de les inscripcions va a una entitat social.", "font": "Ajuntament" },
-    { "titol": "Copa d'Europa a La Molina", "text": "Eslàlom gegant masculí l'1 i el 2 de febrer, i Mundial júnior d'esquí de muntanya del 3 al 7 de març.", "font": "Reclam" }
+    { "titol": "76è Descens Infantil a La Molina", "text": "La clàssica cursa dels més petits es disputa l'1 de gener, dins del programa de festes de l'estació.", "font": "Lugares de Nieve" },
+    { "titol": "14a Sant Silvestre de Puigcerdà", "text": "Dijous 31 de desembre: 5 km, infantil i mini.", "font": "Agenda" }
   ],
   "agenda_avui": [
-    { "hora": "17.00", "que": "Fem cagar el Tió: jocs, dansa i coca", "lloc": "Plaça del Call · porteu el bastó", "tipus": "NADAL" }
+    { "hora": "Tot el dia", "que": "El Pare Noel visita les pistes de La Molina i Masella", "lloc": "La Molina i Masella", "tipus": "Nadal" }
   ],
   "agenda_propers": [
-    { "hora": "Dg 27 · 17.00", "que": "Quinto de la Penya Barcelonista", "lloc": "Rambla Josep Maria Martí, 12", "tipus": "TRADICIÓ" },
-    { "hora": "Dg 27 · 17.30", "que": "Quinto del Poliesportiu · 15 €", "lloc": "Local social del club", "tipus": "TRADICIÓ" },
-    { "hora": "Dl 28 · 18.00", "que": "Concert «Lux aeterna» · cor femení i orgue", "lloc": "Església de Sant Domènec", "tipus": "MÚSICA" },
-    { "hora": "Dt 29 · 18.00", "que": "Nadales al carrer · Coral Capella de Santa Maria", "lloc": "Centre de la vila", "tipus": "NADAL" },
-    { "hora": "Dc 30 · 12.00", "que": "Presentació dels actes dels 850 anys de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "HISTÒRIA" },
-    { "hora": "Dc 30 · 17.30", "que": "Els patges Fumera i la Xum", "lloc": "Parc de l'Estació", "tipus": "NADAL" },
-    { "hora": "Dc 30 · 21.30", "que": "Poesia i música d'hivern: Cant de la Sibil·la", "lloc": "Museu Cerdà", "tipus": "CULTURA" },
-    { "hora": "Dj 31 · tot el dia", "que": "14a Sant Silvestre de Puigcerdà (5 km, infantil i mini)", "lloc": "Puigcerdà", "tipus": "ESPORT" },
-    { "hora": "Dv 1 · 21.00", "que": "Concert de Cap d'Any · Simfònica del Vallès", "lloc": "Teatre Municipal del Casino Ceretà", "tipus": "MÚSICA" }
+    { "hora": "Dg 27 · 17.00", "que": "Quinto de la Penya Barcelonista", "lloc": "Penya Barcelonista", "tipus": "Tradició" },
+    { "hora": "Dg 27 · 17.30", "que": "Quinto del Poliesportiu", "lloc": "Local social del club · 15 €", "tipus": "Tradició" },
+    { "hora": "Dl 28 · 18.00", "que": "Concert «Lux aeterna» · cor femení i orgue", "lloc": "Església de Sant Domènec", "tipus": "Música" },
+    { "hora": "Dl 28", "que": "Gimcana de la Llufa per a famílies", "lloc": "Pistes de La Molina", "tipus": "Família" },
+    { "hora": "Dm 29 · 18.00", "que": "Nadales al carrer · Coral Capella de Santa Maria", "lloc": "Centre de la vila", "tipus": "Nadal" },
+    { "hora": "Dc 30 · 12.00", "que": "Presentació dels actes dels 850 anys de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "Història" },
+    { "hora": "Dc 30 · 17.30", "que": "Els patges Fumera i la Xum", "lloc": "Parc de l'Estació", "tipus": "Nadal" },
+    { "hora": "Dc 30 · 21.30", "que": "Poesia i música d'hivern: Cant de la Sibil·la", "lloc": "Museu Cerdà", "tipus": "Cultura" },
+    { "hora": "Dj 31 · tot el dia", "que": "14a Sant Silvestre de Puigcerdà", "lloc": "5 km, infantil i mini", "tipus": "Esport" },
+    { "hora": "Dj 31 · mitjanit", "que": "Campanades de Cap d'Any", "lloc": "Plaça Major de Vilallobent", "tipus": "Festa" }
   ],
   "neu": [
-    { "lloc": "Carlit · Puigmal", "text": "Carlit: 9 cm dimecres 30 i 11 cm en 7 dies. Puigmal: 5 cm en 7 dies. Sense neu prevista en 72 hores. — Mountain-Forecast" },
-    { "lloc": "Vent i isoterma", "text": "Ratxes de fins a 55 km/h al Carlit i al Puigmal. Isoterma de zero graus avui entre 2.550 i 3.200 m. — Mountain-Forecast" },
-    { "lloc": "Ranking 72 h / 7 dies", "text": "Carlit 0 / 11 cm · Puigmal 0 / 5 cm · Niu de l'Àliga 0 / 3 cm · La Molina 0 / 1 cm. La neu arribarà la setmana vinent. — Mountain-Forecast" }
+    { "lloc": "Alp 2500", "text": "58 km anunciats per Nadal, amb 20 a 50 cm de neu a La Molina i Masella. El Diari de la Neu en compta 49." },
+    { "lloc": "Carlit", "text": "És el cim amb més neu prevista: 16 cm dijous 31 i 26 cm en set dies." },
+    { "lloc": "Cota de neu", "text": "Diumenge arriben la pluja i el fred, amb cota de neu a 1.500 m. Isoterma zero fins a 1.000 m al Carlit." }
   ],
   "efemeride": {
-    "any": "1905",
-    "text": "El cardenal Salvador Casañas, bisbe de Barcelona, surt amb vida d'un atemptat a la catedral de Barcelona."
+    "any": "1933",
+    "text": "Mor a Barcelona Francesc Macià, president de la Generalitat restablerta, en ple exercici del càrrec."
   },
   "licitacions": [
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Obres d'adequació del nou casal de joves a la plaça Regne de Mallorca", "pressupost": "78.841,31 €", "tancament": "24/12" },
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Servei de càtering del menjador de l'escola bressol municipal Els Bretons", "pressupost": "57.024,00 €", "tancament": "30/12" }
+    { "organ": "Ajuntament de Puigcerdà", "titol": "Servei de càtering del menjador de l'escola bressol municipal Els Bretons", "pressupost": "57.024 €", "tancament": "30/12" }
   ]
 };
-window.VISCA_NEU = {"generat": "2026-12-24T05:30:04+01:00", "estat": "ok", "font": "Mountain-Forecast", "llocs": [{"nom": "Carlit", "h24": 0, "h72": 0, "d7": 11, "max": {"date": "2026-12-30", "snow_cm": 9.0, "day_ca": "dimecres", "day_fr": "mercredi", "day_es": "miércoles"}, "ca": "Carlit: 9 cm dimecres · 11 cm en 7 dies", "fr": "Carlit : 9 cm mercredi · 11 cm sur 7 jours", "es": "Carlit: 9 cm el miércoles · 11 cm en 7 días"}, {"nom": "Puigmal", "h24": 0, "h72": 0, "d7": 5, "max": {"date": "2026-12-30", "snow_cm": 5.0, "day_ca": "dimecres", "day_fr": "mercredi", "day_es": "miércoles"}, "ca": "Puigmal: 5 cm dimecres · 5 cm en 7 dies", "fr": "Puigmal : 5 cm mercredi · 5 cm sur 7 jours", "es": "Puigmal: 5 cm el miércoles · 5 cm en 7 días"}, {"nom": "Niu de l'Àliga", "h24": 0, "h72": 0, "d7": 3, "max": {"date": "2026-12-30", "snow_cm": 3.0, "day_ca": "dimecres", "day_fr": "mercredi", "day_es": "miércoles"}, "ca": "Niu de l'Àliga: 3 cm dimecres · 3 cm en 7 dies", "fr": "Niu de l'Àliga : 3 cm mercredi · 3 cm sur 7 jours", "es": "Niu de l'Àliga: 3 cm el miércoles · 3 cm en 7 días"}, {"nom": "La Molina", "h24": 0, "h72": 0, "d7": 1, "max": {"date": "2026-12-30", "snow_cm": 1.0, "day_ca": "dimecres", "day_fr": "mercredi", "day_es": "miércoles"}, "ca": "La Molina: 1 cm dimecres · 1 cm en 7 dies", "fr": "La Molina : 1 cm mercredi · 1 cm sur 7 jours", "es": "La Molina: 1 cm el miércoles · 1 cm en 7 días"}]};
+window.VISCA_NEU = {"generat": "2026-12-25T05:30:05+01:00", "estat": "ok", "font": "Mountain-Forecast", "llocs": [{"nom": "Carlit", "h24": 0, "h72": 2, "d7": 26, "max": {"date": "2026-12-31", "snow_cm": 16.0, "day_ca": "dijous", "day_fr": "jeudi", "day_es": "jueves"}, "ca": "Carlit: 16 cm dijous · 26 cm en 7 dies", "fr": "Carlit : 16 cm jeudi · 26 cm sur 7 jours", "es": "Carlit: 16 cm el jueves · 26 cm en 7 días"}, {"nom": "Puigmal", "h24": 0, "h72": 1, "d7": 15, "max": {"date": "2026-12-30", "snow_cm": 7.0, "day_ca": "dimecres", "day_fr": "mercredi", "day_es": "miércoles"}, "ca": "Puigmal: 7 cm dimecres · 15 cm en 7 dies", "fr": "Puigmal : 7 cm mercredi · 15 cm sur 7 jours", "es": "Puigmal: 7 cm el miércoles · 15 cm en 7 días"}, {"nom": "Niu de l'Àliga", "h24": 0, "h72": 0, "d7": 7, "max": {"date": "2026-12-30", "snow_cm": 4.0, "day_ca": "dimecres", "day_fr": "mercredi", "day_es": "miércoles"}, "ca": "Niu de l'Àliga: 4 cm dimecres · 7 cm en 7 dies", "fr": "Niu de l'Àliga : 4 cm mercredi · 7 cm sur 7 jours", "es": "Niu de l'Àliga: 4 cm el miércoles · 7 cm en 7 días"}, {"nom": "La Molina", "h24": 0, "h72": 0, "d7": 5, "max": {"date": "2026-12-30", "snow_cm": 3.0, "day_ca": "dimecres", "day_fr": "mercredi", "day_es": "miércoles"}, "ca": "La Molina: 3 cm dimecres · 5 cm en 7 dies", "fr": "La Molina : 3 cm mercredi · 5 cm sur 7 jours", "es": "La Molina: 3 cm el miércoles · 5 cm en 7 días"}]};
