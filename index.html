@@ -55,6 +55,10 @@ body { font-family: "Source Serif 4", Georgia, serif; }
 .day .tt { font-family: Oswald, Arial, sans-serif; font-size: 3.4vh; margin-top: 1vh; }
 .day .p { font-size: 2.3vh; color: var(--accent); margin-top: .6vh; }
 
+.slide.msg { align-items: center; text-align: center; padding: 4vh 6vw; }
+.msg .cadre { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; border: .5vh solid var(--accent); padding: 4vh 4vw; overflow: hidden; }
+.msg .txt { font-family: "Old Standard TT", Georgia, serif; font-weight: 700; line-height: 1.15; white-space: pre-line; max-width: 100%; overflow-wrap: break-word; }
+
 .list { margin-top: 1vh; }
 .row { display: grid; grid-template-columns: 22vw 1fr auto; gap: 2vw; align-items: baseline; padding: 1.8vh 0; border-top: .25vh solid var(--rule); }
 .row:first-child { border-top: none; }
@@ -349,12 +353,13 @@ if ("serviceWorker" in navigator) {
     }
   }
 
-  ORDRE.forEach(function (c) { var D = L[c].D; if (D && D.portada && D.portada.titol) build(c); });
+  ORDRE.forEach(function (c) { var D = L[c].D; if (D && D.portada && D.portada.titol) {
+    build(c); slides.push({ lang: c, msg: true, html: '<div class="cadre"><div class="txt"></div></div>' }); } });  // écran message (Telegram #puigcerdatv), sauté s'il n'y en a pas
   if (!slides.length) {
     slides.push({ lang: "CAT", html: '<div class="kicker label">PUIGCERDA.TV</div><div class="title mid">' + L.CAT.buit + '</div><div id="empty" class="lead">' + L.CAT.auto + '</div>' });
   }
 
-  stage.innerHTML = slides.map(function (s) { return '<section class="slide" data-lang="' + s.lang + '">' + s.html + '</section>'; }).join("");
+  stage.innerHTML = slides.map(function (s) { return '<section class="slide' + (s.msg ? " msg" : "") + '" data-lang="' + s.lang + '">' + s.html + '</section>'; }).join("");
   var els = stage.querySelectorAll(".slide");
 
   // capçalera: bandera, data, número i avís si l'edició no és d'avui (segons la llengua de la diapositiva)
@@ -403,14 +408,38 @@ if ("serviceWorker" in navigator) {
   setLang(slides[0].lang);
   window.addEventListener("resize", fitPeu); if (document.fonts) document.fonts.ready.then(fitPeu);
 
+  // Message momentané (message.json, déposé sur le Raspberry par la commande Telegram #puigcerdatv)
+  var DUR_MSG = Number(Q.get("durmsg")) || 15000, message = null;
+  function msgText(c) { return message && Date.now() < message.fi * 1000 && message.textos && message.textos[c] || ""; }
+  function actif(j) { return !slides[j].msg || !!msgText(slides[j].lang); }
+  function duree(j) { return slides[j].msg ? DUR_MSG : DUR; }
+  function fitMsg() { Array.prototype.forEach.call(document.querySelectorAll(".slide.msg"), function (e) {
+    var b = e.querySelector(".cadre"), x = e.querySelector(".txt"), v = 15;
+    x.style.fontSize = v + "vh";
+    while (v > 3 && (b.scrollHeight > b.clientHeight || b.scrollWidth > b.clientWidth || x.scrollWidth > x.clientWidth + 1)) { v -= .5; x.style.fontSize = v + "vh"; } }); }
+  async function lireMessage() {
+    try {
+      var rep = await fetch("message.json?t=" + Date.now(), { cache: "no-store" });
+      if (!rep.ok) return;
+      var m = await rep.json(), nou = m && m.fi && m.textos ? m : null;
+      if (JSON.stringify(nou) !== JSON.stringify(message)) {
+        message = nou;
+        Array.prototype.forEach.call(els, function (e, j) { if (slides[j].msg) e.querySelector(".txt").textContent = msgText(slides[j].lang); });
+        fitMsg();
+      }
+    } catch (error) { /* le message en cours reste, il expire à son heure */ }
+    if (i >= 0 && !actif(i)) next();
+  }
+  if (!/github\.io$/.test(location.hostname)) { lireMessage(); setInterval(lireMessage, 10000); }
+  window.addEventListener("resize", fitMsg); if (document.fonts) document.fonts.ready.then(fitMsg);
+
   // compte enrere fins a la propera diapositiva de cada altra llengua
   var i = -1, slideStart = Date.now();
   function countdown() {
     var n = els.length;
     Array.prototype.forEach.call(document.querySelectorAll("#next .nx"), function (x) {
-      var c = x.getAttribute("data-l"), k = 1;
-      while (k <= n && langs[(i + k) % n] !== c) k++;
-      var ms = Math.max(0, slideStart + DUR - Date.now()) + (k - 1) * DUR;
+      var c = x.getAttribute("data-l"), k = 1, ms = Math.max(0, slideStart + duree(Math.max(i, 0)) - Date.now());
+      for (; k <= n && langs[(i + k) % n] !== c; k++) if (actif((i + k) % n)) ms += duree((i + k) % n);
       var s = Math.ceil(ms / 1000);
       x.querySelector(".cd").textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
     });
@@ -441,17 +470,19 @@ if ("serviceWorker" in navigator) {
 
   // diapositives
   i = (Number(Q.get("debut")) || 0) - 1; var bar = document.getElementById("bar");
+  var minuteur = null;
   function next() {
     if (els.length === 0) return;
     if (i >= 0) els[i].classList.remove("on");
-    i = (i + 1) % els.length;
+    do { i = (i + 1) % els.length; } while (!actif(i));
+    clearTimeout(minuteur); minuteur = setTimeout(next, duree(i));
     slideStart = Date.now();
     els[i].classList.add("on"); setLang(els[i].getAttribute("data-lang")); countdown();
     bar.style.transition = "none"; bar.style.width = "0";
     void bar.offsetWidth;
-    bar.style.transition = "width " + DUR + "ms linear"; bar.style.width = "100%";
+    bar.style.transition = "width " + duree(i) + "ms linear"; bar.style.width = "100%";
   }
-  next(); setInterval(next, DUR);
+  next();
 })();
 </script>
 </body>
