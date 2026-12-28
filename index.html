@@ -106,7 +106,7 @@ body { font-family: "Source Serif 4", Georgia, serif; }
 #lang { color: var(--ink); font-size: 3.4vh; font-weight: 500; letter-spacing: .08em; white-space: nowrap; }
 #next { margin-left: auto; display: flex; gap: 3.5vw; white-space: nowrap; }
 #next .nx { color: var(--muted); }
-#next .cd { color: var(--accent); font-variant-numeric: tabular-nums; margin-left: .6em; display: inline-block; min-width: 2.6em; text-align: right; }
+#next .cd { color: var(--accent); font-variant-numeric: tabular-nums; margin-left: .3em; display: inline-block; min-width: 2.6em; text-align: left; } #next .nm { color: var(--ink); } #next .pr { color: var(--accent); }
 @keyframes defila { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 #empty { font-size: 4vh; color: var(--muted); }
 </style>
@@ -368,7 +368,7 @@ if ("serviceWorker" in navigator) {
   var langs = slides.map(function (s) { return s.lang; });
   // bandeau du bas : nom complet de la langue en cours, et « Édition … dans » dans la langue de chaque autre édition
   var NOM = { CAT: "Català", FRA: "Gaulois", CAS: "Castellano" };
-  var EDI = { CAT: "Català d'aquí a", FRA: "Gaulois dans", CAS: "Castellano en" };
+  var EDI = { CAT: ["Català", "d'aquí a"], FRA: ["Gaulois", "dans"], CAS: ["Castellano", "en"] };
   // bandeau défilant du haut : date + message, uniquement dans la langue des diapositives en cours
   var MSG = { CAT: "Segueix Visca Puigcerdà a Instagram @viscapuigcerda i WhatsApp",
               FRA: "Suivez Visca Puigcerdà sur Instagram @viscapuigcerda et WhatsApp",
@@ -389,7 +389,7 @@ if ("serviceWorker" in navigator) {
     var t = L[code], D = t.D;
     document.getElementById("lang").innerHTML = FLAG[code] + NOM[code];
     document.getElementById("next").innerHTML = ORDRE.filter(function (c) { return c !== code && langs.indexOf(c) >= 0; }).map(function (c) {
-      return '<span class="nx" data-l="' + c + '">' + FLAG[c] + EDI[c] + '<span class="cd"></span></span>'; }).join("");
+      return '<span class="nx" data-l="' + c + '">' + FLAG[c] + '<span class="nm">' + EDI[c][0] + '</span> <span class="pr">' + EDI[c][1] + '</span><span class="cd"></span></span>'; }).join("");
     setTicker(code);
     var st = "";
     if (D && D.data_iso && D.data_iso !== todayIso()) { var p = D.data_iso.split("-"); st = t.edicio + " " + Number(p[2]) + " " + t.mes[Number(p[1]) - 1]; }
