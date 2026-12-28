@@ -102,7 +102,7 @@ body { font-family: "Source Serif 4", Georgia, serif; }
 #ticker .tf { font-style: normal; color: var(--ink); margin-right: .7em; }
 #ticker .tf svg, #lang svg, #next svg { height: .82em; width: auto; display: inline-block; vertical-align: baseline; margin-right: .35em; }  /* hauteur = capitales d'Oswald, posé sur la ligne de base */
 /* bandeau du bas : langue de la diapositive + autres langues avec compte à rebours */
-#bottom { padding: 0 3.5vw; font-size: 3vh; }
+#bottom { padding: 0 7vw 0 3.5vw; font-size: 3vh; }
 #lang { color: var(--ink); font-size: 3.4vh; font-weight: 500; letter-spacing: .08em; white-space: nowrap; }
 #next { margin-left: auto; display: flex; gap: 3.5vw; white-space: nowrap; }
 #next .nx { color: var(--muted); }
@@ -367,8 +367,8 @@ if ("serviceWorker" in navigator) {
   var curLang = null;
   var langs = slides.map(function (s) { return s.lang; });
   // bandeau du bas : nom complet de la langue en cours, et « Édition … dans » dans la langue de chaque autre édition
-  var NOM = { CAT: "Català", FRA: "Français", CAS: "Castellano" };
-  var EDI = { CAT: "Català d'aquí a", FRA: "Français dans", CAS: "Castellano en" };
+  var NOM = { CAT: "Català", FRA: "Gaulois", CAS: "Castellano" };
+  var EDI = { CAT: "Català d'aquí a", FRA: "Gaulois dans", CAS: "Castellano en" };
   // bandeau défilant du haut : date + message, uniquement dans la langue des diapositives en cours
   var MSG = { CAT: "Segueix Visca Puigcerdà a Instagram @viscapuigcerda i WhatsApp",
               FRA: "Suivez Visca Puigcerdà sur Instagram @viscapuigcerda et WhatsApp",
