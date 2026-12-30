@@ -1,79 +1,82 @@
 window.VISCA_TV_CAS = {
-  "data_iso": "2026-12-29", "numero": "54", "data_text": "Martes, 29 de diciembre de 2026",
-  "sol": { "surt": "8.21", "pon": "17.26" },
+  "data_iso": "2026-12-30", "numero": "55", "data_text": "Miércoles, 30 de diciembre de 2026",
+  "sol": { "surt": "8.21", "pon": "17.27" },
   "portada": {
-    "avantitol": "Hoy",
-    "titol": "La nieve de Año Nuevo vuelve a crecer en la previsión",
-    "subtitol": "Mountain-Forecast eleva a 45 cm la nieve del Carlit en siete días, 23 cm el domingo, y la AEMET prevé nieve en Puigcerdà jueves y viernes.",
+    "avantitol": "Miércoles",
+    "titol": "La nieve llegará el jueves por la tarde y marcará el Fin de Año",
+    "subtitol": "La AEMET prevé nevada en Puigcerdà desde el mediodía del jueves, y Mountain-Forecast eleva a 62 cm la nieve del Carlit en siete días.",
     "font": "AEMET · Mountain-Forecast"
   },
   "xifres": [
-    { "n": "45 cm", "t": "de nieve prevista en el Carlit en 7 días" },
-    { "n": "100%", "t": "riesgo de nieve el viernes en Puigcerdà" },
-    { "n": "134", "t": "pisos protegidos a concurso en la Pedragosa" },
-    { "n": "3,1 M€", "t": "de inversión en el aeródromo en 13 años" }
+    { "n": "62 cm", "t": "de nieve prevista en el Carlit en siete días" },
+    { "n": "500 m", "t": "cota de nieve prevista el domingo por la AEMET" },
+    { "n": "90%", "t": "probabilidad de precipitación el jueves en Puigcerdà" },
+    { "n": "850", "t": "años de la villa: hoy se presentan los actos" }
   ],
   "temps": {
-    "max": "14", "min": "3", "icona": "sol-nuvol", "pluja": "0", "vent": "Calma",
-    "text": "Sol por la mañana y nubes altas por la tarde, sin viento. Jueves y viernes llega la nieve, cota 1.100-1.200 m. En las cumbres, nevará más de lo previsto ayer.",
+    "max": "13", "min": "5", "icona": "nuvol", "pluja": "0", "vent": "N 5 km/h",
+    "text": "Nubes altas y ratos de sol, sin lluvia. Viento flojo del norte por la tarde y del nordeste al anochecer. El jueves llega la nieve.",
     "dies": [
-      { "dia": "MA", "icona": "sol", "cel": "Despejado", "pluja": "0", "vent": "Calma", "max": "14", "min": "3" },
-      { "dia": "MI", "icona": "nuvol", "cel": "Nubes altas", "pluja": "5", "vent": "NE 5", "max": "13", "min": "4" },
-      { "dia": "JU", "icona": "neu", "cel": "Nevadas", "pluja": "70", "vent": "NO 10", "max": "7", "min": "1" },
-      { "dia": "VI", "icona": "neu", "cel": "Nieve", "pluja": "100", "vent": "SO 10", "max": "7", "min": "1" }
+      { "dia": "MI", "icona": "nuvol", "cel": "Nubes altas", "pluja": "0", "vent": "N 5", "max": "13", "min": "5" },
+      { "dia": "JU", "icona": "neu", "cel": "Nieve por la tarde", "pluja": "90", "vent": "NE 10", "max": "7", "min": "1" },
+      { "dia": "VI", "icona": "neu", "cel": "Nieve/chubascos", "pluja": "80", "vent": "SO 10", "max": "7", "min": "1" },
+      { "dia": "SA", "icona": "pluja", "cel": "Chubascos", "pluja": "100", "vent": "C", "max": "8", "min": "0" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Nieve jueves y viernes", "text": "El jueves 31 la AEMET prevé chubascos de nieve en la villa (70%). El viernes 1 de enero la probabilidad sube al 100%, con cota a 1.100-1.200 m. Cadenas y cuidado en carretera." },
-    { "etiqueta": "Vivienda", "text": "La encuesta del Plan Local de Vivienda 2027-2032 cierra el jueves 31. Es anónima y se responde en línea o en papel en el Ajuntament." },
-    { "etiqueta": "Censo electoral", "text": "Los vecinos de la UE que quieran votar el 23 de mayo deben inscribirse antes del 30/12." }
+    { "etiqueta": "Nieve jueves y viernes", "text": "El jueves 31 la nieve llegará a la villa desde la tarde (90%) y el viernes 1 de enero (80%), con cota a 1.000-1.200 m. Cadenas en el coche y cuidado en las carreteras." },
+    { "etiqueta": "Censo electoral", "text": "Hoy, último día para que los vecinos de la UE pidan la inscripción para votar el 23 de mayo. Los de otros países con convenio tienen hasta el 15 de enero." },
+    { "etiqueta": "Comercio", "text": "El jueves 31, horario de fiestas: de 10:00 a 13:00 h y de 16:00 a 19:00 h." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "La nieve de Año Nuevo vuelve a crecer en la previsión", "text": "Mountain-Forecast eleva a 45 cm la nieve del Carlit en siete días, 23 cm el domingo, y la AEMET prevé nieve en Puigcerdà jueves y viernes.", "font": "AEMET · Mountain-Forecast" },
-    { "seccio": "En portada", "titol": "El aeródromo, en manos de Aeroports de Catalunya", "text": "El Consorcio aprueba una concesión de 13 años, con 3,1 millones de inversión y un helipuerto operativo 24 horas.", "font": "Viure als Pirineus · Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Vivienda: la encuesta cierra el jueves", "text": "Los vecinos de Puigcerdà y sus núcleos tienen hasta el 31 de diciembre para contestar la encuesta del Plan Local de Vivienda 2027-2032.", "font": "Ajuntament · Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Pedragosa: 134 pisos protegidos a concurso", "text": "La Generalitat ha convocado el concurso para construir y gestionar 134 pisos de alquiler protegido. Los promotores tienen hasta el 2 de abril.", "font": "Ajuntament · Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Per una Cerdanya Sostenible critica la falta de diálogo", "text": "La plataforma considera el diálogo con la comarca «escaso e inútil», cuestiona la duración de la cesión y el canon anual, y apoyará las acciones judiciales necesarias.", "font": "Viure als Pirineus · Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Sospir Tecnologies ofrece tecnología desde Arsèguel", "text": "La empresa ofrece a ayuntamientos y empresas del Pirineo asesoramiento, sensores, conexión vía satélite y búsqueda de subvenciones.", "font": "Pirineus Digital" }
+    { "seccio": "En portada", "titol": "La nieve llegará el jueves por la tarde y marcará el Fin de Año", "text": "La AEMET prevé nevada en Puigcerdà desde el mediodía del jueves, y Mountain-Forecast eleva a 62 cm la nieve del Carlit en siete días.", "font": "AEMET · Mountain-Forecast" },
+    { "seccio": "En portada", "titol": "Censo electoral: hoy, último día para los vecinos de la UE", "text": "Los residentes comunitarios empadronados que quieran votar en las municipales del 23 de mayo deben pedir hoy la inscripción.", "font": "Ajuntament" },
+    { "seccio": "En portada", "titol": "Fumera y la Xum, esta tarde en la Estació", "text": "El paje Fumera y la Xum recibirán a los niños hoy a las 17:30 h en el parque de la Estació, dentro del programa navideño y de Reyes del Ajuntament.", "font": "Ajuntament" },
+    { "seccio": "En portada", "titol": "Font-Romeu adelanta los fuegos a las 22:00 h", "text": "La Nochevieja de Font-Romeu, gratuita, tendrá fuegos artificiales de 22:00 a 22:20 h y DJ hasta las 0:30 h en la avenida Emmanuel Brousse.", "font": "Turisme Pirineus Orientals" },
+    { "seccio": "Cerdanya", "titol": "Puigcerdà abre hoy la cuenta atrás de sus 850 años", "text": "A las 12:00 h, en la sala Sebastià Bosom del Arxiu Comarcal, se presentan el calendario y las actividades conmemorativas de la fundación de la villa.", "font": "Ajuntament" },
+    { "seccio": "Cerdanya", "titol": "Bolvir cierra los «Vespres Musicals»", "text": "La quinta edición del ciclo acabará el sábado 2 de enero a las 20:30 h con un concierto de piano a cuatro manos de Natalia Grines y Evgeny Brakham.", "font": "Pirineus Digital" },
+    { "seccio": "Cerdanya", "titol": "Mercado de Navidad en Bellver", "text": "Una veintena de artesanos participaron el lunes 28 en el Mercado de Navidad de Bellver, con villancicos y música en directo.", "font": "Pirineus Digital" }
   ],
   "breus": [
-    { "titol": "Kit puerta a puerta, hoy y mañana", "text": "La Oficina de Vivienda del Consell Comarcal (plaza del Rec, 5) entrega el kit y el llavero hoy y mañana, de 9 a 14 h.", "font": "Reclam" },
-    { "titol": "Ojo a las chimeneas", "text": "El incendio de una chimenea quemó parte del tejado de una casa de Tartera (Das) el 22 de diciembre, sin heridos. Cinco dotaciones de Bombers trabajaron de madrugada.", "font": "Viure als Pirineus · Pirineus Digital" },
-    { "titol": "Último pleno municipal", "text": "El pleno extraordinario del 27 de noviembre cedió las parcelas 10 y 11 de la Pedragosa a la Agència de l'Habitatge para unos 130 pisos de alquiler protegido.", "font": "Ajuntament" }
+    { "titol": "Puerta a puerta: cambios en Fin de Año", "text": "En algunos municipios de la comarca la recogida del 31 pasa a la tarde: la orgánica y el papel deben sacarse antes de las 13:00 h, según el Consell Comarcal.", "font": "CCC" },
+    { "titol": "Coche volcado en la N-260 en Bolvir", "text": "Un vehículo con tres ocupantes volcó el lunes a primera hora en Bolvir y cortó la N-260 durante una hora. Los ocupantes salieron por su propio pie.", "font": "Pirineus Digital" }
   ],
   "altra_banda": [
-    { "titol": "Font-Romeu recibe 2027 al aire libre", "text": "El jueves 31, de 19:00 a 0:30 h, concierto y fuegos en la avenida Emmanuel Brousse. Entrada gratuita.", "font": "Turisme Pirineus Orientals" },
-    { "titol": "Nochevieja electrónica en Les Angles", "text": "La sala Angléo acoge el jueves 31 la «Soirée Electro New Year», organizada por la estación. Entrada: 15 €.", "font": "JDS" },
-    { "titol": "Estaciones alpinas abiertas al otro lado", "text": "Todas han abierto, con 30 cm de nieve en Les Angles y 80 cm en Font-Romeu Pyrénées 2000.", "font": "RàdioSeu" }
+    { "titol": "Font-Romeu recibe 2027 en la explanada", "text": "El jueves, aperitivo a las 19:00 h, DJ Omega, fuegos de 22:00 a 22:20 h y Laura Laffon hasta las 0:30 h. Entrada gratuita.", "font": "Turisme Pirineus Orientals" },
+    { "titol": "La Molina y Masella sumaban 58 km para las fiestas", "text": "Las dos estaciones tenían pistas abiertas por Navidad, y la nevada del jueves debe reforzar el dominio.", "font": "Segre" },
+    { "titol": "Mercado de invierno en Font-Romeu", "text": "Los chalés del mercado de invierno seguirán abiertos toda la Nochevieja; el mercado continúa hasta el 6 de marzo.", "font": "Mairie de Font-Romeu" }
   ],
   "esports": [
-    { "titol": "Sant Silvestre: jueves a las 10 h", "text": "La 14.ª carrera sale de la plaza de Santa Maria y llega al Polideportivo. Las inscripciones se cerraron el 26 de diciembre.", "font": "Ajuntament" },
-    { "titol": "Nórdico a tope", "text": "Aransa funcionaba al 100%, Lles ofrecía 17 km marcados y Guils-Fontanera 20 km abiertos, según el balance del 23 de diciembre.", "font": "RàdioSeu" }
+    { "titol": "Sant Silvestre: mañana a las 10:00 h", "text": "La 14ª carrera sale de la plaza de Santa Maria y llega al Poliesportiu. Inscripciones cerradas desde el 26 de diciembre.", "font": "Ajuntament" },
+    { "titol": "«Nadal en moviment» acaba hoy", "text": "El campus deportivo gratuito, que llenó las 60 plazas, cierra hoy en Bolvir la segunda tanda, tras la de Puigcerdà.", "font": "Pirineus Digital" }
   ],
-  "agenda_avui": [],
+  "agenda_avui": [
+    { "hora": "12:00", "que": "Presentación de los actos de los 850 años de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "Historia" },
+    { "hora": "17:30", "que": "El paje Fumera y la Xum", "lloc": "Parque de l'Estació", "tipus": "Navidad" },
+    { "hora": "21:30", "que": "Poesía y música de invierno: Cant de la Sibil·la", "lloc": "Museu Cerdà", "tipus": "Cultura" },
+    { "hora": "22:00", "que": "Quina de fútbol y patinaje", "lloc": "Poliesportiu", "tipus": "Deporte" }
+  ],
   "agenda_propers": [
-    { "hora": "Mi 30 · 12:00", "que": "Presentación de actos de los 850 años de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "Historia" },
-    { "hora": "Mi 30 · 17:30", "que": "El paje Fumera y la Xum", "lloc": "Parc de l'Estació", "tipus": "Navidad" },
-    { "hora": "Mi 30 · 21:30", "que": "Poesía y música de invierno: Canto de la Sibila", "lloc": "Museu Cerdà", "tipus": "Cultura" },
-    { "hora": "Ju 31 · 10:00", "que": "14.ª Sant Silvestre de Puigcerdà", "lloc": "Pl. de Santa Maria · llegada al Polideportivo", "tipus": "Deporte" },
-    { "hora": "Ju 31 · medianoche", "que": "Campanadas de Fin de Año", "lloc": "Plaça Major de Vilallobent · cava ofrecido", "tipus": "Fiesta" },
-    { "hora": "Vi 1 · 00:30", "que": "Fiesta de Año Nuevo · DJ Enric Font y DJ Redo", "lloc": "Poliesportiu", "tipus": "Fiesta" },
-    { "hora": "Vi 1 · 21:00", "que": "Concierto de Año Nuevo · Simfònica del Vallès", "lloc": "Teatre Municipal del Casino Ceretà · agotado", "tipus": "Música" },
-    { "hora": "Sá 2 · 17:30", "que": "Llegada de los Pajes Reales", "lloc": "Desde la plaça de l'Ajuntament", "tipus": "Navidad" },
+    { "hora": "Ju 31 · 10:00", "que": "14ª Sant Silvestre de Puigcerdà", "lloc": "Pl. de Santa Maria · llegada al Poliesportiu", "tipus": "Deporte" },
+    { "hora": "Ju 31 · medianoche", "que": "Campanadas de Fin de Año", "lloc": "Plaça Major de Vilallobent · cava gratis", "tipus": "Fiesta" },
+    { "hora": "Vi 1 · 00:30", "que": "Fiesta de Fin de Año · DJ Enric Font y DJ Redo", "lloc": "Poliesportiu", "tipus": "Fiesta" },
+    { "hora": "Vi 1 · 21:00", "que": "Concierto de Año Nuevo · Simfònica del Vallès", "lloc": "Teatre Municipal del Casino Ceretà", "tipus": "Música" },
+    { "hora": "Sa 2 · 17:30", "que": "Llegada de los Pajes Reales", "lloc": "Desde la plaza del Ajuntament", "tipus": "Navidad" },
+    { "hora": "Do 3 · 17:30", "que": "Quina del Poliesportiu", "lloc": "Local social del club · 15 €", "tipus": "Tradición" },
     { "hora": "Ma 5 · 18:00", "que": "Cabalgata de Reyes", "lloc": "Pl. de l'Estació, Ajuntament y Sant Domènec", "tipus": "Navidad" }
   ],
   "neu": [
-    { "lloc": "Carlit", "text": "Es la cima con más nieve prevista: 11 cm en 72 horas, 23 cm el domingo 3 de enero y 45 cm en siete días, casi el doble que la previsión del lunes." },
-    { "lloc": "Puigmal, Niu de l'Àliga, La Molina", "text": "Puigmal 5 / 17 cm, Niu de l'Àliga 2 / 8 cm y La Molina 1 / 4 cm (72 h / 7 días)." },
-    { "lloc": "Viento e isoterma", "text": "Rachas de hasta 50 km/h el jueves en el Carlit. La isoterma, hoy entre 3.200 y 3.450 m, baja el jueves a 950 m en el Carlit y 1.100 m en el resto." }
+    { "lloc": "Carlit", "text": "Es la cumbre con más nieve prevista: 9 cm en 72 horas, 36 cm el domingo 3 de enero y 62 cm en siete días, 17 más que la previsión de ayer." },
+    { "lloc": "Puigmal, Niu de l'Àliga, La Molina", "text": "Puigmal 3 / 29 cm, Niu de l'Àliga 1 / 15 cm y La Molina 1 / 12 cm (72 h / 7 días)." },
+    { "lloc": "Viento e isoterma", "text": "Rachas de hasta 100 km/h en el Carlit y 115 en el Puigmal. La isoterma baja el domingo hasta los 450 m en el Carlit." }
   ],
   "efemeride": {
-    "any": "1876",
-    "text": "Nace en El Vendrell Pau Casals, uno de los grandes violonchelistas del siglo XX. Exiliado en Prada de Conflent tras 1939, hizo de la música una herramienta de paz y compuso el Himno de las Naciones Unidas."
+    "any": "1924",
+    "text": "Se inaugura en Barcelona el primer tramo del Gran Metro, entre Lesseps y Catalunya, origen de la actual línea 3. Fue una de las grandes obras que transformaron la movilidad de la capital catalana en el siglo XX."
   },
   "licitacions": [
-    { "organ": "Ajuntament de Puigcerdà", "titol": "Servicio de catering del comedor de la guardería municipal Els Bretons", "pressupost": "57.024,00 €", "tancament": "30/12" },
-    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Servicio de recogida textil en la comarca (contrato reservado)", "pressupost": "51.922,61 €", "tancament": "08/01" }
+    { "organ": "Ajuntament de Puigcerdà", "titol": "Servicio de cáterin del comedor de la guardería municipal Els Bretons", "pressupost": "57.024,00 €", "tancament": "30/12" },
+    { "organ": "Consell Comarcal de la Cerdanya", "titol": "Servicio de recogida de textil en la comarca (contrato reservado)", "pressupost": "51.922,61 €", "tancament": "08/01" }
   ]
 };

@@ -1,80 +1,83 @@
 window.VISCA_TV = {
-  "data_iso": "2026-12-29", "numero": "54", "data_text": "Dimarts, 29 de desembre de 2026",
-  "sol": { "surt": "8.21", "pon": "17.26" },
+  "data_iso": "2026-12-30", "numero": "55", "data_text": "Dimecres, 30 de desembre de 2026",
+  "sol": { "surt": "8.21", "pon": "17.27" },
   "portada": {
-    "avantitol": "Dimarts",
-    "titol": "La neu de Cap d'Any torna a créixer a les previsions",
-    "subtitol": "Mountain-Forecast eleva a 45 cm la neu del Carlit en set dies, amb 23 cm diumenge, i l'AEMET preveu neu a Puigcerdà dijous i divendres.",
+    "avantitol": "Dimecres",
+    "titol": "La neu arribarà dijous a la tarda i marcarà el Cap d'Any",
+    "subtitol": "L'AEMET preveu nevada a Puigcerdà a partir del migdia de dijous, i Mountain-Forecast eleva a 62 cm la neu del Carlit en set dies.",
     "font": "AEMET · Mountain-Forecast"
   },
   "xifres": [
-    { "n": "45 cm", "t": "de neu prevista al Carlit en set dies" },
-    { "n": "134", "t": "pisos protegits a concurs a la Pedragosa" },
-    { "n": "100%", "t": "probabilitat de neu divendres a Puigcerdà" },
-    { "n": "3,1 M€", "t": "d'inversió prevista a l'aeròdrom en 13 anys" }
+    { "n": "62 cm", "t": "de neu prevista al Carlit en set dies" },
+    { "n": "500 m", "t": "cota de neu prevista diumenge per l'AEMET" },
+    { "n": "90%", "t": "probabilitat de precipitació dijous a Puigcerdà" },
+    { "n": "850", "t": "anys de la vila: avui se'n presenten els actes" }
   ],
   "temps": {
-    "max": "14", "min": "3", "icona": "sol-nuvol", "pluja": "0", "vent": "Calma",
-    "text": "Cel serè al matí i núvols alts a la tarda, sense vent. Dijous i divendres arriba la neu, amb cota a 1.100-1.200 m. Als cims, la nevada serà més generosa.",
+    "max": "13", "min": "5", "icona": "nuvol", "pluja": "0", "vent": "N 5 km/h",
+    "text": "Núvols alts i estones de sol, sense pluja. Vent fluix del nord a la tarda i del nord-est al vespre. Dijous arriba la neu.",
     "dies": [
-      { "dia": "DT", "icona": "sol", "cel": "Serè", "pluja": "0", "vent": "Calma", "max": "14", "min": "3" },
-      { "dia": "DC", "icona": "nuvol", "cel": "Núvols alts", "pluja": "5", "vent": "NE 5", "max": "13", "min": "4" },
-      { "dia": "DJ", "icona": "neu", "cel": "Ruixats de neu", "pluja": "70", "vent": "NO 10", "max": "7", "min": "1" },
-      { "dia": "DV", "icona": "neu", "cel": "Neu", "pluja": "100", "vent": "SO 10", "max": "7", "min": "1" }
+      { "dia": "DC", "icona": "nuvol", "cel": "Núvols alts", "pluja": "0", "vent": "N 5", "max": "13", "min": "5" },
+      { "dia": "DJ", "icona": "neu", "cel": "Neu tarda", "pluja": "90", "vent": "NE 10", "max": "7", "min": "1" },
+      { "dia": "DV", "icona": "neu", "cel": "Neu i ruixats", "pluja": "80", "vent": "SO 10", "max": "7", "min": "1" },
+      { "dia": "DS", "icona": "pluja", "cel": "Ruixats", "pluja": "100", "vent": "C", "max": "8", "min": "0" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Neu dijous i divendres", "text": "Dijous 31 l'AEMET preveu ruixats de neu a la vila (70%) i divendres 1 de gener neu al 100%, amb cota a 1.100-1.200 m. Cadenes al cotxe i compte a les carreteres." },
-    { "etiqueta": "Habitatge", "text": "L'enquesta del Pla Local d'Habitatge 2027-2032 tanca dijous 31. Es pot respondre en línia o en paper a l'Ajuntament." },
-    { "etiqueta": "Cens electoral", "text": "Els veïns de la UE que vulguin votar el 23 de maig s'han d'inscriure abans del 30/12." }
+    { "etiqueta": "Neu dijous i divendres", "text": "Dijous 31 la neu arribarà a la vila a partir del migdia (90%) i divendres 1 de gener amb un 80%, amb cota a 1.000-1.200 m. Cadenes al cotxe i compte a les carreteres." },
+    { "etiqueta": "Cens electoral", "text": "Avui, últim dia perquè els veïns de la UE s'inscriguin per votar el 23 de maig. Els d'altres països amb conveni tenen fins al 15 de gener." },
+    { "etiqueta": "Comerç", "text": "Dijous 31, horari de les festes: de 10 a 13 h i de 16 a 19 h." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "La neu de Cap d'Any torna a créixer a les previsions", "text": "Mountain-Forecast eleva a 45 cm la neu del Carlit en set dies, amb 23 cm diumenge, i l'AEMET preveu neu a Puigcerdà dijous i divendres.", "font": "AEMET · Mountain-Forecast" },
-    { "seccio": "En portada", "titol": "L'aeròdrom passa a mans d'Aeroports de Catalunya", "text": "El Consorci ha aprovat una concessió de 13 anys, amb 3,1 milions d'inversió i un heliport operatiu 24 hores.", "font": "Viure als Pirineus · Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Habitatge: l'enquesta del nou pla tanca dijous", "text": "Els veïns de Puigcerdà i dels nuclis tenen fins al 31 de desembre per respondre l'enquesta del Pla Local d'Habitatge 2027-2032.", "font": "Ajuntament · Pirineus Digital" },
-    { "seccio": "En portada", "titol": "Pedragosa: 134 pisos de lloguer protegit a concurs", "text": "La Generalitat ha convocat el concurs per construir i gestionar 134 pisos. Els promotors tenen fins al 2 d'abril.", "font": "Ajuntament · Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Per una Cerdanya Sostenible critica la concessió", "text": "La plataforma considera el diàleg amb la comarca «minsa i inútil», qüestiona la durada i el cànon, i donarà suport a accions judicials si els acords es mantenen.", "font": "Pirineus Digital" },
-    { "seccio": "Cerdanya", "titol": "Sospir Tecnologies ofereix sensors als municipis", "text": "L'empresa d'Arsèguel ofereix a ajuntaments i empreses del Pirineu assessorament, sensors, connexió per satèl·lit i recerca de subvencions.", "font": "Pirineus Digital" }
+    { "seccio": "En portada", "titol": "La neu arribarà dijous a la tarda i marcarà el Cap d'Any", "text": "L'AEMET preveu nevada a Puigcerdà a partir del migdia de dijous, i Mountain-Forecast eleva a 62 cm la neu del Carlit en set dies.", "font": "AEMET · Mountain-Forecast" },
+    { "seccio": "En portada", "titol": "Avui acaba el termini del cens per als veïns de la UE", "text": "Els residents comunitaris empadronats que volen votar a les municipals del 23 de maig han de demanar la inscripció avui.", "font": "Ajuntament" },
+    { "seccio": "En portada", "titol": "Fumera i la Xum reben els infants avui", "text": "A les 17.30 h al parc de l'Estació, dins el programa de Nadal i Reis de l'Ajuntament.", "font": "Ajuntament" },
+    { "seccio": "En portada", "titol": "Font-Romeu avança els focs de Cap d'Any a les 22 h", "text": "La nit de Cap d'Any de Font-Romeu tindrà focs artificials de 22 a 22.20 h i DJ fins a les 0.30 h.", "font": "Turisme Pirineus Orientals" },
+    { "seccio": "Cerdanya", "titol": "Puigcerdà obre el compte enrere dels seus 850 anys", "text": "Avui a les 12 h, a la sala Sebastià Bosom de l'Arxiu Comarcal, es presenten el calendari i les activitats commemoratives de la fundació de la vila.", "font": "Ajuntament" },
+    { "seccio": "Cerdanya", "titol": "Bolvir tanca els Vespres Musicals", "text": "La cinquena edició del cicle acabarà dissabte 2 de gener a les 20.30 h amb un concert de piano a quatre mans.", "font": "Pirineus Digital" },
+    { "seccio": "Cerdanya", "titol": "Mercat de Nadal a Bellver", "text": "Una vintena d'artesans van participar dilluns 28 al mercat, amb cant de nadales i música en directe.", "font": "Pirineus Digital" }
   ],
   "breus": [
-    { "titol": "Kit del porta a porta, avui i demà", "text": "L'Oficina d'Habitatge del Consell Comarcal (plaça del Rec, 5) lliura el kit i el clauer avui i demà, de 9 a 14 h.", "font": "Reclam" },
-    { "titol": "Incendi d'una xemeneia a Tartera", "text": "Va cremar part de la teulada d'una casa de Tartera (Das) el 22 de desembre, sense ferits. Cinc dotacions de Bombers hi van treballar.", "font": "Viure als Pirineus · Pirineus Digital" },
-    { "titol": "Ple extraordinari del 27 de novembre", "text": "Va aprovar la cessió de les parcel·les 10 i 11 de la Pedragosa a l'Agència de l'Habitatge per a uns 130 pisos de lloguer protegit.", "font": "Ajuntament" }
+    { "titol": "Porta a porta: canvis a Cap d'Any", "text": "En alguns municipis de la comarca la recollida del 31 passa a la tarda: l'orgànica i el paper s'han de treure abans de les 13 h.", "font": "CCC" },
+    { "titol": "Cotxe bolcat a la N-260 a Bolvir", "text": "Un vehicle amb tres ocupants va bolcar dilluns i va tallar la N-260 durant una hora. Els ocupants en van sortir pel seu peu.", "font": "Pirineus Digital" }
   ],
   "altra_banda": [
-    { "titol": "Font-Romeu rep el 2027 a l'aire lliure", "text": "Dijous 31, de 19 h a 0.30 h, concert i focs artificials a l'avinguda Emmanuel Brousse. Entrada gratuïta.", "font": "Turisme Pirineus Orientals" },
-    { "titol": "Nit electrònica de Cap d'Any a Les Angles", "text": "La sala Angléo acull dijous 31 la «Soirée Electro New Year», organitzada per l'estació. Entrada: 15 €.", "font": "JDS" },
-    { "titol": "Estacions alpines de l'altra banda, obertes", "text": "Amb 30 cm de neu a Les Angles i 80 cm a Font-Romeu Pyrénées 2000.", "font": "RàdioSeu" }
+    { "titol": "Font-Romeu rep el 2027 a l'esplanada", "text": "Dijous, aperitiu a les 19 h, DJ Omega, focs de 22 a 22.20 h i Laura Laffon fins a les 0.30 h. Entrada gratuïta.", "font": "Turisme Pirineus Orientals" },
+    { "titol": "La Molina i Masella sumaven 58 km per Nadal", "text": "Les dues estacions tenen pistes obertes i la nevada de dijous ha de reforçar el domini.", "font": "Segre" },
+    { "titol": "Mercat d'hivern a Font-Romeu", "text": "Els xalets restaran oberts tota la nit de Cap d'Any; el mercat continua fins al 6 de març.", "font": "Mairie de Font-Romeu" }
   ],
   "esports": [
-    { "titol": "Sant Silvestre: dijous a les 10 h", "text": "La 14a cursa surt de la plaça de Santa Maria i arriba al Poliesportiu. Les inscripcions es van tancar el 26 de desembre.", "font": "Ajuntament" },
-    { "titol": "Nòrdic a ple rendiment", "text": "Aransa funcionava al 100%, Lles oferia 17 km marcats i Guils-Fontanera 20 km oberts, segons el balanç del 23 de desembre.", "font": "RàdioSeu" }
+    { "titol": "Sant Silvestre: demà a les 10 h", "text": "La 14a cursa surt de la plaça de Santa Maria i arriba al Poliesportiu. Inscripcions tancades des del 26 de desembre.", "font": "Ajuntament" },
+    { "titol": "«Nadal en moviment» acaba avui", "text": "El casal esportiu gratuït, que va omplir les 60 places, tanca avui a Bolvir la segona tanda, després de la de Puigcerdà.", "font": "Pirineus Digital" }
   ],
-  "agenda_avui": [],
+  "agenda_avui": [
+    { "hora": "12.00", "que": "Presentació dels actes dels 850 anys de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "Història" },
+    { "hora": "17.30", "que": "El patge Fumera i la Xum", "lloc": "Parc de l'Estació", "tipus": "Nadal" },
+    { "hora": "21.30", "que": "Poesia i música d'hivern: Cant de la Sibil·la", "lloc": "Museu Cerdà", "tipus": "Cultura" },
+    { "hora": "22.00", "que": "Quina de futbol i patinatge", "lloc": "Poliesportiu", "tipus": "Esport" }
+  ],
   "agenda_propers": [
-    { "hora": "Dc 30 · 12.00", "que": "Presentació dels actes dels 850 anys de Puigcerdà", "lloc": "Sala Sebastià Bosom, Arxiu Comarcal", "tipus": "Història" },
-    { "hora": "Dc 30 · 17.30", "que": "El patge Fumera i la Xum", "lloc": "Parc de l'Estació", "tipus": "Nadal" },
-    { "hora": "Dc 30 · 21.30", "que": "Poesia i música d'hivern: Cant de la Sibil·la", "lloc": "Museu Cerdà", "tipus": "Cultura" },
     { "hora": "Dj 31 · 10.00", "que": "14a Sant Silvestre de Puigcerdà", "lloc": "Pl. de Santa Maria · arribada al Poliesportiu", "tipus": "Esport" },
     { "hora": "Dj 31 · mitjanit", "que": "Campanades de Cap d'Any", "lloc": "Plaça Major de Vilallobent · cava ofert", "tipus": "Festa" },
     { "hora": "Dv 1 · 00.30", "que": "Festa de Cap d'Any · DJ Enric Font i DJ Redo", "lloc": "Poliesportiu", "tipus": "Festa" },
-    { "hora": "Dv 1 · 21.00", "que": "Concert de Cap d'Any · Simfònica del Vallès", "lloc": "Teatre Municipal del Casino Ceretà · exhaurit", "tipus": "Música" },
+    { "hora": "Dv 1 · 21.00", "que": "Concert de Cap d'Any · Simfònica del Vallès", "lloc": "Teatre Municipal del Casino Ceretà", "tipus": "Música" },
     { "hora": "Ds 2 · 17.30", "que": "Arribada dels Patges Reials", "lloc": "Des de la plaça de l'Ajuntament", "tipus": "Nadal" },
+    { "hora": "Dg 3 · 17.30", "que": "Quina del Poliesportiu", "lloc": "Local social del club · 15 €", "tipus": "Tradició" },
     { "hora": "Dt 5 · 18.00", "que": "Cavalcada de Reis", "lloc": "Pl. de l'Estació, Ajuntament i Sant Domènec", "tipus": "Nadal" }
   ],
   "neu": [
-    { "lloc": "Carlit", "text": "És el cim amb més neu prevista: 11 cm en 72 hores, 23 cm diumenge 3 de gener i 45 cm en set dies, gairebé el doble que la previsió de dilluns." },
-    { "lloc": "Puigmal, Niu de l'Àliga, La Molina", "text": "Puigmal 5 / 17 cm, Niu de l'Àliga 2 / 8 cm i La Molina 1 / 4 cm (72 h / 7 dies)." },
-    { "lloc": "Vent i isoterma", "text": "Ratxes de fins a 50 km/h dijous al Carlit. La isoterma, avui entre 3.200 i 3.450 m, baixa dijous fins als 950 m al Carlit i als 1.100 m a la resta." }
+    { "lloc": "Carlit", "text": "És el cim amb més neu prevista: 9 cm en 72 hores, 36 cm diumenge 3 de gener i 62 cm en set dies, 17 més que la previsió d'ahir." },
+    { "lloc": "Puigmal, Niu de l'Àliga, La Molina", "text": "Puigmal 3 / 29 cm, Niu de l'Àliga 1 / 15 cm i La Molina 1 / 12 cm (72 h / 7 dies)." },
+    { "lloc": "Vent i isoterma", "text": "Ratxes de fins a 100 km/h al Carlit i 115 al Puigmal. La isoterma baixa diumenge fins als 450 m al Carlit." }
   ],
   "efemeride": {
-    "any": "1876",
-    "text": "Neix al Vendrell Pau Casals, un dels grans violoncel·listes del segle XX. Exiliat a Prada de Conflent després del 1939, va fer de la música una eina de pau i va compondre l'Himne de les Nacions Unides."
+    "any": "1924",
+    "text": "S'inaugura a Barcelona el primer tram del Gran Metro, entre Lesseps i Catalunya, origen de l'actual línia 3. Va ser una de les grans obres que van transformar la mobilitat de la capital catalana al segle XX."
   },
   "licitacions": [
     { "organ": "Ajuntament de Puigcerdà", "titol": "Servei de càtering del menjador de l'escola bressol municipal Els Bretons", "pressupost": "57.024,00 €", "tancament": "30/12" },
     { "organ": "Consell Comarcal de la Cerdanya", "titol": "Servei de recollida de tèxtil a la comarca (contracte reservat)", "pressupost": "51.922,61 €", "tancament": "08/01" }
   ]
 };
-window.VISCA_NEU = {"generat": "2026-12-29T05:30:00+01:00", "estat": "ok", "font": "Mountain-Forecast", "llocs": [{"nom": "Carlit", "h24": 0, "h72": 11, "d7": 45, "max": {"date": "2027-01-03", "snow_cm": 23.0, "day_ca": "diumenge", "day_fr": "dimanche", "day_es": "domingo"}, "ca": "Carlit: 23 cm diumenge · 45 cm en 7 dies", "fr": "Carlit : 23 cm dimanche · 45 cm sur 7 jours", "es": "Carlit: 23 cm el domingo · 45 cm en 7 días"}, {"nom": "Puigmal", "h24": 0, "h72": 5, "d7": 17, "max": {"date": "2027-01-03", "snow_cm": 9.0, "day_ca": "diumenge", "day_fr": "dimanche", "day_es": "domingo"}, "ca": "Puigmal: 9 cm diumenge · 17 cm en 7 dies", "fr": "Puigmal : 9 cm dimanche · 17 cm sur 7 jours", "es": "Puigmal: 9 cm el domingo · 17 cm en 7 días"}, {"nom": "Niu de l'Àliga", "h24": 0, "h72": 2, "d7": 8, "max": {"date": "2027-01-03", "snow_cm": 5.0, "day_ca": "diumenge", "day_fr": "dimanche", "day_es": "domingo"}, "ca": "Niu de l'Àliga: 5 cm diumenge · 8 cm en 7 dies", "fr": "Niu de l'Àliga : 5 cm dimanche · 8 cm sur 7 jours", "es": "Niu de l'Àliga: 5 cm el domingo · 8 cm en 7 días"}, {"nom": "La Molina", "h24": 0, "h72": 1, "d7": 4, "max": {"date": "2027-01-03", "snow_cm": 3.0, "day_ca": "diumenge", "day_fr": "dimanche", "day_es": "domingo"}, "ca": "La Molina: 3 cm diumenge · 4 cm en 7 dies", "fr": "La Molina : 3 cm dimanche · 4 cm sur 7 jours", "es": "La Molina: 3 cm el domingo · 4 cm en 7 días"}]};
+window.VISCA_NEU = {"generat": "2026-12-30T05:30:02+01:00", "estat": "ok", "font": "Mountain-Forecast", "llocs": [{"nom": "Carlit", "h24": 0, "h72": 9, "d7": 62, "max": {"date": "2027-01-03", "snow_cm": 36.0, "day_ca": "diumenge", "day_fr": "dimanche", "day_es": "domingo"}, "ca": "Carlit: 36 cm diumenge · 62 cm en 7 dies", "fr": "Carlit : 36 cm dimanche · 62 cm sur 7 jours", "es": "Carlit: 36 cm el domingo · 62 cm en 7 días"}, {"nom": "Puigmal", "h24": 0, "h72": 3, "d7": 29, "max": {"date": "2027-01-03", "snow_cm": 20.0, "day_ca": "diumenge", "day_fr": "dimanche", "day_es": "domingo"}, "ca": "Puigmal: 20 cm diumenge · 29 cm en 7 dies", "fr": "Puigmal : 20 cm dimanche · 29 cm sur 7 jours", "es": "Puigmal: 20 cm el domingo · 29 cm en 7 días"}, {"nom": "Niu de l'Àliga", "h24": 0, "h72": 1, "d7": 15, "max": {"date": "2027-01-03", "snow_cm": 13.0, "day_ca": "diumenge", "day_fr": "dimanche", "day_es": "domingo"}, "ca": "Niu de l'Àliga: 13 cm diumenge · 15 cm en 7 dies", "fr": "Niu de l'Àliga : 13 cm dimanche · 15 cm sur 7 jours", "es": "Niu de l'Àliga: 13 cm el domingo · 15 cm en 7 días"}, {"nom": "La Molina", "h24": 0, "h72": 1, "d7": 12, "max": {"date": "2027-01-03", "snow_cm": 10.0, "day_ca": "diumenge", "day_fr": "dimanche", "day_es": "domingo"}, "ca": "La Molina: 10 cm diumenge · 12 cm en 7 dies", "fr": "La Molina : 10 cm dimanche · 12 cm sur 7 jours", "es": "La Molina: 10 cm el domingo · 12 cm en 7 días"}]};
