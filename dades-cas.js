@@ -1,79 +1,83 @@
+// VISCA PUIGCERDÀ TV · datos del día en castellano (generado a partir del PDF «CAS AAAA MM JJ VISCA PUIGCERDA 07h00.pdf»)
+// Formato: window.VISCA_TV_CAS = {...}. Actualizado cada mañana por la tarea «visca-tv-actualitzacio».
 window.VISCA_TV_CAS = {
-  "data_iso": "2027-01-01", "numero": "57", "data_text": "Viernes, 1 de enero de 2027",
-  "sol": { "surt": "8:21", "pon": "17:29" },
+  "data_iso": "2027-01-02",
+  "numero": "58",
+  "data_text": "Sábado, 2 de enero de 2027",
+  "sol": { "surt": "8.21", "pon": "17.30" },
   "portada": {
-    "avantitol": "Viernes",
-    "titol": "La villa conmemora este año los 850 años de su fundación",
-    "subtitol": "Una agenda abierta que el Ajuntament presentó el miércoles en el Arxiu Comarcal. La primera cita es hoy: el concierto de valses y danzas de Año Nuevo.",
-    "font": "Ajuntament"
+    "avantitol": "Vivienda",
+    "titol": "La Cerdanya solo suma 112 habitantes en dos años: la vivienda frena el crecimiento",
+    "subtitol": "La comarca llega a 20.227 habitantes en 2026, pero entre 2024 y 2026 solo ha ganado 112. Puigcerdà ya supera los 10.000 habitantes.",
+    "font": "ACN · Diari de la Neu"
   },
   "xifres": [
-    { "n": "850", "t": "años de la fundación de Puigcerdà, celebrados en 2027" },
-    { "n": "1.286 €", "t": "salario mínimo mensual desde hoy, en 14 pagas" },
-    { "n": "15,24 €", "t": "peaje del túnel del Cadí para turismos" },
-    { "n": "30 cm", "t": "de nieve previstos el sábado en el Carlit" }
+    { "n": "20.227", "t": "habitantes en la Cerdanya en 2026, según el padrón" },
+    { "n": "+112", "t": "vecinos nuevos en la comarca entre 2024 y 2026" },
+    { "n": "63%", "t": "de las viviendas de la Cerdanya no son residencia principal" },
+    { "n": "36 cm", "t": "de nieve previstos hoy en el Carlit" }
   ],
   "temps": {
-    "max": "6", "min": "1", "icona": "pluja", "pluja": "100", "vent": "NE 5 km/h",
-    "text": "Claros por la mañana y lluvia por la tarde, con cota de nieve a 1.500 m. El domingo y el lunes llega la nieve a la villa, con cota a 600 y 400 m.",
+    "max": "8", "min": "-1", "icona": "pluja", "pluja": "100", "vent": "NE 5 km/h",
+    "text": "Lluvia todo el día, con la cota de nieve entre 1.900 y 1.400 m. Domingo y lunes, nieve en la villa (cota 600 y 400 m).",
     "dies": [
-      { "dia": "SA", "icona": "pluja", "cel": "Lluvia", "pluja": "100", "vent": "C", "max": "8", "min": "-1" },
       { "dia": "DO", "icona": "neu", "cel": "Nieve", "pluja": "90", "vent": "N 10", "max": "2", "min": "-4" },
       { "dia": "LU", "icona": "neu", "cel": "Nieve", "pluja": "100", "vent": "N 15", "max": "2", "min": "-7" },
-      { "dia": "MA", "icona": "neu", "cel": "Chubascos de nieve", "pluja": "85", "vent": "N 5", "max": "10", "min": "-7" }
+      { "dia": "MA", "icona": "neu", "cel": "Chubascos de nieve", "pluja": "85", "vent": "N 5", "max": "10", "min": "-7" },
+      { "dia": "MI", "icona": "pluja", "cel": "Chubascos", "pluja": "85", "vent": "C 11", "max": "11", "min": "2" }
     ],
     "font": "AEMET"
   },
   "cal_saber": [
-    { "etiqueta": "Nieve el domingo y lunes", "text": "La AEMET prevé nieve en Puigcerdà el domingo (cota 600 m) y el lunes (400 m), con mínimas de −7 °C. Prudencia en la carretera al volver del puente." },
-    { "etiqueta": "Peaje del Cadí", "text": "Desde hoy el túnel del Cadí cuesta 15,24 € por turismo. Gratis para residentes inscritos en el registro de movilidad obligada." },
-    { "etiqueta": "Turismo, festivos", "text": "La Oficina de Turismo de la plaza de Santa Maria cierra hoy, el 6 y el 7 de enero." },
-    { "etiqueta": "Licitación urgente", "text": "El Consell Comarcal admite ofertas hasta el 8 de enero para la recogida textil (contrato reservado, 51.922,61 €)." }
+    { "etiqueta": "Nieve domingo y lunes", "text": "Nieve en la villa el domingo (cota 600 m) y el lunes (400 m). Prudencia y cadenas a punto para la vuelta." },
+    { "etiqueta": "Rebajas en Francia", "text": "Las rebajas francesas empiezan el miércoles 6 de enero a las 8 h y se alargan hasta el 9 de febrero." },
+    { "etiqueta": "Pajes Reales hoy", "text": "A las 17:30 h, llegada de los Pajes y villancicos de la plaza del Ajuntament a la de Santa Maria." }
   ],
   "noticies": [
-    { "seccio": "En portada", "titol": "Verifactu no arranca hoy: aplazado a octubre de 2028", "text": "El Real decreto-ley 43/2026, convalidado el 22 de diciembre, lleva al 6 de octubre de 2028 la obligación de los programas de facturación Verifactu, prevista para hoy en sociedades.", "font": "Cuatrecasas · FMC" },
-    { "seccio": "En portada", "titol": "El salario mínimo sube a 1.286 euros desde hoy", "text": "El Real decreto 1013/2026 fija el SMI de 2027 en 1.286 euros al mes en 14 pagas (18.004 anuales), un 5,3% más. Los contratos de hasta 120 días cobran 60,88 euros por jornada.", "font": "FMC" },
-    { "seccio": "En portada", "titol": "El peaje del Cadí sube a 15,24 euros", "text": "El peaje del túnel sube un 4,65% en 2027 para turismos sin descuento. Los residentes de la Cerdanya, el Berguedà y el Alt Urgell inscritos en el registro de movilidad obligada mantienen la gratuidad.", "font": "Viure als Pirineus" },
-    { "seccio": "En portada", "titol": "Los Reyes llegan el martes a las 18:00 h", "text": "La Gran Cabalgata saldrá de la plaza de la Estación el 5 de enero. Los Reyes recogerán las llaves de la villa en el Ajuntament y acabarán en Sant Domènec, donde los niños podrán entregar sus cartas.", "font": "Ajuntament" },
-    { "seccio": "Cerdanya", "titol": "Cómo nació Puigcerdà: una villa por decreto real", "text": "En 1177 el rey Alfons I ordenó que los habitantes de Ix se trasladaran al cerro de Montcerdà. La carta puebla de 1178 es el documento fundacional; se conserva el único pergamino original.", "font": "Visca Puigcerdà" },
-    { "seccio": "Cerdanya", "titol": "Municipales 2027: voto extranjero", "text": "El Ajuntament recuerda que los extranjeros residentes en Puigcerdà que quieran votar en las municipales de 2027 tienen hasta el 15 de enero, según nacionalidad.", "font": "Ajuntament" },
-    { "seccio": "Cerdanya", "titol": "Depuradora de Puigcerdà, hacia un modelo transfronterizo", "text": "El Consell Comarcal ha presentado a los municipios de la Alta Cerdanya una propuesta técnica y económica para regular su conexión a la depuradora de Puigcerdà, con derechos y obligaciones para cada parte.", "font": "Pirineus Digital" }
+    { "seccio": "En portada", "titol": "La nieve llega a la villa domingo y lunes", "text": "La AEMET prevé lluvia hoy todo el día. El domingo nevará en Puigcerdà con cota de 600 m y el lunes de 400 m, con mínimas de −7 °C.", "font": "AEMET" },
+    { "seccio": "En portada", "titol": "Fin de año con lleno en el Pirineo", "text": "Los hoteles del Pirineo de Lleida cerraron el año con ocupaciones del 90 al 100%, el turismo rural con un 95% y los campings entre el 85 y el 90%.", "font": "Diari de la Neu (ACN)" },
+    { "seccio": "En portada", "titol": "Licitación: recogida textil hasta el viernes", "text": "El Consell Comarcal admite ofertas hasta el 8 de enero para la recogida textil (contrato reservado, 51.922,61 €).", "font": "Gobierto" },
+    { "seccio": "En portada", "titol": "Rebajas en Francia hasta el 9 de febrero", "text": "Un decreto del 22 de diciembre alarga una semana las rebajas de invierno francesas, que empiezan el miércoles 6 de enero.", "font": "economie.gouv.fr" },
+    { "seccio": "Cerdanya", "titol": "Vivir en la Cerdanya: el techo del crecimiento", "text": "Un piso de 80 m² en Puigcerdà se alquila entre 800 y 900 euros al mes. Construir cuesta un 25% más que en el área de Barcelona.", "font": "ACN" },
+    { "seccio": "Cerdanya", "titol": "Municipales 2027: voto extranjero", "text": "Los extranjeros residentes que quieran votar en las municipales tienen de plazo hasta el 15 de enero, según su nacionalidad.", "font": "Ajuntament" },
+    { "seccio": "Cerdanya", "titol": "La Pedragosa: 134 pisos protegidos", "text": "Dos convenios con la Agència de l'Habitatge de Catalunya, aprobados por unanimidad, deben permitir construir 134 pisos protegidos.", "font": "ACN" },
+    { "seccio": "Cerdanya", "titol": "Las estaciones arrancan enero a medio gas", "text": "Masella tenía 32 de los 74 km abiertos y La Molina 20 de 71 km, con datos provisionales del 31 de diciembre.", "font": "Diari de la Neu" }
   ],
   "breus": [
-    { "titol": "Cierra la Llibreria Núria de Llívia", "text": "Núria Baqué bajó la persiana este 31 de diciembre tras 40 años al frente de la librería de la calle del Raval. Se jubila sin haber hallado relevo.", "font": "Viure als Pirineus" },
-    { "titol": "Horarios de la Oficina de Turismo", "text": "Hasta el 5 de enero, de lunes a viernes de 9:15 a 13:00 h y de 16:00 a 19:00 h, y el sábado de 10:00 a 14:00 h y de 16:00 a 19:00 h.", "font": "Reclam" },
-    { "titol": "A concurso la recogida textil comarcal", "text": "El Consell Comarcal de la Cerdanya licita, como contrato reservado, la recogida de ropa usada por 51.922,61 euros. Ofertas hasta el 8 de enero.", "font": "Gobierto" }
+    { "titol": "Bellver renovará el patio de la escuela", "text": "El presupuesto participativo de Bellver de Cerdanya se destinará a renovar el patio del Institut Escola, el proyecto más votado, con 63 votos.", "font": "Pirineus Digital" },
+    { "titol": "Una habitación puede costar la mitad del sueldo", "text": "Trabajadores de la hostelería explican a la ACN que una habitación puede costar la mitad del sueldo. «Hay una gran demanda de profesionales», admite el alcalde.", "font": "ACN" }
   ],
   "altra_banda": [
-    { "titol": "Nieve en las cumbres del Capcir", "text": "El boletín de Météo-France del 28 de diciembre situaba el espesor del macizo Capcir-Puymorens en 60 cm a 2.000 m en cara norte, con riesgo de aludes 2 sobre 5.", "font": "Météo-France · Alti-Mag" },
-    { "titol": "Font-Romeu alarga la Navidad hasta Reyes", "text": "En la plaza de los Comtes de Cerdanya, el mercado navideño acoge el Chalet de l'Avent et des Mages, con decorados que cambian hasta la Epifanía.", "font": "iloveski" }
+    { "titol": "Garosnow en Les Angles", "text": "La sala Angléo programa el Garosnow los días 8 y 9 de enero a las 21:30 h, con entradas desde 40,50 euros.", "font": "Les Angles" },
+    { "titol": "FIS Citadines en Font-Romeu", "text": "Las pistas de Pyrénées 2000 acogen del 14 al 18 de enero pruebas de esquí alpino del circuito FIS Citadines. Entrada gratuita.", "font": "Tourisme Pyrénées-Orientales" },
+    { "titol": "Velada de cuentos en Font-Romeu", "text": "El refugio de los Farneils acoge el lunes 4 de enero, de 18:30 a 19:30 h, una velada de historias en catalán y francés. Entrada gratuita.", "font": "Tourisme Pyrénées-Orientales" }
   ],
   "esports": [
-    { "titol": "Sant Silvestre para cerrar el año", "text": "La 14.ª Sant Silvestre de Puigcerdà estaba convocada ayer, con una carrera de 5 km y pruebas infantiles; el 10% de las inscripciones va a una entidad social local.", "font": "Ajuntament · Reclam" },
-    { "titol": "Trace Catalane el 17 de enero", "text": "Les Angles acoge la 36.ª carrera de esquí de montaña, por parejas, con tres recorridos de 792 a 1.579 m de desnivel y salida a las 9:00 h.", "font": "SMCC66" },
-    { "titol": "La Romeufontaine, trail de invierno", "text": "Font-Romeu programa el 16 de enero esta carrera de 5 a 25 km, según el calendario de Pyrénées Chrono, pendiente de confirmación.", "font": "Pyrénées Chrono" }
+    { "titol": "La Romeufontaine, confirmada", "text": "El trail de invierno de Font-Romeu es el 16 y 17 de enero: nocturna de 5 km el sábado a las 17:30 h y 25, 15 y 9 km el domingo.", "font": "Trails de Font-Romeu" },
+    { "titol": "Nórdico en Aransa y Lles", "text": "Aransa y Lles tienen circuito de iniciación e itinerarios de raquetas; Guils Fontanera ofrece 15 km de raquetas.", "font": "Diari de la Neu" },
+    { "titol": "Monomitik en Les Angles", "text": "El encuentro de monoesquí Monomitik se celebra los días 16 y 17 de enero ante la telecabina de Les Angles.", "font": "Les Angles" }
   ],
   "agenda_avui": [
-    { "hora": "21:00", "que": "Concierto de Año Nuevo · «Festival de valsos i danses», Orquestra Simfònica del Vallès", "lloc": "Teatre Municipal del Casino Ceretà", "tipus": "Música" }
+    { "hora": "17:30 h", "que": "Llegada de los Pajes Reales y villancicos", "lloc": "Pl. de l'Ajuntament → pl. de Santa Maria", "tipus": "Fiesta" },
+    { "hora": "18:30 h", "que": "Campamento Real: cartas, actividades y talleres infantiles (hasta las 20:00 h)", "lloc": "Plaça de Santa Maria", "tipus": "Niños" }
   ],
   "agenda_propers": [
-    { "hora": "Sáb 2 · 17:30", "que": "Llegada de los Pajes Reales y villancicos", "lloc": "Pl. de l'Ajuntament → pl. de Santa Maria", "tipus": "Navidad" },
-    { "hora": "Sáb 2 · 18:30", "que": "Campamento Real: cartas y talleres infantiles", "lloc": "Plaça de Santa Maria · hasta las 20:00", "tipus": "Navidad" },
-    { "hora": "Dom 3 · 08:00", "que": "Mercado semanal", "lloc": "Passeig 10 d'Abril · hasta las 14:00", "tipus": "Mercado" },
-    { "hora": "Dom 3 · 17:30", "que": "Quina del Poliesportiu", "lloc": "Local social del Club Poliesportiu", "tipus": "Ocio" },
-    { "hora": "Mar 5 · 17:00", "que": "Visita de los Reyes Magos", "lloc": "Local social de Vilallobent", "tipus": "Fiesta" },
-    { "hora": "Mar 5 · 18:00", "que": "Gran Cabalgata de Reyes, entrega de llaves y cartas en Sant Domènec", "lloc": "Pl. de l'Estació → Ajuntament → Sant Domènec", "tipus": "Fiesta" },
-    { "hora": "Dom 10 · 08:00", "que": "Mercado semanal", "lloc": "Passeig 10 d'Abril · hasta las 14:00", "tipus": "Mercado" },
-    { "hora": "Dom 10 · 17:30", "que": "Quinto del Poliesportiu", "lloc": "Local social del Club Poliesportiu", "tipus": "Ocio" }
+    { "hora": "Do 3 · 8:00 h", "que": "Mercado semanal (hasta las 14:00 h)", "lloc": "Passeig 10 d'Abril", "tipus": "Mercado" },
+    { "hora": "Do 3 · 17:30 h", "que": "Quina del Poliesportiu", "lloc": "Local social del Club Poliesportiu", "tipus": "Ocio" },
+    { "hora": "Ma 5 · 17:00 h", "que": "Visita de los Reyes de Oriente", "lloc": "Local social de Vilallobent", "tipus": "Fiesta" },
+    { "hora": "Ma 5 · 18:00 h", "que": "Gran Cabalgata de Reyes, entrega de las llaves y cartas en Sant Domènec", "lloc": "Pl. de l'Estació → Ajuntament → Sant Domènec", "tipus": "Fiesta" },
+    { "hora": "Do 10 · 8:00 h", "que": "Mercado semanal (hasta las 14:00 h)", "lloc": "Passeig 10 d'Abril", "tipus": "Mercado" },
+    { "hora": "Do 10 · 17:30 h", "que": "Quinto del Poliesportiu", "lloc": "Local social del Club Poliesportiu", "tipus": "Ocio" },
+    { "hora": "Do 17 · 8:00 h", "que": "Mercado semanal (hasta las 14:00 h)", "lloc": "Passeig 10 d'Abril", "tipus": "Mercado" }
   ],
   "neu": [
-    { "lloc": "Carlit", "text": "30 cm previstos el sábado. La cima más nevada: 45 cm en 72 h y 46 cm en 7 días." },
-    { "lloc": "Puigmal, Niu de l'Àliga, La Molina", "text": "Puigmal 14 / 14 cm · Niu de l'Àliga 8 / 8 cm · La Molina 3 / 3 cm (72 h / 7 días)." },
-    { "lloc": "Viento e isoterma", "text": "Rachas de hasta 65 km/h en el Carlit hoy y el domingo; la isoterma de cero grados baja hasta los 200 m el domingo." }
+    { "lloc": "Carlit", "text": "36 cm hoy; 45 cm en 72 h y 50 cm en 7 días. Viento de hasta 80 km/h hoy y el lunes." },
+    { "lloc": "Puigmal, Niu de l'Àliga, La Molina", "text": "Puigmal: 17 cm (72 h) y 19 cm (7 días). Niu de l'Àliga: 10 y 10 cm. La Molina: 7 y 7 cm." },
+    { "lloc": "Cota de nieve en la villa", "text": "De 1.900 a 1.400 m hoy, 600 m el domingo y 400 m el lunes, según la AEMET." }
   ],
   "efemeride": {
-    "any": "1986",
-    "text": "España y Portugal entran en la Comunidad Económica Europea. Para Puigcerdà, villa fronteriza con la Guingueta d'Ix, la adhesión abre el camino que acabaría borrando la aduana y uniendo aún más las dos Cerdanyas."
+    "any": "1997",
+    "text": "Muere el filólogo Joan Coromines, autor del Diccionari etimològic i complementari de la llengua catalana y del Onomasticon Cataloniae."
   },
   "licitacions": [
     { "organ": "Consell Comarcal de la Cerdanya", "titol": "Recogida textil en la Cerdanya (contrato reservado)", "pressupost": "51.922,61 €", "tancament": "08/01" }
